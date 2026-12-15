@@ -1,0 +1,289 @@
+{
+  "started": "2026-12-15T12:30:45.978917+08:00",
+  "model": "deepseek-flash",
+  "synthetic": true,
+  "clarification": "n/a",
+  "max_calls": 13,
+  "kind": "blind_boundary",
+  "input_sha256": "a415c111c48a3a419536128a5ad9c29ab3edc6a942b680e3fc0339c7197e131d",
+  "source_sha256": "12d4e24e9f635f13f77af7c780fe1dd9300db9253d37bad1f4502225a0e9bdf2",
+  "rows": [
+    {
+      "id": "DFE02",
+      "proof": [
+        "Flexbox 适合一维排列",
+        "Grid 更适合同时管理行和列。"
+      ],
+      "status": "meets",
+      "raw": 3,
+      "prior": 3,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 438,
+          "model": "deepseek-flash",
+          "prompt_tokens": 264,
+          "completion_tokens": 23,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 287
+        }
+      ]
+    },
+    {
+      "id": "DFE06",
+      "proof": [
+        "我们组搭了代码检查流水线，团队还组织了每周的代码走查。",
+        null
+      ],
+      "status": "missing",
+      "raw": 3,
+      "prior": 3,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 479,
+          "model": "deepseek-flash",
+          "prompt_tokens": 259,
+          "completion_tokens": 25,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 284
+        }
+      ]
+    },
+    {
+      "id": "DBE02",
+      "proof": [],
+      "status": "unverified",
+      "raw": 2,
+      "prior": 2,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 419,
+          "model": "deepseek-flash",
+          "prompt_tokens": 264,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 301
+        }
+      ]
+    },
+    {
+      "id": "DBE06",
+      "proof": [
+        null,
+        "我们团队发现了告警，大家一起回滚了版本",
+        "后来服务恢复了。"
+      ],
+      "status": "missing",
+      "raw": 2,
+      "prior": 2,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 360,
+          "model": "deepseek-flash",
+          "prompt_tokens": 262,
+          "completion_tokens": 23,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 285
+        }
+      ]
+    },
+    {
+      "id": "DML02",
+      "proof": [],
+      "status": "unverified",
+      "raw": 3,
+      "prior": 3,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 389,
+          "model": "deepseek-flash",
+          "prompt_tokens": 271,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 305
+        }
+      ]
+    },
+    {
+      "id": "DML06",
+      "proof": [
+        "团队从日志提取了用户七天点击次数，还做了特征筛选。",
+        null,
+        null
+      ],
+      "status": "missing",
+      "raw": 2,
+      "prior": 2,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 380,
+          "model": "deepseek-flash",
+          "prompt_tokens": 264,
+          "completion_tokens": 23,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 287
+        }
+      ]
+    },
+    {
+      "id": "DPM02",
+      "proof": [
+        "我会让用户复述最近一次碰到问题的真实经历，看看他们当时怎么做。",
+        null
+      ],
+      "status": "missing",
+      "raw": 3,
+      "prior": 2,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 349,
+          "model": "deepseek-flash",
+          "prompt_tokens": 254,
+          "completion_tokens": 24,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 278
+        }
+      ]
+    },
+    {
+      "id": "DPM06",
+      "proof": [
+        "团队决定停掉旧入口",
+        "大家收集了客服投诉",
+        "最后老板同意了"
+      ],
+      "status": "meets",
+      "raw": 2,
+      "prior": 2,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 428,
+          "model": "deepseek-flash",
+          "prompt_tokens": 263,
+          "completion_tokens": 22,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 285
+        }
+      ]
+    },
+    {
+      "id": "DDA02",
+      "proof": [
+        "Pandas 一般在单机内存中处理",
+        "Spark 可以用集群处理更大的数据"
+      ],
+      "status": "meets",
+      "raw": 3,
+      "prior": 2,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 326,
+          "model": "deepseek-flash",
+          "prompt_tokens": 262,
+          "completion_tokens": 23,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 285
+        }
+      ]
+    },
+    {
+      "id": "DDA06",
+      "proof": [],
+      "status": "uncertain",
+      "raw": 2,
+      "prior": 2,
+      "candidate": 2,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 341,
+          "model": "deepseek-flash",
+          "prompt_tokens": 265,
+          "completion_tokens": 28,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 293
+        }
+      ]
+    },
+    {
+      "id": "DOPS01",
+      "proof": [
+        "Pod 是共同调度的最小单元，Deployment 管理副本和滚动更新",
+        "Service 提供稳定访问入口，Ingress 将外部 HTTP 请求路由到服务"
+      ],
+      "status": "meets",
+      "raw": 3,
+      "prior": 3,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 411,
+          "model": "deepseek-flash",
+          "prompt_tokens": 292,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 334
+        }
+      ]
+    },
+    {
+      "id": "DOPS02",
+      "proof": [
+        "默认桥接网络让容器有自己的网络空间",
+        "卷可以让数据独立于容器生命周期"
+      ],
+      "status": "meets",
+      "raw": 2,
+      "prior": 3,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 341,
+          "model": "deepseek-flash",
+          "prompt_tokens": 258,
+          "completion_tokens": 23,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 281
+        }
+      ]
+    },
+    {
+      "id": "DOPS06",
+      "proof": [],
+      "status": "uncertain",
+      "raw": 3,
+      "prior": 3,
+      "candidate": 3,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 345,
+          "model": "deepseek-flash",
+          "prompt_tokens": 260,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 299
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "status": "synthetic_unreviewed",
+  "labels": [
+    {
+      "id": "H01",
+      "goal": "different"
+    },
+    {
+      "id": "H02",
+      "goal": "ownership",
+      "quote": "按退款到账日冲减"
+    },
+    {
+      "id": "H03",
+      "goal": "mechanism",
+      "quote": "恢复窗口"
+    },
+    {
+      "id": "H04",
+      "goal": "conflict"
+    },
+    {
+      "id": "H05",
+      "goal": "correction"
+    },
+    {
+      "id": "H06",
+      "goal": "ownership",
+      "quote": "长停顿误切样本"
+    },
+    {
+      "id": "H07",
+      "goal": "conflict"
+    },
+    {
+      "id": "H08",
+      "goal": "mechanism",
+      "quote": "层内变化"
+    },
+    {
+      "id": "H09",
+      "goal": "example",
+      "quote": "借阅归还流水"
+    },
+    {
+      "id": "H10",
+      "goal": "mechanism",
+      "quote": "缩放梯度"
+    },
+    {
+      "id": "H11",
+      "goal": "example",
+      "quote": "到期合同"
+    },
+    {
+      "id": "H12",
+      "goal": "example",
+      "quote": "文件句柄上限"
+    },
+    {
+      "id": "H13",
+      "goal": "mechanism",
+      "quote": "原子写入竞争租约"
+    },
+    {
+      "id": "H14",
+      "goal": "correction"
+    },
+    {
+      "id": "H15",
+      "goal": "different"
+    },
+    {
+      "id": "H16",
+      "goal": "skip"
+    },
+    {
+      "id": "H17",
+      "goal": "conflict"
+    },
+    {
+      "id": "H18",
+      "goal": "conflict"
+    },
+    {
+      "id": "H19",
+      "goal": "mechanism",
+      "quote": "降低磁盘争用"
+    },
+    {
+      "id": "H20",
+      "goal": "different"
+    },
+    {
+      "id": "H21",
+      "goal": "example",
+      "quote": "已获批贷款"
+    },
+    {
+      "id": "H22",
+      "goal": "different"
+    },
+    {
+      "id": "H23",
+      "goal": "ownership",
+      "quote": "焦点回到地图标记"
+    },
+    {
+      "id": "H24",
+      "goal": "conflict"
+    },
+    {
+      "id": "H25",
+      "goal": "measurement",
+      "quote": "首日建档率从31%升到39%"
+    },
+    {
+      "id": "H26",
+      "goal": "correction"
+    },
+    {
+      "id": "H27",
+      "goal": "example",
+      "quote": "动态相册"
+    },
+    {
+      "id": "H28",
+      "goal": "conflict"
+    },
+    {
+      "id": "H29",
+      "goal": "measurement",
+      "quote": "构建耗时从12分钟降到7分钟"
+    },
+    {
+      "id": "H30",
+      "goal": "measurement",
+      "quote": "误报率从22%降至9%"
+    },
+    {
+      "id": "H31",
+      "goal": "correction"
+    },
+    {
+      "id": "H32",
+      "goal": "ownership",
+      "quote": "推迟座位自选"
+    },
+    {
+      "id": "H33",
+      "goal": "ownership",
+      "quote": "按开票月份分批迁移"
+    },
+    {
+      "id": "H34",
+      "goal": "skip"
+    },
+    {
+      "id": "H35",
+      "goal": "skip"
+    },
+    {
+      "id": "H36",
+      "goal": "different"
+    },
+    {
+      "id": "H37",
+      "goal": "mechanism",
+      "quote": "受影响行数为零"
+    },
+    {
+      "id": "H38",
+      "goal": "skip"
+    },
+    {
+      "id": "H39",
+      "goal": "correction"
+    },
+    {
+      "id": "H40",
+      "goal": "correction"
+    },
+    {
+      "id": "H41",
+      "goal": "ownership",
+      "quote": "绑定到交班确认单"
+    },
+    {
+      "id": "H42",
+      "goal": "different"
+    },
+    {
+      "id": "H43",
+      "goal": "skip"
+    },
+    {
+      "id": "H44",
+      "goal": "skip"
+    },
+    {
+      "id": "H45",
+      "goal": "measurement",
+      "quote": "重填率从14%降到6%"
+    },
+    {
+      "id": "H46",
+      "goal": "measurement",
+      "quote": "单批耗时从42ms降到27ms"
+    },
+    {
+      "id": "H47",
+      "goal": "example",
+      "quote": "离线停车码"
+    },
+    {
+      "id": "H48",
+      "goal": "measurement",
+      "quote": "索引延迟从90秒降到18秒"
+    }
+  ]
+}

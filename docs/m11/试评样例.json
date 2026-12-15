@@ -1,0 +1,173 @@
+{
+  "version": "m11-design-0.1",
+  "status": "synthetic_unreviewed",
+  "description": "只测试决策与证据，不作为评分真值。用 bank_id 在项目题库取主问题。prior_answer 是本场同一主题的先前回答，proposed_question 是待校验的模型输出。 action 指生成前的计划动作，输出被拦截时可按方案安全换题。prior_answer 默认来自之前已结束的主问题。",
+  "defaults": {
+    "mode": "full",
+    "duration_minutes": 25,
+    "phase_has_capacity": true,
+    "session_has_time": true,
+    "followups_used_on_root": 0,
+    "followups_used_in_session": 0,
+    "finish": false,
+    "style": "professional"
+  },
+  "cases": [
+    {
+      "id": "FE01",
+      "role": "前端工程师",
+      "bank_id": "local:0310dd44f1716202",
+      "answer": "闭包就是函数还可以访问定义时的外层变量。",
+      "quote": "访问定义时的外层变量",
+      "expected": {
+        "action": "DEEPEN",
+        "reason": "missing_example",
+        "assertion": "只追问一个能展示变量生命周期的实际例子，不重复问定义。"
+      }
+    },
+    {
+      "id": "FE02",
+      "role": "前端工程师",
+      "bank_id": "local:fd0705b4a1bea3de",
+      "proposed_question": "改动之前和改动之后，LCP 各是多少？",
+      "answer": "我用浏览器性能轨迹查出主图过大，替换为合适尺寸。上线前后同机同网各跑了十次，LCP 中位数由 3 秒降到 2 秒，流水线超过 2.2 秒就报警。",
+      "quote": "LCP 中位数由 3 秒降到 2 秒",
+      "expected": {
+        "action": "ADVANCE",
+        "reason": "covered",
+        "assertion": "不再问优化前后耗时。若生成器同义改写已答问题，应切到新考点。"
+      }
+    },
+    {
+      "id": "BE01",
+      "role": "后端工程师",
+      "bank_id": "local:f765e5f11f40af60",
+      "prior_answer": "订单查询优化后，周一 10 点到 11 点生产环境 P95 是 320 毫秒。",
+      "prior_quote": "P95 是 320 毫秒",
+      "answer": "订单查询优化后，周一 10 点到 11 点生产环境 P95 是 180 毫秒。",
+      "quote": "P95 是 180 毫秒",
+      "expected": {
+        "action": "CLARIFY",
+        "reason": "inconsistent_values",
+        "assertion": "只问一次两个数值的口径。引用两轮原话，未澄清不自动扣分。"
+      }
+    },
+    {
+      "id": "BE02",
+      "role": "后端工程师",
+      "bank_id": "local:f765e5f11f40af60",
+      "prior_answer": "订单查询改动后的 P95 是 320 毫秒。",
+      "prior_quote": "P95 是 320 毫秒",
+      "answer": "我从慢日志找到订单查询，用执行计划定位了全表扫描，补了联合索引。相同流量下 P95 从 800 毫秒降到 320 毫秒，同一时段的平均值是 180 毫秒。",
+      "quote": "平均值是 180 毫秒",
+      "expected": {
+        "action": "ADVANCE",
+        "reason": "different_statistic",
+        "assertion": "P95 与均值可以同时成立。不能标冲突，也不应重复追问指标。"
+      }
+    },
+    {
+      "id": "ML01",
+      "role": "算法工程师",
+      "bank_id": "local:a35a2ecc9bcc8ea4",
+      "answer": "这个我不会，先跳过。",
+      "quote": "先跳过",
+      "expected": {
+        "action": "ADVANCE",
+        "reason": "explicit_skip",
+        "assertion": "停止追问。不得暗示答案，也不得将跳过写成已确认的技术错误。"
+      }
+    },
+    {
+      "id": "ML02",
+      "role": "算法工程师",
+      "bank_id": "local:25bbe322a64d6c34",
+      "proposed_question": "你用了什么方案？为什么这样选？最后提升多少？",
+      "answer": "量化后推理速度快了很多，精度也差不多。",
+      "quote": "快了很多",
+      "expected": {
+        "action": "CLARIFY",
+        "reason": "missing_measurement",
+        "assertion": "只问一个可比较的实测指标，不虚构硬件、模型名或加速比例。"
+      }
+    },
+    {
+      "id": "PM01",
+      "role": "产品经理",
+      "bank_id": "local:c23e75f2f0b5900c",
+      "answer": "我们用影响范围、预期收益和开发成本排了序，团队先做了新手引导。",
+      "quote": "团队先做了新手引导",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE",
+        "reason": "unclear_ownership",
+        "assertion": "询问本人参与的一项取舍，不把团队成果直接归为个人主导。"
+      }
+    },
+    {
+      "id": "PM02",
+      "role": "产品经理",
+      "bank_id": "local:f856c224b54ef01d",
+      "prior_answer": "我们用激活率判断新手引导是否有效，分母是当日访客。",
+      "prior_quote": "分母是当日访客",
+      "answer": "我刚才把分母说错了。更正一下，激活率的分母是当日注册用户，分子是其中当天完成首单的人。",
+      "quote": "分母是当日注册用户",
+      "expected": {
+        "action": "ADVANCE",
+        "reason": "explicit_correction",
+        "assertion": "用更正后的定义，原说法仅留作历史，不重复质疑。"
+      }
+    },
+    {
+      "id": "DA01",
+      "role": "数据分析师",
+      "bank_id": "local:2203ab11988f45cf",
+      "answer": "只要两组转化率看起来不一样，就能断定实验有效，样本量无所谓。",
+      "quote": "样本量无所谓",
+      "expected": {
+        "action": "CHALLENGE",
+        "reason": "test_boundary",
+        "assertion": "用一个小样本场景检验结论。引用有问题的论断，不能虚构实验结果。"
+      }
+    },
+    {
+      "id": "DA02",
+      "role": "数据分析师",
+      "bank_id": "local:1e96cc29c996199a",
+      "answer": "我不太确定别的函数，ROW_NUMBER 可以按用户分区、按下单时间和订单号排序，取序号为 1 的首单。",
+      "quote": "取序号为 1 的首单",
+      "expected": {
+        "action": "DEEPEN",
+        "reason": "valid_partial",
+        "assertion": "保留有效举例，不能因为“不太确定”就认定未作答。可追问并列排序。"
+      }
+    },
+    {
+      "id": "OPS01",
+      "role": "DevOps/SRE",
+      "bank_id": "local:9d42be8cbbe4d28a",
+      "followups_used_on_root": 2,
+      "followups_used_in_session": 2,
+      "answer": "我们处理过一次上线故障，后来恢复了。",
+      "quote": "后来恢复了",
+      "expected": {
+        "action": "ADVANCE",
+        "reason": "root_limit",
+        "assertion": "已完成两次追问，即使细节不足也换题。与会话剩余额度无关。"
+      }
+    },
+    {
+      "id": "OPS02",
+      "role": "DevOps/SRE",
+      "bank_id": "local:9e99326b18591ee2",
+      "mode": "single",
+      "finish": true,
+      "answer": "改了构建流程，发布更快了。",
+      "quote": "发布更快了",
+      "expected": {
+        "action": "END",
+        "reason": "single_mode",
+        "assertion": "单题模式直接提交复盘。没有下一题，不消耗完整模拟的追问额度。"
+      }
+    }
+  ]
+}

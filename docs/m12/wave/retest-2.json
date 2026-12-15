@@ -1,0 +1,71 @@
+{
+  "manifest": {
+    "model": "glm-5.4",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+    "options": {
+      "temperature": 1,
+      "top_p": 0.95,
+      "max_tokens": 10240,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low",
+      "stream": false
+    },
+    "source_sha256": "904b1e3a6ae5ad70128c25dbc155d53ae4127c3d4a2bfa169e730c07df7e345f",
+    "prompt_sha256": "3acae8b9232034bdd7213271f792686d76f7e4de2ff9ed50e188118c878242aa",
+    "plan_sha256": "da92a277f38b3a4d25e379e98c2d11b6a6251a4b66e6ab53c03ed95c210030eb",
+    "expected": 2,
+    "dimensions": [
+      "事实准确",
+      "评分公平",
+      "提问质量",
+      "岗位与主题",
+      "面试阶段",
+      "难度",
+      "时效与适用条件"
+    ]
+  },
+  "started": "2026-12-15T17:27:55+08:00",
+  "calls": [
+    {
+      "seq": 1,
+      "job": 0,
+      "kind": "retest",
+      "at": "2026-12-15T17:27:55+08:00",
+      "requested": [
+        426,
+        660
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "3acae8b9232034bdd7213271f792686d76f7e4de2ff9ed50e188118c878242aa",
+      "status": 200,
+      "prompt_tokens": 1608,
+      "completion_tokens": 85,
+      "total_tokens": 1693,
+      "finish": "stop",
+      "accepted": 2,
+      "ended": "2026-12-15T17:27:58+08:00"
+    }
+  ],
+  "reviews": {
+    "variant:m12-ml-distill": {
+      "n": 426,
+      "code": "0000000",
+      "quote": "逐帧输出蒸馏时",
+      "reason": "变式考察帧率对齐机制，与主问题软标签信息量考点不同，要点正确可区分对错。",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-be-test": {
+      "n": 660,
+      "code": "0000000",
+      "quote": "测试数据互相干扰",
+      "reason": "变式聚焦共享测试数据隔离改造步骤，要点覆盖诊断与分步隔离，与主问题不重复。",
+      "fix": "",
+      "call": 1
+    }
+  },
+  "pairs": {}
+}

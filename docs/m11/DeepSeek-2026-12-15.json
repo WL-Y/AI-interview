@@ -1,0 +1,510 @@
+{
+  "started": "2026-12-15T09:21:12.911335+08:00",
+  "provider": "DeepSeek",
+  "model": "deepseek-v4-pro",
+  "prompt": "turn-v2",
+  "sample_sha256": "0515a1ef301eea2956d702b882f32a80ab37644b0f0240d704ccd1b8eba2c579",
+  "labels": "synthetic_unreviewed",
+  "clarification_mode": "observe",
+  "limit": 12,
+  "max_calls": 24,
+  "rows": [
+    {
+      "id": "FE01",
+      "role": "前端工程师",
+      "bank_id": "local:0310dd44f1716202",
+      "expected": "DEEPEN",
+      "suggested": "CLARIFY",
+      "action": "CLARIFY",
+      "match": false,
+      "clarification_on": "CLARIFY",
+      "reason": "gap",
+      "guard": "compound_or_invalid",
+      "objective": "clarify",
+      "question": "请说明，你刚才的说法具体指什么？",
+      "score": 2,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "仅给出闭包的定义，未说明闭包的形成机制、状态保持特性及实际应用场景",
+      "evidence": [
+        "闭包就是函数还可以访问定义时的外层变量。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 4307,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3167,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1261,
+          "completion_tokens": 212,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 1473
+        },
+        {
+          "status": 200,
+          "ms": 1128,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 208,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 246
+        }
+      ]
+    },
+    {
+      "id": "FE02",
+      "role": "前端工程师",
+      "bank_id": "local:fd0705b4a1bea3de",
+      "expected": "ADVANCE",
+      "suggested": "DEEPEN",
+      "action": "DEEPEN",
+      "match": false,
+      "clarification_on": "DEEPEN",
+      "reason": "gap",
+      "guard": "",
+      "objective": "mechanism",
+      "question": "你刚才的方案为什么能起作用？",
+      "score": 4,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "未说明发现问题的具体指标来源（如RUM数据）及性能轨迹的分析细节，难以判断是真懂还是背答案。",
+      "evidence": [
+        "我用浏览器性能轨迹查出主图过大",
+        "上线前后同机同网各跑了十次，LCP 中位数由 3 秒降到 2 秒",
+        "流水线超过 2.2 秒就报警"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 3744,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2742,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1303,
+          "completion_tokens": 264,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 1567
+        },
+        {
+          "status": 200,
+          "ms": 997,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 233,
+          "completion_tokens": 7,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 240
+        }
+      ]
+    },
+    {
+      "id": "BE01",
+      "role": "后端工程师",
+      "bank_id": "local:f765e5f11f40af60",
+      "expected": "CLARIFY",
+      "suggested": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "clarification_on": "CLARIFY",
+      "reason": "gap",
+      "guard": "",
+      "objective": "measurement",
+      "question": "请说明你用哪项实测指标验证了这次变化？",
+      "score": 2,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "完全未说明慢查询定位方法、优化手段或前后对比，仅给出一个孤立的结果指标。",
+      "evidence": [
+        "订单查询优化后，周一 10 点到 11 点生产环境 P95 是 180 毫秒。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 3874,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3091,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1273,
+          "completion_tokens": 306,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1579
+        },
+        {
+          "status": 200,
+          "ms": 778,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 225,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 237
+        }
+      ]
+    },
+    {
+      "id": "BE02",
+      "role": "后端工程师",
+      "bank_id": "local:f765e5f11f40af60",
+      "expected": "ADVANCE",
+      "suggested": "DEEPEN",
+      "action": "DEEPEN",
+      "match": false,
+      "clarification_on": "DEEPEN",
+      "reason": "gap",
+      "guard": "",
+      "objective": "boundary",
+      "question": "请问在什么条件下，你刚才基于联合索引的判断可能不成立？",
+      "score": 4,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "未说明联合索引的字段顺序及如何匹配查询条件，也未评估写入放大或索引维护代价。",
+      "evidence": [
+        "我从慢日志找到订单查询，用执行计划定位了全表扫描，补了联合索引。",
+        "相同流量下 P95 从 800 毫秒降到 320 毫秒，同一时段的平均值是 180 毫秒。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 4232,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3005,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1298,
+          "completion_tokens": 297,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1595
+        },
+        {
+          "status": 200,
+          "ms": 1223,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 236,
+          "completion_tokens": 15,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 251
+        }
+      ]
+    },
+    {
+      "id": "ML01",
+      "role": "算法工程师",
+      "bank_id": "local:a35a2ecc9bcc8ea4",
+      "expected": "ADVANCE",
+      "suggested": null,
+      "action": "ADVANCE",
+      "match": true,
+      "clarification_on": "ADVANCE",
+      "reason": "explicit_skip",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": null,
+      "estimate": true,
+      "fallback_reason": "模型输出或原话校验未通过",
+      "gap": "",
+      "evidence": [],
+      "verified": false,
+      "target_cited": false,
+      "ms": 2276,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2266,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1252,
+          "completion_tokens": 193,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1445
+        }
+      ]
+    },
+    {
+      "id": "ML02",
+      "role": "算法工程师",
+      "bank_id": "local:25bbe322a64d6c34",
+      "expected": "CLARIFY",
+      "suggested": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "clarification_on": "CLARIFY",
+      "reason": "gap",
+      "guard": "",
+      "objective": "measurement",
+      "question": "请说明你用哪项实测指标验证了这次变化？",
+      "score": 2,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "回答缺乏具体的优化对象、量化方式、数据和硬件条件，无法判断其工程经验深度。",
+      "evidence": [
+        "量化后推理速度快了很多，精度也差不多。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 3654,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2630,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1261,
+          "completion_tokens": 211,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1472
+        },
+        {
+          "status": 200,
+          "ms": 1020,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 203,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 215
+        }
+      ]
+    },
+    {
+      "id": "PM01",
+      "role": "产品经理",
+      "bank_id": "local:c23e75f2f0b5900c",
+      "expected": "VERIFY_EXPERIENCE",
+      "suggested": "CLARIFY",
+      "action": "CLARIFY",
+      "match": false,
+      "clarification_on": "CLARIFY",
+      "reason": "gap",
+      "guard": "",
+      "objective": "measurement",
+      "question": "请问你具体是用哪项实测指标来验证这次变化的？",
+      "score": 3,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "未说明具体优先级排序过程、评分标准及上线后的效果验证",
+      "evidence": [
+        "我们用影响范围、预期收益和开发成本排了序",
+        "团队先做了新手引导"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 3361,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2666,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1247,
+          "completion_tokens": 245,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1492
+        },
+        {
+          "status": 200,
+          "ms": 692,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 206,
+          "completion_tokens": 13,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 219
+        }
+      ]
+    },
+    {
+      "id": "PM02",
+      "role": "产品经理",
+      "bank_id": "local:f856c224b54ef01d",
+      "expected": "ADVANCE",
+      "suggested": "CLARIFY",
+      "action": "ADVANCE",
+      "match": true,
+      "clarification_on": "ADVANCE",
+      "reason": "explicit_correction",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": 3,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "仅更正了指标口径，未涉及衡量产品成功的框架和核心指标设计",
+      "evidence": [
+        "激活率的分母是当日注册用户，分子是其中当天完成首单的人"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 2057,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2055,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1266,
+          "completion_tokens": 205,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1471
+        }
+      ]
+    },
+    {
+      "id": "DA01",
+      "role": "数据分析师",
+      "bank_id": "local:2203ab11988f45cf",
+      "expected": "CHALLENGE",
+      "suggested": "EASIER",
+      "action": "EASIER",
+      "match": false,
+      "clarification_on": "EASIER",
+      "reason": "easier",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": 1,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "完全缺乏 A/B 测试统计学基础，误以为肉眼可见的转化率差异即可推断因果有效，且未考虑随机波动与样本量。",
+      "evidence": [
+        "只要两组转化率看起来不一样，就能断定实验有效，样本量无所谓。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 2787,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2785,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1253,
+          "completion_tokens": 231,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1484
+        }
+      ]
+    },
+    {
+      "id": "DA02",
+      "role": "数据分析师",
+      "bank_id": "local:1e96cc29c996199a",
+      "expected": "DEEPEN",
+      "suggested": "HINT",
+      "action": "ADVANCE",
+      "match": false,
+      "clarification_on": "ADVANCE",
+      "reason": "unauthorized",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": 2,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "对 SQL 窗口函数种类缺乏系统了解，只知道 ROW_NUMBER 一种，无法比较 RANK、DENSE_RANK 及窗口聚合的差异与适用场景",
+      "evidence": [
+        "ROW_NUMBER 可以按用户分区、按下单时间和订单号排序，取序号为 1 的首单",
+        "我不太确定别的函数"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 2646,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2644,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1257,
+          "completion_tokens": 250,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1507
+        }
+      ]
+    },
+    {
+      "id": "OPS01",
+      "role": "DevOps/SRE",
+      "bank_id": "local:9d42be8cbbe4d28a",
+      "expected": "ADVANCE",
+      "suggested": "CLARIFY",
+      "action": "ADVANCE",
+      "match": true,
+      "clarification_on": "ADVANCE",
+      "reason": "root_limit",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": 1,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "候选人对故障处理过程完全没有展开，无法判断其真实参与度和处理能力，需要引导其讲出具体技术细节和决策过程。",
+      "evidence": [
+        "我们处理过一次上线故障，后来恢复了。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 2800,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2797,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1278,
+          "completion_tokens": 214,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1492
+        }
+      ]
+    },
+    {
+      "id": "OPS02",
+      "role": "DevOps/SRE",
+      "bank_id": "local:9e99326b18591ee2",
+      "expected": "END",
+      "suggested": "CLARIFY",
+      "action": "END",
+      "match": true,
+      "clarification_on": "END",
+      "reason": "single_mode",
+      "guard": "",
+      "objective": "",
+      "question": null,
+      "score": 2,
+      "estimate": false,
+      "fallback_reason": "",
+      "gap": "无法说明具体改造内容、前后对比或可量化效果，需要追问具体改造步骤与效果指标。",
+      "evidence": [
+        "改了构建流程，发布更快了。"
+      ],
+      "verified": true,
+      "target_cited": true,
+      "ms": 2396,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2390,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1257,
+          "completion_tokens": 210,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1467
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cases": 12,
+    "formal": 11,
+    "estimates": 1,
+    "matched": 6,
+    "matched_formal": 5,
+    "verified_formal": 11,
+    "target_cited": 11,
+    "calls": 18,
+    "http_200": 18,
+    "usage_known": 18,
+    "usage": {
+      "prompt_tokens": 16517,
+      "completion_tokens": 2935,
+      "prompt_cache_hit_tokens": 10240,
+      "total_tokens": 19452
+    },
+    "p50_ms": 2800,
+    "p95_ms": 4307
+  }
+}

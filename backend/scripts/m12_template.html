@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>面试题库 · 质量审核明细</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#172747;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1160px;margin:auto;padding:36px 24px 64px}header{border-top:4px solid #2558d9;padding-top:20px}
+small,.muted{color:#526480;font-size:13px}h1{font-size:30px;letter-spacing:-1px;margin:3px 0 4px}p{margin:4px 0 14px}
+section{display:grid;gap:12px;grid-template-columns:repeat(4,1fr);margin:20px 0}
+section div,details{background:white;border:1px solid #dbe3f0;border-radius:10px}
+section div{padding:15px 18px;color:#526480}strong{font-size:27px;font-weight:600;display:block;color:#143063;font-variant-numeric:tabular-nums}
+nav,.filters,.summary,.foot{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+nav{padding-bottom:12px;border-bottom:1px solid #dae2ef}
+button,select,input{font:inherit;font-size:14px;padding:8px 12px;background:#fff;color:#203758;border:1px solid #cbd7e8;border-radius:7px}
+input{min-width:165px;flex:1}button,select,summary{cursor:pointer}button:hover{border-color:#235adb}
+button[aria-pressed=true]{background:#2455d9;color:#fff;border-color:#2455d9}button:disabled{opacity:.5;cursor:auto}
+.filters{padding:15px 0 12px}details{margin:9px 0;overflow:hidden}summary{padding:15px 18px;list-style:none}
+summary::-webkit-details-marker{display:none}.summary{font-size:13px;color:#566985;gap:8px}.summary span:last-child{margin-left:auto}
+summary:hover,details[open] summary{background:#f9fbff}
+details[open] summary{border-bottom:1px solid #e0e8f5}
+h2{font-size:16px;font-weight:600;line-height:1.6;margin:8px 0 0}
+.tag{font-weight:600;border-radius:5px;padding:2px 8px;color:#116456;background:#e0f4ef}
+.t1{background:#e7efff;color:#1f51b3}.t2{background:#fff1d8;color:#945000}.t3{background:#ffe6e5;color:#af3237}
+.body{padding:18px}.body p{margin:5px 0 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{padding:14px;background:#f4f7fc;border-radius:8px}.panel b{font-size:14px;color:#153c93}
+blockquote{margin:10px 0;padding-left:10px;border-left:2px solid #779ae8;color:#425a80}
+code{overflow-wrap:anywhere;font-size:12px}li{margin:4px 0}ol{margin:8px 0 18px;padding-left:25px}
+.foot{justify-content:center;margin:22px 0}footer{margin-top:25px;border-top:1px solid #dbe3f0;padding-top:15px}
+[hidden]{display:none!important}@media(max-width:680px){main{padding:18px 12px}section{grid-template-columns:1fr 1fr;gap:8px}section div{padding:10px}h1{font-size:24px}.grid{grid-template-columns:1fr}.filters input{flex-basis:100%}summary,.body{padding:12px}.summary span:last-child{margin-left:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<small>INTERVIEW OS　/　M12　/　离线审核快照</small>
+<h1>面试题库质量审核</h1>
+<p class="muted" id="intro"></p>
+</header>
+<section id="metrics"></section>
+<nav><button id="qtab" aria-pressed="true">逐题审核</button><button id="ptab" aria-pressed="false">相似题对</button></nav>
+<div class="filters">
+<input type="search" id="search" placeholder="搜索题号、题干、知识点或判断依据" aria-label="搜索审核结果">
+<select id="role" aria-label="岗位"><option value="">全部岗位</option></select>
+<select id="level" aria-label="初审结论"></select>
+<select id="risk" aria-label="二审标签"></select>
+<button id="clear">重置</button>
+</div>
+<div id="info" aria-live="polite" class="muted"></div>
+<div id="list"></div>
+<div class="foot"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+<footer class="muted"><p>初审等级取七维最高值。模型给出的维度码偶有错位，请结合原文和审核依据判断。二审打乱题序，独立检查复盘要点与评分细则。两轮使用同一模型，结果供编辑核实。页面不修改线上题库。</p>
+<p>语义候选仅按同岗位题干比较。字面相似在全部岗位中计算，阈值为 0.72。两种方法各自列出结果，题对可能交叉。点击题目展开原文、评分材料及审核记录。</p>
+<div id="usage"></div></footer>
+</main>
+<script>
+const db = /*PAYLOAD*/null;
+const {stats,rows,pairs}=db;
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const index=new Map(rows.map(r=>[r.id,r]));
+const fail=r=>r.cross.code!=='一致';
+const issue=r=>fail(r)||r.level>0;
+const priority=r=>(r.level>=2?10:0)+(fail(r)?5:0)+r.level;
+rows.sort((a,b)=>priority(b)-priority(a)||a.n-b.n);
+const options=(entries)=>entries.map(([v,t])=>'<option value="'+esc(v)+'">'+esc(t)+'</option>').join('');
+const tags=(v,t)=>'<span class="tag t'+v+'">'+esc(t)+'</span>';
+const total=stats.total;
+$('intro').textContent=stats.model+' · 两轮审核 · 仅包含主问题，独立变式未计入。';
+$('metrics').innerHTML=[['主问题',rows.length],['初审需修订或暂停',rows.filter(r=>r.level>=2).length],['二审发现风险',rows.filter(fail).length],['两轮合计待核实',rows.filter(issue).length]].map(([t,n])=>'<div>'+t+'<strong>'+n+'</strong></div>').join('');
+$('role').innerHTML+=options([...new Set(rows.map(r=>r.item.岗位))].sort().map(r=>[r,r]));
+$('usage').textContent='合计 '+total.requests+' 次请求，已知用量 '+total.total_tokens.toLocaleString()+' tokens，缺少用量回执 '+total.missing+' 次。';
+let pairMode=false, page=1;
+function mode(pair){
+ pairMode=pair;
+ $('qtab').setAttribute('aria-pressed',String(!pair));$('ptab').setAttribute('aria-pressed',String(pair));
+ $('level').innerHTML=options(pair?[['','全部候选'],...['重复','重合','字面相似'].map(x=>[x,x])]:
+ [['','全部审核结论'],['priority','优先核实 · 初审修订或暂停、二审风险'],['flag','任一轮有问题'],['both','两轮都标记'],['new','仅二审标记'],['neither','两轮都未标记'],...stats.levels.map((t,n)=>[n,'初审 · '+t])]);
+ $('risk').hidden=pair;
+ $('risk').innerHTML=options([['','全部二审结论'],['flag','全部二审风险'],...Object.entries(stats.risks).map(([t,n])=>[t,t+' ('+n+')'])]);
+ reset();
+}
+function material(r){
+ const t=r.item;
+ return '<div class="muted">'+[r.id,t.岗位,t.阶段,'难度 '+t.难度,t.主题].map(esc).join('　·　')+'</div><h2>'+esc(t.题干)+'</h2><ol>'+t.要点.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ol>'+
+ ['必答','加分','错误示例','等价解法'].filter(k=>t[k]).map(k=>'<p><b>'+k+'　</b>'+esc([t[k]].flat().join(' / '))+'</p>').join('');
+}
+function panel(name,v){
+ return '<div class="panel"><b>'+esc(name)+'</b><blockquote>'+esc(v.quote)+'</blockquote><p>'+esc(v.reason)+'</p>'+(v.fix?'<p><b>建议　</b>'+esc(v.fix)+'</p>':'')+'<small>对应审查请求 #'+v.call+'</small></div>';
+}
+function show(r){
+ const t=r.item;
+ return '<details><summary><div class="summary">'+tags(r.level,stats.levels[r.level])+tags(fail(r)?2:0,'二审 · '+r.cross.code)+'<span>'+esc(t.岗位)+'　'+esc(t.主题)+'</span><span><code>'+esc(r.id)+'</code>　⌄</span></div><h2>'+esc(t.题干)+'</h2></summary><div class="body">'+material(r)+'<div class="grid">'+panel('初审 · '+stats.levels[r.level],r)+panel('二审 · '+r.cross.code,r.cross)+'</div><p class="muted">初审原始值　'+stats.dimensions.map((d,i)=>d+' '+r.code[i]).join('　')+'</p></div></details>';
+}
+function duo([a,b,label,why]){
+ const x=index.get(a),y=index.get(b);
+ return '<details><summary><div class="summary">'+tags(label==='重复'?2:1,label)+'<span>'+esc([...new Set([x.item.岗位,y.item.岗位])].join(' / '))+'</span><span>'+esc(a)+'　↔　'+esc(b)+'　⌄</span></div><h2>'+esc(why)+'</h2></summary><div class="body grid"><div>'+material(x)+'</div><div>'+material(y)+'</div></div></details>';
+}
+function draw(){
+ const query=$('search').value.trim().toLowerCase(),role=$('role').value,level=$('level').value,risk=$('risk').value;
+ const found=(pairMode?pairs:rows).filter(r=>{
+  const group=pairMode?[index.get(r[0]),index.get(r[1])]:[r];
+  if(role&&!group.some(x=>x.item.岗位===role))return false;
+  if(query&&!JSON.stringify([r,...group]).toLowerCase().includes(query))return false;
+  if(pairMode)return !level||level===r[2];
+  if(risk&&!(risk==='flag'?fail(r):risk===r.cross.code))return false;
+  if(level==='priority')return r.level>=2||fail(r);
+  if(level==='flag')return issue(r);
+  if(level==='neither')return !issue(r);
+  if(level==='both')return fail(r)&&r.level>0;
+  if(level==='new')return fail(r)&&r.level===0;
+  return !level||r.level===Number(level);
+ });
+ const pages=Math.max(1,Math.ceil(found.length/15));
+ $('info').textContent=found.length+(pairMode?' 条候选记录，需核实是否考查同一能力':' 道题，优先显示需复核项');
+ $('list').innerHTML=found.slice((page-1)*15,page*15).map(pairMode?duo:show).join('');
+ $('page').textContent=page+' / '+pages;$('prev').disabled=page===1;$('next').disabled=page>=pages;
+}
+function reset(){page=1;draw()}
+for(const id of ['role','level','risk','search'])$(id).oninput=reset;
+$('qtab').onclick=()=>mode(false);$('ptab').onclick=()=>mode(true);
+$('clear').onclick=()=>{$('search').value='';$('role').value='';mode(pairMode)};
+function turn(step){page+=step;draw();document.querySelector('nav').scrollIntoView()}
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
+mode(false);
+</script>
+</body></html>

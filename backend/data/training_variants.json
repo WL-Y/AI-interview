@@ -1,0 +1,1729 @@
+[
+  {
+    "id": "variant:web-intro",
+    "topic": "前端经历表达",
+    "members": [
+      "local:9d34fbea862138bc",
+      "local:cd1c14c0089ecc47"
+    ],
+    "text": "你只有 45 秒向一位设计负责人介绍自己。选一次前端交付解释你给用户带来的变化。",
+    "points": [
+      "说明自己负责的页面和约束",
+      "用用户可感知的结果支持能力判断"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:web-challenge",
+    "topic": "前端项目难点",
+    "members": [
+      "local:67d0e98890b4572a",
+      "web:36"
+    ],
+    "text": "回顾一次临近上线才改变交互方案的经历，你本人如何确定必须保留的体验并验证调整结果？",
+    "points": [
+      "区分核心体验与可延期细节",
+      "说明自己的决策及回归验证"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:web-arch",
+    "topic": "前端架构",
+    "members": [
+      "local:ea9fd6d35fa67c41",
+      "local:6e7aa7dedf6e7c18",
+      "web:148"
+    ],
+    "text": "结合一次你参与的前端架构决策，你怎样评估让多个团队独立发布的收益与边界？",
+    "points": [
+      "比较独立部署收益和运行成本",
+      "明确路由、依赖与状态边界"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:web-speed",
+    "topic": "页面性能",
+    "members": [
+      "local:fd0705b4a1bea3de",
+      "web:43",
+      "web:172",
+      "web:173"
+    ],
+    "text": "活动页首屏变快了，但滚动反而更卡。你怎么定位原因并证明优化有效？",
+    "points": [
+      "按加载和交互阶段分别采集性能记录",
+      "在相同设备和数据下对比长任务与掉帧"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:web-test",
+    "topic": "前端质量保障",
+    "members": [
+      "local:f996cc34f7c1df09",
+      "web:166",
+      "web:168",
+      "web:167"
+    ],
+    "text": "重构结算页后单测全绿，用户却无法提交订单。你会给流水线补哪些检查？",
+    "points": [
+      "区分静态规则、单元测试与跨组件行为",
+      "覆盖真实提交路径及异常状态"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:web-debug",
+    "topic": "前端调试",
+    "members": [
+      "local:3a163537f0ba4933",
+      "web:152"
+    ],
+    "text": "一个问题只在移动端切到后台再回来时出现。你如何定位并验证修复？",
+    "points": [
+      "记录页面可见性、请求和状态变化的时间线",
+      "构造可重复路径并检查多种设备"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:closure",
+    "topic": "作用域与闭包",
+    "members": [
+      "local:0310dd44f1716202",
+      "web:119",
+      "web:132"
+    ],
+    "text": "列表渲染结束后点击任意按钮都打印最后一个序号。如何解释这个现象，并让每个按钮记住自己的序号？",
+    "points": [
+      "指出回调共享同一可变绑定以及执行时机",
+      "用块级绑定或函数工厂隔离各次迭代的值"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:react-state",
+    "topic": "React 状态与更新",
+    "members": [
+      "local:97c576f307bbf337",
+      "local:25f164cb104daaa9",
+      "web:154"
+    ],
+    "text": "购物车里改了商品数量，某些 React 子组件却不刷新。你会如何排查和重构状态？",
+    "points": [
+      "检查原地修改、引用比较与组件订阅",
+      "按共享范围划分状态并验证更新边界"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:render",
+    "topic": "浏览器渲染",
+    "members": [
+      "local:e4c28c2f6d7f784c",
+      "web:51",
+      "web:67",
+      "web:69",
+      "web:136"
+    ],
+    "text": "新闻页出现短暂无样式内容，脚本又推迟了首屏。如何从加载时序解释并改进？",
+    "points": [
+      "说明关键样式、脚本和文档解析的依赖",
+      "结合网络瀑布图与首次绘制验证方案"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:typescript",
+    "topic": "TypeScript 类型建模",
+    "members": [
+      "local:2770c2b34ea07482"
+    ],
+    "text": "接口会返回成功数据、待处理或失败原因。如何让调用方在编译期处理所有分支？",
+    "points": [
+      "使用可辨识联合并按状态收窄类型",
+      "说明穷尽检查和运行时校验的边界"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:cors",
+    "topic": "浏览器跨域",
+    "members": [
+      "local:25ca48ba50c408b5",
+      "web:54",
+      "web:138"
+    ],
+    "text": "同一个数据接口，在服务端调用正常，在浏览器里只有预检请求。你如何定位差异？",
+    "points": [
+      "解释源的组成及触发预检的条件",
+      "检查允许的来源、方法和请求头与实际请求是否一致"
+    ],
+    "phase": "tech_foundation",
+    "skill": "networking",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:bundler",
+    "topic": "前端构建",
+    "members": [
+      "local:ccabf5c9152913a9",
+      "web:91"
+    ],
+    "text": "引入一个日期组件后首屏包翻倍，你会怎么定位并调整构建方式？",
+    "points": [
+      "看模块依赖与重复引入的组成",
+      "比较按需加载、分包和无用代码消除的实际收益"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:http",
+    "topic": "HTTP 响应与缓存",
+    "members": [
+      "local:15ce1e7b24de1234",
+      "web:189"
+    ],
+    "text": "上线新版本后，部分用户仍打开旧页面。你会如何检查跳转链和缓存策略？",
+    "points": [
+      "追踪响应状态、缓存头与资源版本",
+      "分别为入口文档和带内容哈希的资源设计更新策略"
+    ],
+    "phase": "tech_foundation",
+    "skill": "networking",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:layout",
+    "topic": "CSS 布局",
+    "members": [
+      "local:806238072713c300",
+      "web:99",
+      "web:96",
+      "web:104",
+      "web:78"
+    ],
+    "text": "商品卡片有长标题和固定尺寸图片，窄屏出现横向滚动。如何实现自适应排列？",
+    "points": [
+      "分析盒模型、最小内容宽度和溢出来源",
+      "选择布局方式并验证长文案和不同视口"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:delivery",
+    "topic": "网页交付",
+    "members": [
+      "web:40",
+      "web:37"
+    ],
+    "text": "举一个你参与上线的页面，你怎样把设备性能或搜索收录等约束转成具体验收条件？",
+    "points": [
+      "明确体验目标与工程约束",
+      "按原型、实现、发布和监测说明验收标准"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:adapt",
+    "topic": "多场景页面适配",
+    "members": [
+      "web:62",
+      "web:89"
+    ],
+    "text": "同一张发票页面既要切换中英文，又要打印成纸质单据，如何避免内容截断？",
+    "points": [
+      "分离文案与格式化逻辑，覆盖长度差异",
+      "用打印样式处理分页并做真实预览"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:a11y",
+    "topic": "无障碍交互",
+    "members": [
+      "web:52",
+      "web:85"
+    ],
+    "text": "抽屉关闭后，键盘和读屏软件仍能进入里面的控件。如何修复并验证？",
+    "points": [
+      "区分视觉隐藏、焦点顺序和辅助技术可见性",
+      "安排打开与关闭时的焦点管理并实测"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:html",
+    "topic": "HTML 文档语义",
+    "members": [
+      "web:58",
+      "web:64"
+    ],
+    "text": "一段旧页面迁移后布局不一致，脚本还依赖元素上的业务标记。如何规范文档与数据传递？",
+    "points": [
+      "确认文档模式与语义结构",
+      "区分标准属性、数据属性和应用状态"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:css-match",
+    "topic": "CSS 选择器与默认样式",
+    "members": [
+      "web:74",
+      "web:95",
+      "web:75",
+      "web:94"
+    ],
+    "text": "全局样式升级后，按钮的文字和伪元素颜色不一致。你如何判断哪些规则最终生效？",
+    "points": [
+      "检查选择器匹配、继承和层叠优先级",
+      "用开发者工具对照计算样式后缩小影响范围"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:events",
+    "topic": "DOM 事件传播",
+    "members": [
+      "web:110",
+      "web:133"
+    ],
+    "text": "表格每行都有操作按钮，新增行也要能响应。怎样在表格上统一处理且避免点击图标时误判？",
+    "points": [
+      "说明冒泡路径和实际目标与监听节点的差别",
+      "定位最近的操作元素并限定处理范围"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:js-values",
+    "topic": "JavaScript 值与比较",
+    "members": [
+      "web:137",
+      "web:116"
+    ],
+    "text": "表单把 0、空字符串、未填写和空值都当成未设置，如何重写判断并测试？",
+    "points": [
+      "区分空值、假值和隐式转换",
+      "根据业务约定设计显式判断与边界用例"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:async",
+    "topic": "异步与事件循环",
+    "members": [
+      "web:158",
+      "web:150",
+      "web:159"
+    ],
+    "text": "按钮点击后同时更新文本、安排 Promise 回调和零延时定时器，界面为何未按日志顺序刷新？",
+    "points": [
+      "分清同步执行、微任务与后续任务",
+      "说明渲染机会及长任务的影响"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:enhance",
+    "topic": "浏览器兼容",
+    "members": [
+      "web:42",
+      "web:126"
+    ],
+    "text": "部分浏览器缺少新的分享接口，你怎样让所有用户都能完成分享？",
+    "points": [
+      "先提供基础交互再按能力增强",
+      "判断能力可用性并处理用户取消和调用失败"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:layers",
+    "topic": "动画与层叠上下文",
+    "members": [
+      "web:53",
+      "web:77"
+    ],
+    "text": "弹窗加上缩放动画后，无论怎样增加内部菜单的层级都被导航遮挡。为什么？",
+    "points": [
+      "定位变换等属性创建的层叠上下文",
+      "调整层级所在容器并验证动效前后关系"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:storage",
+    "topic": "浏览器存储",
+    "members": [
+      "web:66"
+    ],
+    "text": "多标签页要共享主题设置，但每个标签页草稿独立。关闭浏览器后各自应如何处理？",
+    "points": [
+      "比较存储范围、生命周期和跨页同步",
+      "说明容量、缺失数据与隐私模式下的兜底"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:binding",
+    "topic": "函数调用与 this",
+    "members": [
+      "web:111",
+      "web:123",
+      "web:124"
+    ],
+    "text": "把对象方法传给定时器后读不到实例字段，而直接调用正常。你会如何解释和修正？",
+    "points": [
+      "说明调用位置和接收者的关系",
+      "比较包装函数、绑定和显式调用的适用时机"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:prototype",
+    "topic": "原型与继承",
+    "members": [
+      "web:112"
+    ],
+    "text": "两个实例共享了本应独立的数组，修改一个会影响另一个。问题可能出在哪？",
+    "points": [
+      "说明自有属性与原型链查找",
+      "将可变状态放回实例并验证隔离"
+    ],
+    "phase": "tech_foundation",
+    "skill": "javascript",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:push",
+    "topic": "实时通信",
+    "members": [
+      "web:180"
+    ],
+    "text": "比分直播大部分时间由服务端推送，弱网络下常断线。如何选通信方式并恢复遗漏消息？",
+    "points": [
+      "比较单向、双向与轮询机制的成本",
+      "说明重连、序号和数据补齐策略"
+    ],
+    "phase": "tech_foundation",
+    "skill": "networking",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:be-intro",
+    "topic": "后端经历表达",
+    "members": [
+      "local:ace1e3383b7e8c94",
+      "local:8e33bf505493fb19"
+    ],
+    "text": "请用一项你参与过的服务交付，简短介绍自己的后端技术优势和本人职责。",
+    "points": [
+      "概括服务目标和本人负责的模块。",
+      "用一个具体行动或交付成果支撑自己的优势。"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:service",
+    "topic": "服务容量设计",
+    "members": [
+      "local:f3e68f4f6248bef9",
+      "local:939d66eb473a504f"
+    ],
+    "text": "请以你做过的活动或服务为例，说明你如何用实际的请求路径和压测数据校准容量估算？",
+    "points": [
+      "从峰值请求量、读写比例和热点分布拆解路径，用压测结果估算单节点能力与所需余量。",
+      "结合缓存命中率与回源压力判断瓶颈，给出扩容或降级触发条件。"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:sql-speed",
+    "topic": "慢查询优化",
+    "members": [
+      "local:f765e5f11f40af60",
+      "mysql:966",
+      "mysql:974",
+      "mysql:539",
+      "mysql:1019"
+    ],
+    "text": "订单管理页只在翻到很后面的页码才变慢，你会怎样收集证据并改写查询？",
+    "points": [
+      "对照执行计划、扫描行数和返回列",
+      "比较基于游标的翻页与延迟关联的约束"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:incident",
+    "topic": "后端故障排查",
+    "members": [
+      "local:160fe2c2f60b9969"
+    ],
+    "text": "讲一次你参与处理的局部超时故障，你如何确定影响范围并选择止损方式？",
+    "points": [
+      "按版本、分区和下游依赖定位异常",
+      "说明止损决策、修复验证及预防措施"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:api",
+    "topic": "接口设计",
+    "members": [
+      "local:6cc5b9ac914b9980",
+      "local:ee830990c24e82fd"
+    ],
+    "text": "客户端网络断开后会重复提交创建订单请求，你如何设计接口语义和返回结果？",
+    "points": [
+      "明确资源标识、方法与状态码",
+      "说明幂等键的存储、并发冲突及重试行为"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:consistency",
+    "topic": "分布式一致性",
+    "members": [
+      "local:d4b15a2f8ebee15b",
+      "local:17f3fc68d0ca47bf"
+    ],
+    "text": "扣款已成功但积分服务暂不可用，怎样让用户看到可信的状态并最终对账？",
+    "points": [
+      "定义业务不变量和可接受的延迟",
+      "给出补偿、重试和核对的边界"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:index",
+    "topic": "索引设计",
+    "members": [
+      "local:fcbba45351e20e8b",
+      "mysql:406",
+      "mysql:434",
+      "mysql:445",
+      "mysql:476",
+      "mysql:543",
+      "mysql:551",
+      "mysql:449",
+      "mysql:466"
+    ],
+    "text": "订单表按用户查最近十笔已支付订单，常常要排序并回表。你会怎样设计和验证索引？",
+    "points": [
+      "按等值过滤、排序与返回字段分析索引顺序",
+      "用执行计划评估扫描、回表和写入代价"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis-types",
+    "topic": "Redis 数据结构",
+    "members": [
+      "local:308c33e321fdbe7e",
+      "redis:201",
+      "redis:314",
+      "redis:333",
+      "redis:345"
+    ],
+    "text": "活动积分榜需要实时加分、查询个人名次和前百名。你如何组织数据并处理同分？",
+    "points": [
+      "比较有序集合与普通键值的查询成本",
+      "定义更新原子性和同分排名规则"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:jobs",
+    "topic": "异步任务与消息",
+    "members": [
+      "local:b3d58a57633a232f",
+      "redis:164",
+      "redis:173"
+    ],
+    "text": "延迟关单任务偶尔重复执行或未执行，你会怎样设计投递、确认和补偿？",
+    "points": [
+      "解释任务到期、领取及确认的时序",
+      "处理重试、幂等和超时恢复"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:partition",
+    "topic": "系统拆分",
+    "members": [
+      "local:eba5f22fdc47802f",
+      "mysql:1015",
+      "mysql:1023"
+    ],
+    "text": "交易系统历史数据增长后拖慢在线请求。如何决定先拆服务还是先拆数据？",
+    "points": [
+      "根据读写热点和业务边界衡量拆分成本",
+      "说明迁移核验、路由与回滚计划"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:concurrency",
+    "topic": "并发调度",
+    "members": [
+      "local:1d7da91e86e9a471"
+    ],
+    "text": "请求要聚合三个独立慢接口，如何控制总体等待时间和线程占用？",
+    "points": [
+      "区分等待与计算，评估并发执行模型",
+      "说明并发上限、超时取消与部分失败"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:identity",
+    "topic": "登录状态管理",
+    "members": [
+      "local:d478265d2f448e0c"
+    ],
+    "text": "用户在电脑退出后，希望手机仍保持登录。服务端应如何区分会话并管理有效期？",
+    "points": [
+      "比较服务端状态与签名令牌的生命周期",
+      "说明设备粒度的退出、续期和失效处理"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:deploy",
+    "topic": "服务发布",
+    "members": [
+      "local:19057c7176c441d5"
+    ],
+    "text": "容器发布期间短暂出现请求失败，如何协调实例启动、接流量和退出的顺序？",
+    "points": [
+      "解释就绪检查与存活检查的职责",
+      "设计滚动更新、连接排空与回退验证"
+    ],
+    "phase": "tech_foundation",
+    "skill": "system_design",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:jvm",
+    "topic": "Java 执行机制",
+    "members": [
+      "java:15",
+      "java:220",
+      "java:86",
+      "java:113",
+      "java:134"
+    ],
+    "text": "同一 Java 服务有的实例常驻、有的只运行几秒。选择编译和运行方式时会比较什么？",
+    "points": [
+      "说明字节码、即时编译与提前编译的区别",
+      "结合启动耗时、预热与稳态吞吐做实验"
+    ],
+    "phase": "tech_foundation",
+    "skill": "java",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:java-flow",
+    "topic": "Java 方法与控制流",
+    "members": [
+      "java:473",
+      "java:1227"
+    ],
+    "text": "写一个接收可变数量参数的校验方法，跳过空项并在首个非法值处停止，你会如何组织控制流？",
+    "points": [
+      "说明可变参数的数组表示与空输入语义",
+      "区分跳过本次循环、退出循环与方法返回"
+    ],
+    "phase": "tech_foundation",
+    "skill": "java",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:wrapper",
+    "topic": "Java 基本类型与装箱",
+    "members": [
+      "java:567",
+      "java:635",
+      "java:663",
+      "java:754"
+    ],
+    "text": "两个数值相同的 Integer 比较结果偶尔不同，参与加法时还可能抛异常。原因是什么？",
+    "points": [
+      "区分引用相等、数值相等与包装缓存",
+      "解释自动拆箱和空引用处理"
+    ],
+    "phase": "tech_foundation",
+    "skill": "java",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:java-object",
+    "topic": "Java 实例与类成员",
+    "members": [
+      "java:920",
+      "java:986",
+      "java:1090",
+      "java:1112",
+      "java:1145"
+    ],
+    "text": "每个对象需要独立计数，同时还要共享一个总计数。该怎样分配字段和方法，哪些调用会动态分派？",
+    "points": [
+      "区分类成员、实例成员和局部变量生命周期",
+      "说明实例方法重写与静态方法隐藏的差别"
+    ],
+    "phase": "tech_foundation",
+    "skill": "java",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:precision",
+    "topic": "Java 数值精度",
+    "members": [
+      "java:902",
+      "java:849",
+      "java:880"
+    ],
+    "text": "用 Java 汇总百万笔交易后，总额与逐笔结算有微小差异。你会检查什么？",
+    "points": [
+      "检查表示范围、浮点误差及转换路径",
+      "说明十进制构造方式和一致的舍入规则"
+    ],
+    "phase": "tech_foundation",
+    "skill": "java",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:schema",
+    "topic": "关系建模与字段设计",
+    "members": [
+      "mysql:16",
+      "mysql:103",
+      "mysql:113",
+      "mysql:121",
+      "mysql:176",
+      "mysql:200",
+      "mysql:161"
+    ],
+    "text": "会员表需要保存前导零编号、可选昵称、消费金额和注册时间，如何选择字段类型？",
+    "points": [
+      "根据长度、精度和时区选择类型",
+      "区分缺失与空字符串并说明约束"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:engine",
+    "topic": "MySQL 存储引擎",
+    "members": [
+      "mysql:252",
+      "mysql:310"
+    ],
+    "text": "一张日志表将用于在线交易核对，选引擎时你会验证哪些能力？",
+    "points": [
+      "比较事务、并发控制和恢复需求",
+      "结合读写模式验证吞吐和维护成本"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:isolation",
+    "topic": "事务隔离与读视图",
+    "members": [
+      "mysql:628",
+      "mysql:756",
+      "mysql:675",
+      "mysql:711",
+      "mysql:720",
+      "mysql:740",
+      "mysql:774",
+      "mysql:865"
+    ],
+    "text": "同一事务里先查库存，再锁定同一行时看到了不同数量。如何解释和验证？",
+    "points": [
+      "区分快照读、当前读与读视图",
+      "给出双会话时序并说明隔离级别影响"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:locks",
+    "topic": "MySQL 锁",
+    "members": [
+      "mysql:784",
+      "mysql:811",
+      "mysql:795",
+      "mysql:801",
+      "mysql:836"
+    ],
+    "text": "批量更新一段范围的记录时，另一事务插入新行也在等待。如何定位锁的范围？",
+    "points": [
+      "结合访问索引、隔离级别和扫描区间解释加锁",
+      "利用等待关系验证并缩短事务"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis",
+    "topic": "Redis 选型",
+    "members": [
+      "redis:15",
+      "redis:31",
+      "redis:95",
+      "redis:150",
+      "redis:113"
+    ],
+    "text": "多实例应用将热点字典从本地缓存迁到 Redis，哪些场景下反而可能变慢？",
+    "points": [
+      "拆解网络、序列化与内存访问开销",
+      "比较更新一致性、可用性与维护成本"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis-expiry",
+    "topic": "Redis 过期与淘汰",
+    "members": [
+      "redis:591",
+      "redis:616",
+      "redis:636",
+      "redis:711",
+      "redis:723"
+    ],
+    "text": "一批缓存午夜同时失效后数据库负载陡增，内存却没有立即下降。如何解释并优化？",
+    "points": [
+      "区分逻辑过期、物理清理与内存淘汰",
+      "说明分散到期时间和限制并发回源"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis-write",
+    "topic": "缓存并发与一致性",
+    "members": [
+      "redis:125",
+      "redis:160"
+    ],
+    "text": "商品更新同时发生缓存重建，旧价格又被写回缓存。如何复现并改进？",
+    "points": [
+      "画出写库、失效、回源的交错顺序",
+      "比较版本校验、互斥重建和失败补偿"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis-count",
+    "topic": "Redis 用户统计",
+    "members": [
+      "redis:373",
+      "redis:412",
+      "redis:433"
+    ],
+    "text": "需要同时展示每日独立访客估计值和单个用户连续签到天数，如何选结构？",
+    "points": [
+      "区别近似基数统计与精确成员判断",
+      "分析标识映射、误差和空间成本"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:redis-io",
+    "topic": "Redis 线程模型",
+    "members": [
+      "redis:474",
+      "redis:526"
+    ],
+    "text": "客户端连接数增长后延迟上升，但单条命令很快。如何定位网络处理与命令执行的瓶颈？",
+    "points": [
+      "区分套接字读写和命令执行路径",
+      "比较连接数、请求大小和慢命令指标"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:algo-intro",
+    "topic": "算法经历表达",
+    "members": [
+      "local:714a6596f271828c",
+      "local:223678c63e05321c"
+    ],
+    "text": "向业务负责人介绍你最熟悉的一项算法工作。怎样说明它比原方案更值得投入？",
+    "points": [
+      "说明问题、基线和本人贡献",
+      "把技术变化和业务约束联系起来"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:research",
+    "topic": "算法落地",
+    "members": [
+      "local:201675de74722a01",
+      "local:a369a4f1fb1d29f9"
+    ],
+    "text": "新论文在公开数据上领先，但线上预算有限。你会怎样安排复现、验证与上线？",
+    "points": [
+      "建立公平基线并检查数据差异",
+      "给出成本、收益与回退条件"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:model-perf",
+    "topic": "模型性能优化",
+    "members": [
+      "local:25bbe322a64d6c34"
+    ],
+    "text": "回忆一次你参与的模型降本实验，你怎样说明节省了哪些资源，以及模型效果是否仍达标？",
+    "points": [
+      "按计算、带宽和批次拆解耗时",
+      "用相同测试集比较优化前后质量和资源成本"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:features",
+    "topic": "特征处理",
+    "members": [
+      "local:6cc9fac0e8bff13b",
+      "local:cae8d48b28fc6b72"
+    ],
+    "text": "某个连续特征在训练集和线上取值范围不同，你会如何排查和调整预处理？",
+    "points": [
+      "核对特征口径、分布漂移和缺失处理",
+      "仅在训练集拟合变换并复用相同参数"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:generalize",
+    "topic": "泛化与验证",
+    "members": [
+      "local:cf7f8df14ebe76ac",
+      "local:26627d94cd770e3e",
+      "local:ab2bee30cb559800"
+    ],
+    "text": "离线随机切分效果很好，按时间切分后大幅下降。如何判断是过拟合还是数据泄漏？",
+    "points": [
+      "检查时间依赖、重复样本与特征可用时点",
+      "设计分组或滚动验证并比较训练与验证误差"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:optim",
+    "topic": "训练收敛",
+    "members": [
+      "local:ab065215c4c18966",
+      "transformer:762",
+      "transformer:2309"
+    ],
+    "text": "扩大批量后训练初期损失剧烈震荡，如何系统排查？",
+    "points": [
+      "检查学习率、梯度范数及数据分布",
+      "用单变量实验验证预热、裁剪或优化器设置"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ranking",
+    "topic": "不均衡分类评估",
+    "members": [
+      "local:f739777a9ec7845c",
+      "local:efd0a043930813a9",
+      "local:a35a2ecc9bcc8ea4"
+    ],
+    "text": "推荐模型点击率很低，准确率很高却几乎不推荐新内容。应如何重设评估？",
+    "points": [
+      "区分排序能力、阈值与类别不平衡",
+      "结合业务代价检查精确率、召回率和校准"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:alignment",
+    "topic": "模型适配与对齐",
+    "members": [
+      "local:469a5fd2f349acf7",
+      "rag:2396"
+    ],
+    "text": "客服需要稳定使用品牌语气，还要回答每天变化的条款。如何分配训练与知识更新工作？",
+    "points": [
+      "区分行为对齐和外部事实更新",
+      "单独评测风格、一致性与事实准确性"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:rag-pipeline",
+    "topic": "RAG 架构",
+    "members": [
+      "local:d2419cb6e37b7342",
+      "rag:17",
+      "rag:43",
+      "rag:909",
+      "rag:1124",
+      "rag:1711"
+    ],
+    "text": "文档中有跨页表格和多跳引用，你会如何设计从提问到带出处回答的链路？",
+    "points": [
+      "说明数据解析、索引、召回和生成的分工",
+      "解释复杂检索的触发条件和引用验证"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:embeddings",
+    "topic": "向量检索",
+    "members": [
+      "rag:89",
+      "rag:123",
+      "rag:669"
+    ],
+    "text": "替换向量模型后老文档很难再被搜到，如何定位并平滑迁移？",
+    "points": [
+      "检查向量空间、维度、归一化及距离度量",
+      "准备重建索引和双路对照测试"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:chunks",
+    "topic": "分块与上下文",
+    "members": [
+      "rag:204",
+      "rag:554",
+      "rag:1868"
+    ],
+    "text": "检索命中了规则的一句话，却遗漏了下一段例外条款，怎么调整？",
+    "points": [
+      "分析切分边界、重叠和父子段落关系",
+      "评估补充上下文对完整性、噪声与成本的影响"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:retrieval",
+    "topic": "召回与重排",
+    "members": [
+      "rag:235",
+      "rag:431",
+      "rag:2528",
+      "rag:2701"
+    ],
+    "text": "用户既用产品编号也用口语描述，单一检索方法经常漏掉答案。你如何组合召回并验证？",
+    "points": [
+      "对比精确匹配、语义召回和查询改写",
+      "区分召回覆盖与重排质量的评测"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:rag-update",
+    "topic": "知识更新与隔离",
+    "members": [
+      "rag:296",
+      "rag:1967",
+      "rag:2861"
+    ],
+    "text": "共享知识库中一份文档改了可见范围，但旧回答还在缓存中。如何保证更新一致？",
+    "points": [
+      "让索引、缓存和来源版本关联",
+      "核对用户范围与内容可见性并测试变更后结果"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:rag-observe",
+    "topic": "RAG 排查",
+    "members": [
+      "rag:1345",
+      "rag:1575"
+    ],
+    "text": "智能助手上线后回答质量下降且耗时增加，如何把问题定位到链路中的具体步骤？",
+    "points": [
+      "记录检索、排序和生成各阶段的可比较指标",
+      "用固定问题回放区分数据变化与服务变化"
+    ],
+    "phase": "tech_foundation",
+    "skill": "rag",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:transformer",
+    "topic": "Transformer 结构",
+    "members": [
+      "local:6787681d1ebe377c",
+      "transformer:20",
+      "transformer:97",
+      "transformer:596",
+      "transformer:2104",
+      "transformer:1426"
+    ],
+    "text": "给定一段工单文本，比较构建分类器和自动回复模型时需要保留的结构。",
+    "points": [
+      "说明分词、上下文表示和前馈层的作用",
+      "区分双向编码与自回归生成的信息可见性"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:attention",
+    "topic": "注意力机制",
+    "members": [
+      "transformer:321",
+      "transformer:198",
+      "transformer:985",
+      "transformer:2470",
+      "transformer:1410"
+    ],
+    "text": "翻译模型解码时，如何区分对历史输出与原文的注意力？多头共享键值会改变什么？",
+    "points": [
+      "交代查询、键、值分别来自哪里及掩码作用",
+      "说明多头表示与共享键值的成本取舍"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:positions",
+    "topic": "位置编码",
+    "members": [
+      "transformer:459",
+      "transformer:1131",
+      "transformer:1454"
+    ],
+    "text": "把短文本模型用于更长序列后，模型混淆了相距很远的两个段落。如何分析位置信息？",
+    "points": [
+      "说明顺序或相对距离如何进入注意力计算",
+      "设计跨长度评测，检查外推和训练分布"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:inference",
+    "topic": "长序列推理",
+    "members": [
+      "transformer:1694",
+      "transformer:2190",
+      "transformer:1471",
+      "transformer:1918",
+      "transformer:2722"
+    ],
+    "text": "多轮对话越长，显存压力和生成延迟越明显。你如何区分预填充与解码的瓶颈？",
+    "points": [
+      "拆解注意力中间量和键值缓存占用",
+      "按阶段比较减少访存、压缩缓存和解码加速"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:norm",
+    "topic": "残差与归一化",
+    "members": [
+      "transformer:2266",
+      "transformer:2369",
+      "transformer:1440"
+    ],
+    "text": "模型加深后不易训练，如何通过归一化位置和残差路径解释这一现象？",
+    "points": [
+      "比较不同归一化位置下的梯度路径",
+      "用激活和梯度统计验证稳定性"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:efficient-seq",
+    "topic": "高效序列建模",
+    "members": [
+      "transformer:1303",
+      "transformer:3016"
+    ],
+    "text": "设备要持续处理长时间传感器序列，内存预算固定。如何比较状态递推和注意力方案？",
+    "points": [
+      "比较随序列长度变化的状态与计算开销",
+      "讨论远距离信息保留及任务质量验证"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:scale",
+    "topic": "模型扩展与计算预算",
+    "members": [
+      "transformer:1576",
+      "transformer:2068"
+    ],
+    "text": "固定算力下，应该扩大稠密模型、增加训练数据，还是改用稀疏专家？",
+    "points": [
+      "区分总参数、激活参数与训练计算量",
+      "用小规模试验估算效果并计入通信开销"
+    ],
+    "phase": "tech_foundation",
+    "skill": "machine_learning",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:data-intro",
+    "topic": "分析经历表达",
+    "members": [
+      "local:7a18d016946cf197",
+      "local:d5142924d256f7d2"
+    ],
+    "text": "请用一个业务问题介绍你的数据分析优势，如何说明结果确实影响了决策？",
+    "points": [
+      "明确问题、数据与本人负责的工作",
+      "区分分析建议、采纳情况和可验证结果"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:data-business",
+    "topic": "业务分析沟通",
+    "members": [
+      "local:73396baa403a2c05",
+      "local:f4e03a1ffa0dc67a"
+    ],
+    "text": "回忆一次运营需要决定活动是否继续的经历，你怎样把业务诉求转成可验证的问题？",
+    "points": [
+      "先明确后续决策和评价标准",
+      "说明基线、样本局限和适合业务方的结论"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:metrics",
+    "topic": "指标拆解",
+    "members": [
+      "local:d1948a1818b789d7",
+      "local:6ee9313d2ea379d7"
+    ],
+    "text": "注册人数上涨，七日留存人数却下降。你会怎样搭建漏斗和分群看板？",
+    "points": [
+      "用完成七天观察的同一注册队列计算留存率，核对人数、事件定义和窗口是否一致。",
+      "分渠道或人群对照注册到激活的漏斗和第七日回访，区分流量结构变化与组内下降。"
+    ],
+    "phase": "tech_foundation",
+    "skill": "data_analysis",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:data-quality",
+    "topic": "数据质量",
+    "members": [
+      "local:a9e73b7d947ea56f",
+      "local:f9d53c40801a2bbf"
+    ],
+    "text": "日报的收入在凌晨突降，第二天下午又自行恢复。你会如何验证数据可信度？",
+    "points": [
+      "核对源表、延迟、缺失与重复记录",
+      "比较不同窗口并给出补数和告警方案"
+    ],
+    "phase": "tech_foundation",
+    "skill": "data_analysis",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:window",
+    "topic": "SQL 窗口函数",
+    "members": [
+      "local:1e96cc29c996199a"
+    ],
+    "text": "要输出每个门店每日销售额、月内累计额与前一日差额，怎样组织 SQL？",
+    "points": [
+      "先对齐日粒度并说明日期缺口处理",
+      "正确设置分区、排序、窗口边界与偏移"
+    ],
+    "phase": "tech_foundation",
+    "skill": "database",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ab",
+    "topic": "实验与统计推断",
+    "members": [
+      "local:2203ab11988f45cf",
+      "local:249f9a86d4925303"
+    ],
+    "text": "实验组整体转化更高，但在每个渠道内都更低。你会建议发布吗？",
+    "points": [
+      "核查随机分流、渠道构成和分层权重",
+      "解释汇总偏差并量化不确定性"
+    ],
+    "phase": "tech_foundation",
+    "skill": "data_analysis",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:warehouse",
+    "topic": "数据加工与分层",
+    "members": [
+      "local:14a7285e69c3bde3",
+      "local:3c7e165244e518aa"
+    ],
+    "text": "每天有大量原始订单和少量迟到修订，如何兼顾离线加工与灵活查询？",
+    "points": [
+      "划分原始、明细、汇总的数据责任",
+      "按规模评估计算工具并处理增量幂等"
+    ],
+    "phase": "tech_foundation",
+    "skill": "data_analysis",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:dataviz",
+    "topic": "数据可视化",
+    "members": [
+      "local:8ded5f8804c80845"
+    ],
+    "text": "一个看板同时服务高管和一线运营，如何让两者都能发现异常并理解原因？",
+    "points": [
+      "按决策目的选择概览与下钻层级",
+      "处理刻度、对照基准和异常标注"
+    ],
+    "phase": "tech_foundation",
+    "skill": "data_analysis",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:pm-intro",
+    "topic": "产品经历表达",
+    "members": [
+      "local:2868f668c0d9bb9a",
+      "local:fbceb92a3f93a710"
+    ],
+    "text": "用一次产品决策介绍自己的优势，当时你承担了哪些关键责任？",
+    "points": [
+      "说明目标用户、问题和个人职责",
+      "给出取舍依据与可核对的反馈"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:pm-discovery",
+    "topic": "产品定位",
+    "members": [
+      "local:0e1a5ad83b1c3e53",
+      "local:50048b27e0cc96f2",
+      "local:c4ded9d6bc87b1a8"
+    ],
+    "text": "把个人笔记工具扩展到企业团队时，你会如何确认用户真正需要的第一项协作能力？",
+    "points": [
+      "分别核对使用者、购买者与管理者的任务，收集现有协作成本和替代方案。",
+      "用最小原型或小范围试用验证真实使用意愿，说明什么结果会让你推翻假设。"
+    ],
+    "phase": "tech_foundation",
+    "skill": "product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:priority",
+    "topic": "需求优先级",
+    "members": [
+      "local:c23e75f2f0b5900c",
+      "local:c5076fc1fc5c3db4"
+    ],
+    "text": "研发只剩一周，大客户定制与新用户引导只能选一个，你如何说服双方？",
+    "points": [
+      "明确关键目标、收益、成本与风险",
+      "解释决策依据、推迟项安排和复盘节点"
+    ],
+    "phase": "tech_foundation",
+    "skill": "product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:pm-metrics",
+    "topic": "产品效果评估",
+    "members": [
+      "local:f856c224b54ef01d",
+      "local:cf7cbf135081da08"
+    ],
+    "text": "推荐功能提升了点击率，但退款增多。你会如何判断是否继续推广？",
+    "points": [
+      "把点击率与成交、退款和净收益放在同一决策框架中，预先约定停止条件。",
+      "在可比人群中对照并等待退款窗口成熟，再评估分群增量和继续推广的风险。"
+    ],
+    "phase": "tech_foundation",
+    "skill": "product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:user-research",
+    "topic": "需求验证",
+    "members": [
+      "local:00337f6cbec45e53",
+      "local:4efe0f995e32ce82"
+    ],
+    "text": "用户访谈中多人要求批量导出，实际使用却很少。如何判断真实需求？",
+    "points": [
+      "还原具体任务并比较使用行为与口头诉求",
+      "设计低成本验证及明确的判定标准"
+    ],
+    "phase": "tech_foundation",
+    "skill": "product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:prd",
+    "topic": "需求与协作",
+    "members": [
+      "local:8dc1a4d1a199fa20",
+      "local:2f9efbc59b4bad68"
+    ],
+    "text": "设计和研发对一个异常状态的处理理解不同，你会怎样修改需求并推动验收？",
+    "points": [
+      "写清角色、前置条件、边界和异常路径",
+      "用实例和验收标准确认共同理解"
+    ],
+    "phase": "tech_foundation",
+    "skill": "product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ai-product",
+    "topic": "AI 产品设计",
+    "members": [
+      "local:3796b6e5e87b3979",
+      "rag:166"
+    ],
+    "text": "公司想让员工用对话查制度，第一期如何决定可回答的范围和转人工条件？",
+    "points": [
+      "明确用户任务、知识边界与来源展示",
+      "定义拒答、反馈和试点扩展的衡量方法"
+    ],
+    "phase": "tech_foundation",
+    "skill": "ai_product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ai-quality",
+    "topic": "AI 内容质量",
+    "members": [
+      "evaluation:20",
+      "evaluation:3898",
+      "evaluation:383"
+    ],
+    "text": "助手对正常咨询经常拒绝，对不确定的问题又给出肯定回答。你如何设定上线标准？",
+    "points": [
+      "针对正常、风险和信息不足的样本分别定义预期",
+      "结合人工复核测量误拒和错误回答的代价"
+    ],
+    "phase": "tech_foundation",
+    "skill": "ai_product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:rag-eval",
+    "topic": "AI 效果评测",
+    "members": [
+      "evaluation:200",
+      "evaluation:243",
+      "evaluation:1919",
+      "evaluation:3157",
+      "rag:1466",
+      "rag:2172"
+    ],
+    "text": "知识问答更新检索方案后，好评上涨但引用错误增多。你会怎样设计回归评测？",
+    "points": [
+      "构建按业务场景分层且版本固定的测试集",
+      "分开评估证据命中、答案依据和用户反馈"
+    ],
+    "phase": "tech_foundation",
+    "skill": "ai_product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ai-privacy",
+    "topic": "AI 数据隐私",
+    "members": [
+      "evaluation:81",
+      "evaluation:3966"
+    ],
+    "text": "团队计划用历史客服对话改进助手，如何决定哪些数据可用并验证处理效果？",
+    "points": [
+      "明确最小必要字段、脱敏和留存范围",
+      "用合成样本做隐私回归并安排人工复核"
+    ],
+    "phase": "tech_foundation",
+    "skill": "ai_product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:rag-cost",
+    "topic": "AI 产品成本",
+    "members": [
+      "rag:265"
+    ],
+    "text": "问答产品使用量翻倍，预算不变，你如何决定最值得优化的环节？",
+    "points": [
+      "拆分每次成功解决问题的检索、推理与人工成本",
+      "对照质量和延迟约束验证降本方案"
+    ],
+    "phase": "tech_foundation",
+    "skill": "ai_product",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:ops-intro",
+    "topic": "运维经历表达",
+    "members": [
+      "local:164db25fdb0a87e0",
+      "local:29866b58448eab51"
+    ],
+    "text": "请用一次稳定性改进介绍自己的职责，给出能让开发同事理解的结果。",
+    "points": [
+      "说明服务规模、风险及个人贡献",
+      "用可用性或交付指标说明前后变化"
+    ],
+    "phase": "introduction",
+    "skill": "communication",
+    "difficulty": 2
+  },
+  {
+    "id": "variant:capacity",
+    "topic": "容量规划",
+    "members": [
+      "local:07f23d7f64024175",
+      "local:af0505b144f8c1d7"
+    ],
+    "text": "大促流量预测波动很大，如何确定最低容量和弹性扩容边界？",
+    "points": [
+      "根据请求模型与单实例压测估算容量",
+      "说明冗余、扩容滞后和成本约束"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:cicd",
+    "topic": "持续交付",
+    "members": [
+      "local:9e99326b18591ee2",
+      "local:7daff48f19e1d809"
+    ],
+    "text": "结合一次你参与的发布流程调整，说明你怎样判断它是否减少了回滚又没有拖慢交付？",
+    "points": [
+      "定位失败阶段并分配自动检查和灰度策略",
+      "跟踪变更失败率、交付时间与恢复时间"
+    ],
+    "phase": "project_deep_dive",
+    "skill": "project_experience",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:sre",
+    "topic": "服务可靠性",
+    "members": [
+      "local:9d42be8cbbe4d28a",
+      "local:660d34cfcd84f314",
+      "local:e3fee0b4b1e096d2"
+    ],
+    "text": "接口平均延迟正常但客户反馈偶发长时间等待，你会如何调整监测和响应？",
+    "points": [
+      "从用户视角选取分位延迟、错误率与目标",
+      "结合链路定位、止损与告警复盘"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:k8s",
+    "topic": "集群服务通信",
+    "members": [
+      "local:a2e381d6878b7b61",
+      "local:a98959a3e4139db6"
+    ],
+    "text": "扩容后新增副本健康，却收不到请求。如何逐层检查集群中的流量路径？",
+    "points": [
+      "核对服务选择器、就绪状态与后端端点",
+      "按请求路径检查路由规则和观测数据"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:docker",
+    "topic": "容器网络与存储",
+    "members": [
+      "local:18791d8f3625ebf5"
+    ],
+    "text": "服务在容器内能访问，替换实例后文件消失且外部连接异常，怎么定位？",
+    "points": [
+      "区分容器文件层与持久化挂载",
+      "检查监听地址、端口映射和网络连接"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:iac",
+    "topic": "基础设施即代码",
+    "members": [
+      "local:adf1550b79311df2"
+    ],
+    "text": "测试与生产环境的配置逐渐偏离，怎样让变更可审查、可追溯？",
+    "points": [
+      "把公共定义和环境差异分开管理",
+      "在应用前检查变更计划并检测配置漂移"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  },
+  {
+    "id": "variant:linux",
+    "topic": "Linux 资源排查",
+    "members": [
+      "local:89b8ae8fdde16875"
+    ],
+    "text": "服务机器负载很高但 CPU 使用率并不高，下一步看哪些指标？",
+    "points": [
+      "区分可运行任务与不可中断等待",
+      "结合磁盘延迟、内存压力与具体进程交叉验证"
+    ],
+    "phase": "tech_foundation",
+    "skill": "cloud",
+    "difficulty": 3
+  }
+]

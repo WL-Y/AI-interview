@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FE-group-01",
+    "bank_id": "local:0310dd44f1716202",
+    "turns": [
+      {"answer": "闭包可以访问定义时外层的变量。"},
+      {"answer": "比如计数器，外层函数返回后，内部函数仍然引用并更新同一个计数变量。"}
+    ],
+    "initial": {"correctness": 2, "depth": 1, "reasoning": 1, "practicality": 1},
+    "updated": {"correctness": 2, "depth": 2, "reasoning": 1, "practicality": 3},
+    "basis": {
+      "depth": {"turn": 1, "quote": "外层函数返回后，内部函数仍然引用", "reason": "补充了变量仍可访问的时机"},
+      "practicality": {"turn": 1, "quote": "计数器", "reason": "补充具体使用场景"}
+    }
+  }
+]

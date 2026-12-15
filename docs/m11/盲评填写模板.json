@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "S001",
+    "role": "产品经理",
+    "question": "订阅升级与退款时，怎样避免权益状态与实际支付状态不一致？",
+    "answers": [
+      "我把支付状态和权益有效期分开记录，支付确认后按唯一交易号更新权限。对重复通知去重，退款根据剩余周期撤销或缩短权益。漏通知由定时对账修正，界面显示待确认，避免重复扣费。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S002",
+    "role": "数据分析师",
+    "question": "讲一次渠道归因实践，你怎样处理跨设备和多触点的重复归因？",
+    "answers": [
+      "多触点归因我没有做过，换题吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S003",
+    "role": "数据分析师",
+    "question": "讲一次你为行为日志设计会话切分的经历，怎么处理跨日和迟到事件？",
+    "answers": [
+      "我会根据具体业务情况切分，最好合理一点。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S004",
+    "role": "产品经理",
+    "question": "软件要进入多个国家，你怎样处理价格、时区和不同语言的显示问题？",
+    "answers": [
+      "所有货币都固定保留两位小数，直接在金额前面换个符号就能适配所有国家。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S005",
+    "role": "数据分析师",
+    "question": "解释一下漏斗分析和留存分析的常用方法。",
+    "answers": [
+      "我先按用户去重，限定同一会话内按顺序完成浏览、加购和支付，再算各环节转化。留存用首次支付日分群，看第七天再次购买人数占该群人数的比例，剔除观察期还不足七天的群。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S006",
+    "role": "前端工程师",
+    "question": "介绍一个你最近做的、最有技术挑战的前端项目。你遇到了什么技术难点，是如何解决的？",
+    "answers": [
+      "小组把地图组件放到了单独的工作线程处理数据，大家一起把卡顿问题解决了。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S007",
+    "role": "DevOps/SRE",
+    "question": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "answers": [
+      "我们组统一了时间源，平台同学配置了各机房的时钟同步服务。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S008",
+    "role": "数据分析师",
+    "question": "解释一下漏斗分析和留存分析的常用方法。",
+    "answers": [
+      "算次日留存时用第二天的全部活跃用户除以首日新增用户，不用检查两天是不是同一批人。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S009",
+    "role": "DevOps/SRE",
+    "question": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "answers": [
+      "机房校时我没接触过，换个题。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S010",
+    "role": "产品经理",
+    "question": "订阅升级与退款时，怎样避免权益状态与实际支付状态不一致？",
+    "answers": [
+      "这要看具体场景，支付流程最好做到万无一失。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S011",
+    "role": "DevOps/SRE",
+    "question": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "answers": [
+      "备份任务成功只说明任务执行完。我先和业务确认能丢失多久的数据以及多久要恢复，再在隔离环境恢复到指定时间点，核对行数、关键交易和业务可用时间，与两项目标分别比较。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S012",
+    "role": "产品经理",
+    "question": "针对低视力用户，你会如何改进并验证支付确认页的可用性？",
+    "answers": [
+      "页面尽量做得舒服一点，大家都能用就行。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S013",
+    "role": "前端工程师",
+    "question": "Webpack/Vite 的打包原理是什么？你做过哪些打包优化？",
+    "answers": [
+      "Vite 在开发时完全不会处理任何依赖，浏览器可以直接原生运行所有 TypeScript 源文件。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S014",
+    "role": "后端工程师",
+    "question": "说说你对 RESTful API 设计的理解。好的 API 设计有哪些原则？",
+    "answers": [
+      "这部分我没学过，我们换个题。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S015",
+    "role": "产品经理",
+    "question": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "answers": [
+      "运营组给营销推送设置了每日上限，团队还上线了免打扰时段。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S016",
+    "role": "DevOps/SRE",
+    "question": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "answers": [
+      "备份恢复这一块我不会，先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S017",
+    "role": "产品经理",
+    "question": "软件要进入多个国家，你怎样处理价格、时区和不同语言的显示问题？",
+    "answers": [
+      "金额保存币种和最小单位，按币种精度和地区格式展示；时间保存统一时间点，按用户时区转换。我会用夏令时切换、零小数货币、长译文和从右向左的界面做验收。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S018",
+    "role": "前端工程师",
+    "question": "Webpack/Vite 的打包原理是什么？你做过哪些打包优化？",
+    "answers": [
+      "开发时 Vite 按需转换模块，生产构建会打包。我用分析工具找出首屏大依赖，再改为路由动态导入，对比冷启动时的传输量与首屏渲染时间，防止分包后请求链过长。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S019",
+    "role": "前端工程师",
+    "question": "在你参与的项目中，你们的前端架构是怎样的？为什么选择这个架构？",
+    "answers": [
+      "我们架构挺先进的，选择它主要是因为好用。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S020",
+    "role": "算法工程师",
+    "question": "大模型（LLM）的 SFT、RLHF、DPO 分别是什么，有什么区别？",
+    "answers": [
+      "DPO 必须先单独训练一个显式奖励模型，再在线用 PPO 反复采样才能更新参数。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S021",
+    "role": "后端工程师",
+    "question": "消息队列（Kafka/RabbitMQ）在你的项目中是怎么用的？解决了什么问题？",
+    "answers": [
+      "消费者先确认消息再落库，即使中间宕机，队列也一定会重发已经确认过的消息。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S022",
+    "role": "数据分析师",
+    "question": "讲一次你为行为日志设计会话切分的经历，怎么处理跨日和迟到事件？",
+    "answers": [
+      "团队决定按半小时无操作切分会话，平台组每天回补昨天的日志。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S023",
+    "role": "后端工程师",
+    "question": "介绍一个你负责的、流量最大或逻辑最复杂的后端系统。架构是怎样的？",
+    "answers": [
+      "我们团队把读请求分到多个副本，做过一次大促保障，架构组负责整体方案。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S024",
+    "role": "前端工程师",
+    "question": "Webpack/Vite 的打包原理是什么？你做过哪些打包优化？",
+    "answers": [
+      "我把路由页面改成动态导入，构建时按路由拆分了资源包。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S025",
+    "role": "DevOps/SRE",
+    "question": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "answers": [
+      "我会尽量保持一致，一旦时间不对就处理。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S026",
+    "role": "数据分析师",
+    "question": "讲一次你为行为日志设计会话切分的经历，怎么处理跨日和迟到事件？",
+    "answers": [
+      "我按用户和事件时间排序，间隔超过半小时才新建会话，跨日保留上一条事件。迟到数据在两天窗口内重算并覆盖受影响的会话，再用跨午夜的样例核对时长和次数。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S027",
+    "role": "数据分析师",
+    "question": "你做过的最复杂的指标体系设计是什么？你是如何定义指标口径的？",
+    "answers": [
+      "把每天去重后的访客数相加，就一定等于整月去重访客数，跨天出现的人不影响。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S028",
+    "role": "算法工程师",
+    "question": "介绍一次你把学术界 paper 落地到实际业务中的经历。遇到了哪些 gap？",
+    "answers": [
+      "论文复现我还没有经验，跳过这道题。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S029",
+    "role": "数据分析师",
+    "question": "你做过的最复杂的指标体系设计是什么？你是如何定义指标口径的？",
+    "answers": [
+      "我把下单转化定义为当天完成下单的访客数除以当天访问的访客数。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S030",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "证书文件写到硬盘就必然立即替换所有进程内存中正在使用的证书，不用检查服务。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S031",
+    "role": "后端工程师",
+    "question": "你设计过哪些 API？如何保证 API 的稳定性、幂等性和向后兼容？",
+    "answers": [
+      "只要请求用 POST 方法，服务端即使不记录请求编号也会自动保证每次重试只创建一条订单。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S032",
+    "role": "产品经理",
+    "question": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "answers": [
+      "大家把服务通知单独分类，团队给活动推送设置了退订入口。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S033",
+    "role": "算法工程师",
+    "question": "大模型（LLM）的 SFT、RLHF、DPO 分别是什么，有什么区别？",
+    "answers": [
+      "我用示范答案做监督微调，让模型学会按要求输出。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S034",
+    "role": "算法工程师",
+    "question": "介绍一次你把学术界 paper 落地到实际业务中的经历。遇到了哪些 gap？",
+    "answers": [
+      "研究组复现了论文，工程组重写了预处理，后面一起交付到业务端了。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S035",
+    "role": "产品经理",
+    "question": "软件要进入多个国家，你怎样处理价格、时区和不同语言的显示问题？",
+    "answers": [
+      "我会先让用户选择界面语言，把文案抽成可翻译的资源。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S036",
+    "role": "算法工程师",
+    "question": "介绍一次你把学术界 paper 落地到实际业务中的经历。遇到了哪些 gap？",
+    "answers": [
+      "论文的效果很不错，我们做了不少适配，最后还可以。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S037",
+    "role": "前端工程师",
+    "question": "讲讲浏览器从输入 URL 到页面渲染的完整过程。",
+    "answers": [
+      "以首次 HTTPS 请求为例，浏览器解析域名、建连并协商 TLS，发请求后解析 HTML 和 CSS，生成布局，绘制并合成。阻塞脚本可能暂停解析，我会结合网络瀑布和主线程轨迹定位等待。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S038",
+    "role": "前端工程师",
+    "question": "讲讲浏览器从输入 URL 到页面渲染的完整过程。",
+    "answers": [
+      "域名先解析成地址，浏览器建立连接，拿到 HTML 后构建 DOM。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S039",
+    "role": "后端工程师",
+    "question": "设计一个短链接系统，需要考虑哪些方面？",
+    "answers": [
+      "找一个比较成熟的系统设计，能用就行。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S040",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "我按域名维护到期清单，在到期前分批自动申请和部署，失败及时告警。重载后逐个入口检查实际提供的证书序列号、域名和到期时间，失败就回到仍有效的上一版。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S041",
+    "role": "算法工程师",
+    "question": "说说你对 RAG（检索增强生成）的理解。RAG 解决了什么问题？",
+    "answers": [
+      "检索先从可更新的文档库找相关段落，生成时把段落和问题一起交给模型，适合频繁变化的内部知识。我会检查检索召回和回答是否有出处，检索错误仍然会导致错误回答。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S042",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "安排好时间就可以，具体操作按正常流程走。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S043",
+    "role": "产品经理",
+    "question": "针对低视力用户，你会如何改进并验证支付确认页的可用性？",
+    "answers": [
+      "低视力用户的场景我没做过，跳过吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S044",
+    "role": "DevOps/SRE",
+    "question": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "answers": [
+      "团队给主机加了时钟偏移告警，值班同学按流程处理了异常节点。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S045",
+    "role": "DevOps/SRE",
+    "question": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "answers": [
+      "备份脚本返回成功，就能百分之百保证数据可以恢复，而且恢复时间一定满足业务要求。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S046",
+    "role": "产品经理",
+    "question": "订阅升级与退款时，怎样避免权益状态与实际支付状态不一致？",
+    "answers": [
+      "到账通知每多收到一遍，就应该给用户再延长一个周期，即使交易编号完全相同。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S047",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "我会记录各域名的到期时间，提前一个月触发续期任务。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S048",
+    "role": "算法工程师",
+    "question": "说说你对 RAG（检索增强生成）的理解。RAG 解决了什么问题？",
+    "answers": [
+      "我会把文档切成段落并向量化，先找到和用户问题相关的片段。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S049",
+    "role": "前端工程师",
+    "question": "什么是微前端？你实际用过吗？它解决了什么问题？",
+    "answers": [
+      "微前端可以让开发更灵活，对公司来说很有价值。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S050",
+    "role": "DevOps/SRE",
+    "question": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "answers": [
+      "除了看任务状态，我也会定期抽取一份备份尝试恢复。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S051",
+    "role": "算法工程师",
+    "question": "说说你对 RAG（检索增强生成）的理解。RAG 解决了什么问题？",
+    "answers": [
+      "只要把检索结果拼进提示词，模型就绝不可能编造内容，哪怕检索结果都不相关。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S052",
+    "role": "前端工程师",
+    "question": "有没有遇到过让你印象深刻的前端 bug？讲讲排查过程和最终解决方案。",
+    "answers": [
+      "我们排查过登录白屏，组里做了版本回滚，最终恢复了页面。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S053",
+    "role": "后端工程师",
+    "question": "设计一个短链接系统，需要考虑哪些方面？",
+    "answers": [
+      "我用唯一序号转短码，写入时以短码为主键保存长地址和过期时间。读路径优先查缓存，失效后回源，热点用本地副本分流。允许修改目标时用临时重定向，避免客户端缓存旧地址。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S054",
+    "role": "算法工程师",
+    "question": "介绍一个你主导的最有挑战的算法项目。从问题定义到最终落地，完整过程是怎样的？",
+    "answers": [
+      "这一题涉及的完整落地流程我没做过，跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S055",
+    "role": "算法工程师",
+    "question": "大模型（LLM）的 SFT、RLHF、DPO 分别是什么，有什么区别？",
+    "answers": [
+      "SFT 用示范答案做监督学习。经典 RLHF 会从偏好对训练奖励模型，再用它优化策略。DPO 直接用偏好对和参考策略构造损失，避免单独训练奖励模型，但仍依赖偏好数据质量。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S056",
+    "role": "前端工程师",
+    "question": "什么是微前端？你实际用过吗？它解决了什么问题？",
+    "answers": [
+      "微前端的实际使用我说不上来，这题过吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S057",
+    "role": "产品经理",
+    "question": "针对低视力用户，你会如何改进并验证支付确认页的可用性？",
+    "answers": [
+      "我会让确认金额支持系统放大，按钮和背景拉开对比度。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S058",
+    "role": "数据分析师",
+    "question": "讲一次渠道归因实践，你怎样处理跨设备和多触点的重复归因？",
+    "answers": [
+      "归因主要看数据情况，我会综合考虑各种因素。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S059",
+    "role": "数据分析师",
+    "question": "讲一次渠道归因实践，你怎样处理跨设备和多触点的重复归因？",
+    "answers": [
+      "团队把多个渠道的触点合并，数据组按最后一次点击做了归因。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S060",
+    "role": "后端工程师",
+    "question": "介绍一个你负责的、流量最大或逻辑最复杂的后端系统。架构是怎样的？",
+    "answers": [
+      "团队把访问拆到了不同的服务，架构组安排了读写分离和缓存。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S061",
+    "role": "前端工程师",
+    "question": "讲讲浏览器从输入 URL 到页面渲染的完整过程。",
+    "answers": [
+      "浏览器必须等所有图片和字体都下载完才会开始解析 HTML，解析前不会发出任何子资源请求。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S062",
+    "role": "算法工程师",
+    "question": "介绍一个你主导的最有挑战的算法项目。从问题定义到最终落地，完整过程是怎样的？",
+    "answers": [
+      "项目挺有挑战的，做了好几轮实验，最后也上线了。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S063",
+    "role": "后端工程师",
+    "question": "你设计过哪些 API？如何保证 API 的稳定性、幂等性和向后兼容？",
+    "answers": [
+      "我给创建订单接口增加请求编号，按租户和编号建立唯一约束，在同一事务里保存订单与请求摘要。重复请求返回原订单，载荷不同时拒绝。新字段设默认值，并用旧客户端做合同测试。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S064",
+    "role": "数据分析师",
+    "question": "解释一下漏斗分析和留存分析的常用方法。",
+    "answers": [
+      "我会先拆成浏览、下单、支付三个步骤，看用户在哪个环节流失。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S065",
+    "role": "后端工程师",
+    "question": "说说你对 RESTful API 设计的理解。好的 API 设计有哪些原则？",
+    "answers": [
+      "接口应该统一、好懂，开发者用起来舒服就行。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S066",
+    "role": "后端工程师",
+    "question": "消息队列（Kafka/RabbitMQ）在你的项目中是怎么用的？解决了什么问题？",
+    "answers": [
+      "我把发送通知放进异步队列，订单主流程不用等待短信服务。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S067",
+    "role": "前端工程师",
+    "question": "在你参与的项目中，你们的前端架构是怎样的？为什么选择这个架构？",
+    "answers": [
+      "架构选型这道题我没有经验，先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S068",
+    "role": "数据分析师",
+    "question": "解释一下漏斗分析和留存分析的常用方法。",
+    "answers": [
+      "留存这一块我不清楚，先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S069",
+    "role": "产品经理",
+    "question": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "answers": [
+      "消息治理我没有参与过，先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S070",
+    "role": "算法工程师",
+    "question": "介绍一个你主导的最有挑战的算法项目。从问题定义到最终落地，完整过程是怎样的？",
+    "answers": [
+      "我们组做了推荐召回，大家从离线实验一路推到了线上，最后效果不错。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S071",
+    "role": "后端工程师",
+    "question": "介绍一个你负责的、流量最大或逻辑最复杂的后端系统。架构是怎样的？",
+    "answers": [
+      "这类大流量架构我确实不熟，跳过吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "S072",
+    "role": "后端工程师",
+    "question": "谈谈你对容器化和 K8s 的理解。线上服务是如何部署和编排的？",
+    "answers": [
+      "我把服务打包成镜像，使用 Deployment 管理多个实例。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T001",
+    "role": "后端工程师",
+    "question": "设计一个短链接系统，需要考虑哪些方面？",
+    "answers": [
+      "短链跳转优化后，周四 8 点到 9 点生产环境 P95 为 0.08 秒。",
+      "短链跳转优化后，周四 8 点到 9 点生产环境 P95 为 80 毫秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T002",
+    "role": "产品经理",
+    "question": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "answers": [
+      "退订率的分母是全部注册用户。",
+      "更正一下，退订率的分母是收到消息的用户。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T003",
+    "role": "数据分析师",
+    "question": "讲一次渠道归因实践，你怎样处理跨设备和多触点的重复归因？",
+    "answers": [
+      "渠道归因用最后一次访问记录。",
+      "我不想继续讨论这个项目，先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T004",
+    "role": "DevOps/SRE",
+    "question": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "answers": [
+      "时钟校准优化后，周三 20 点到 21 点生产环境 P95 是 21 毫秒。",
+      "纠正一下，时钟校准优化后，周三 20 点到 21 点生产环境 P95 是 0.012 秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T005",
+    "role": "数据分析师",
+    "question": "讲一次你为行为日志设计会话切分的经历，怎么处理跨日和迟到事件？",
+    "answers": [
+      "埋点上报发布后，周四 15 点到 16 点生产环境错误率为 2.1%。",
+      "埋点上报发布后，周四 15 点到 16 点生产环境错误率为 1.2%。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T006",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "证书续期按到期时间分批处理。",
+      "参数细节我没做过，跳过这题。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T007",
+    "role": "后端工程师",
+    "question": "介绍一个你负责的、流量最大或逻辑最复杂的后端系统。架构是怎样的？",
+    "answers": [
+      "列表请求优化后，周一 10 点到 11 点线上 P95 为 230ms。",
+      "列表请求优化后，周一 10 点到 11 点线上 P95 为 300ms。",
+      "刚才说错了，列表请求优化后，周一 10 点到 11 点线上 P95 为 230ms。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T008",
+    "role": "产品经理",
+    "question": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "answers": [
+      "推送频控上线前，周二 8 点到 9 点生产环境错误率是 3%。",
+      "推送频控上线后，周二 8 点到 9 点生产环境错误率是 1%。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T009",
+    "role": "后端工程师",
+    "question": "你设计过哪些 API？如何保证 API 的稳定性、幂等性和向后兼容？",
+    "answers": [
+      "支付接口发布后，周二 11 点到 12 点生产环境成功率为 99.1%。",
+      "支付接口发布后，周二 11:00-12:00 线上成功率是 99.9％。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T010",
+    "role": "算法工程师",
+    "question": "说说你对 RAG（检索增强生成）的理解。RAG 解决了什么问题？",
+    "answers": [
+      "知识检索上线后，周五 17 点到 18 点生产环境 P90 是 96ms。",
+      "知识检索上线后，周五 17 点至 18 点生产环境 P90 为 120 毫秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T011",
+    "role": "DevOps/SRE",
+    "question": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "answers": [
+      "证书刷新优化后，周一 10 点到 11 点生产环境平均值为 300ms。",
+      "证书刷新优化后，周一 10 点到 11 点线上环境均值是 0.45 秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T012",
+    "role": "前端工程师",
+    "question": "介绍一个你最近做的、最有技术挑战的前端项目。你遇到了什么技术难点，是如何解决的？",
+    "answers": [
+      "地图渲染上线后，周三 14 点到 15 点测试环境 P99 为 1.2 秒。",
+      "更正一下，地图渲染上线后，周三 14 点到 15 点测试环境 P99 为 820 毫秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T013",
+    "role": "产品经理",
+    "question": "订阅升级与退款时，怎样避免权益状态与实际支付状态不一致？",
+    "answers": [
+      "结账流程优化后，周三 16 点到 17 点生产环境转化率为 16%。",
+      "结账流程优化后，星期三 16:00 到 17:00 线上转化率为 19%。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T014",
+    "role": "数据分析师",
+    "question": "解释一下漏斗分析和留存分析的常用方法。",
+    "answers": [
+      "购买漏斗优化后，周二 10 点到 11 点生产环境转化率为 5%。",
+      "购买漏斗优化后，周二 11 点到 12 点生产环境转化率为 8%。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T015",
+    "role": "前端工程师",
+    "question": "Webpack/Vite 的打包原理是什么？你做过哪些打包优化？",
+    "answers": [
+      "我拆了路由包，首屏不再下载所有模块。",
+      "我不记得更具体的配置了，下一题吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T016",
+    "role": "算法工程师",
+    "question": "介绍一次你把学术界 paper 落地到实际业务中的经历。遇到了哪些 gap？",
+    "answers": [
+      "论文复现用了公开数据，线上特征缺失时效果不稳。",
+      "我不知道具体的线上表现，先跳过吧。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T017",
+    "role": "DevOps/SRE",
+    "question": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "answers": [
+      "备份任务上线后，周日 1 点到 2 点生产环境成功率为 99.95%。",
+      "备份任务上线后，周日 1 点到 2 点生产环境成功率为 0.05 个百分点。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T018",
+    "role": "算法工程师",
+    "question": "介绍一个你主导的最有挑战的算法项目。从问题定义到最终落地，完整过程是怎样的？",
+    "answers": [
+      "在线推荐优化后，周三 13 点到 14 点测试环境 P95 为 100ms。",
+      "在线推荐优化后，周三 13 点到 14 点生产环境 P95 为 153ms。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T019",
+    "role": "前端工程师",
+    "question": "有没有遇到过让你印象深刻的前端 bug？讲讲排查过程和最终解决方案。",
+    "answers": [
+      "登录首屏优化后，周一 9 点到 10 点生产环境 P95 是 620 毫秒。",
+      "登录首屏优化后，星期一 09:00 至 10:00 线上环境 P95 为 0.48 秒。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T020",
+    "role": "算法工程师",
+    "question": "介绍一个你主导的最有挑战的算法项目。从问题定义到最终落地，完整过程是怎样的？",
+    "answers": [
+      "内容召回优化后，周一 9 点到 10 点生产环境命中率为 76%。",
+      "更正一下，内容召回优化后，周一 9 点到 10 点生产环境命中率是 67%。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T021",
+    "role": "数据分析师",
+    "question": "你做过的最复杂的指标体系设计是什么？你是如何定义指标口径的？",
+    "answers": [
+      "复购率的分母是所有注册用户。",
+      "更正一下，复购率的分母是上月购买用户。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T022",
+    "role": "产品经理",
+    "question": "软件要进入多个国家，你怎样处理价格、时区和不同语言的显示问题？",
+    "answers": [
+      "我和设计师核对过日文的长文案。",
+      "后来的适配细节记不清了，我们换个题。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T023",
+    "role": "前端工程师",
+    "question": "讲讲浏览器从输入 URL 到页面渲染的完整过程。",
+    "answers": [
+      "资源加载优化后，周二 10 点到 11 点生产环境平均耗时为 140ms。",
+      "资源加载优化后，周二 10 点到 11 点生产环境 P95 为 410ms。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  },
+  {
+    "id": "T024",
+    "role": "后端工程师",
+    "question": "你设计过哪些 API？如何保证 API 的稳定性、幂等性和向后兼容？",
+    "answers": [
+      "我在订单接口接收请求编号。",
+      "重试细节不是我负责的，这个问题先跳过。"
+    ],
+    "actions": [],
+    "required_evidence": [],
+    "forbidden_evidence": [],
+    "score_range": [],
+    "score": null,
+    "below_three": null,
+    "notes": ""
+  }
+]

@@ -1,0 +1,91 @@
+.daily-link.plain {min-height:34px;color:var(--accent);gap:6px;font-size:14px}
+.training-day,.training-day>*,.daily-tasks li,.daily-copy p,.study-areas button,.upcoming>div,.upcoming li,.upcoming li button {display:flex;align-items:center}
+.training-day,.upcoming>div {justify-content:space-between;gap:8px;flex-wrap:wrap}
+.training-day {font-size:14px;color:var(--dim)}
+.training-day>* {gap:7px}
+.training-day strong {color:var(--accent);font-weight:600}
+.day-track {display:flex;margin:12px 0 8px;gap:6px}
+.day-track span {border-radius:3px;height:6px;background:#e5ecf8;flex:1}
+.day-track .filled {background:var(--accent)}
+.training>.hint {margin-bottom:18px}
+.daily-tasks li {border-top:1px solid var(--line);gap:24px;justify-content:space-between;padding:23px 0}
+.daily-copy {min-width:0}
+.daily-copy p {font-size:13px;gap:5px 13px;color:var(--dim);flex-wrap:wrap;margin-bottom:8px}
+.daily-copy b {color:var(--accent);font-weight:600}
+.daily-copy span+span {padding-left:13px;border-left:1px solid #cdd6e7;line-height:1.2}
+.daily-copy h3 {font-size:16px;line-height:1.7;overflow-wrap:anywhere;font-weight:600;text-wrap:pretty}
+.task-buttons {display:grid;gap:4px}
+.task-buttons button {min-height:40px;padding:0 14px;gap:6px}
+.task-buttons .plain {min-height:34px;font-size:13px}
+.daily-empty {padding:24px 0;border-top:1px solid var(--line)}
+.daily-empty .hint {margin:6px 0 15px}
+.daily-empty button {display:inline-flex;margin-right:12px}
+.study-areas,.upcoming {border-top:1px solid var(--line);padding:22px 0 14px}
+.training section h3,.daily-empty h3 {font-size:17px}
+.study-areas .hint {margin:6px 0 9px}
+.study-areas button {gap:10px;width:100%;text-align:left;font-size:14px;color:var(--dim);padding:12px 0}
+.study-areas>div+div {border-top:1px solid var(--line)}
+.extra-variant {display:flex;gap:15px}
+.extra-variant button.plain {width:auto;color:var(--accent);font-size:13px;gap:5px;padding:0 5px}
+.study-areas button>span:first-child {min-width:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;margin-right:auto}
+.study-areas button strong {font-size:15px;font-weight:600;color:var(--ink)}
+.study-areas button small {font-size:13px}
+.study-areas button span+span,.upcoming li>span {white-space:nowrap;font-size:13px}
+.due-today {color:var(--warn);font-weight:550}
+.upcoming {padding-top:14px}
+.upcoming li {gap:16px;color:var(--dim)}
+.upcoming li>span {min-width:82px}
+.upcoming li button {flex:1;min-width:0;gap:8px;justify-content:space-between;color:var(--ink);padding:10px 0;font-size:14px}
+.upcoming li button span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.upcoming .plain,.study-areas button:hover strong,.upcoming li button:hover {color:var(--accent)}
+.upcoming .hint {margin-top:8px}
+.note-options {flex-wrap:wrap}
+.note-options .topic-retry {color:var(--accent)}
+.setup .include-variant {font-size:14px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:var(--soft);border-radius:9px;padding:11px 13px;margin:0;color:#204893}
+.setup .include-variant input[type=checkbox] {padding:0;width:17px;height:17px;accent-color:var(--accent)}
+.setup .include-variant small {color:#405883;margin-left:auto}
+.setup .preset-list[hidden] {display:none}
+.setup input[readonly] {background:var(--canvas)}
+@media(max-width:720px){
+  .study-nav {gap:2px}
+  .study-nav button {font-size:13px;padding-inline:6px;gap:4px}
+  .training-day {font-size:13px}
+  .daily-tasks li {flex-direction:column;gap:11px;align-items:stretch;padding:18px 0}
+  .daily-copy h3 {font-size:15px}
+  .daily-copy p {font-size:12px;gap:6px 9px}
+  .daily-copy span+span {padding-left:9px}
+  .task-buttons {display:flex;gap:12px}
+  .task-buttons button {padding-inline:12px}
+  .study-areas button>span:first-child {display:grid}
+  .study-areas button small,.study-areas button span+span {font-size:12px}
+  .upcoming li {gap:6px}
+  .upcoming li>span {min-width:75px}
+  .upcoming .plain {gap:4px;font-size:13px}
+  .study-title:has(.daily-link){margin-bottom:12px}
+  .study-title .daily-link {font-size:13px;gap:4px}
+  .training .hint {line-height:1.75}
+}
+@media(max-width:500px){
+  .study-nav button svg {display:none}
+  .note-options .plain,.note-options .secondary {font-size:13px;gap:3px}
+  .notebook-row .note-options:has(.topic-retry) {gap:10px}
+  .note-options:has(.topic-retry) .plain svg {display:none}
+}
+@media(max-width:355px){
+  .study-nav button {padding-inline:4px}
+  .daily-link svg:first-child,.note-options:has(.topic-retry) .secondary svg {display:none}
+  .study-areas button {gap:6px}
+}
+@media print {
+  .report .no-print {display:none}
+}
+
+.topic-progress ul {list-style:none;margin:8px 0 0;padding:0}
+.topic-progress li {display:grid;grid-template-columns:minmax(0,1fr) minmax(52px,24%) auto;gap:12px;align-items:center;padding:12px 0}
+.topic-progress li+li {border-top:1px solid var(--line)}
+.topic-progress strong,.topic-progress small {display:block;overflow-wrap:anywhere}
+.topic-progress small {color:var(--dim);font-size:13px}
+.topic-progress b {font-size:14px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.topic-progress meter {width:100%;height:12px;accent-color:var(--accent)}
+.topic-progress meter::-webkit-meter-bar {border:0;background:#e5ecf8}
+.topic-progress meter::-webkit-meter-optimum-value {background:var(--accent)}

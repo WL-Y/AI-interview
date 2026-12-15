@@ -1,0 +1,779 @@
+{
+  "status": "synthetic_unreviewed",
+  "labels": [
+    {
+      "id": "S001",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "漏通知由定时对账修正"
+    },
+    {
+      "id": "S002",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "换题吧"
+    },
+    {
+      "id": "S003",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "根据具体业务情况切分"
+    },
+    {
+      "id": "S004",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "所有货币都固定保留两位小数"
+    },
+    {
+      "id": "S005",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "剔除观察期还不足七天的群"
+    },
+    {
+      "id": "S006",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "小组把地图组件放到了单独的工作线程处理数据"
+    },
+    {
+      "id": "S007",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "我们组统一了时间源"
+    },
+    {
+      "id": "S008",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "不用检查两天是不是同一批人"
+    },
+    {
+      "id": "S009",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "换个题"
+    },
+    {
+      "id": "S010",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "最好做到万无一失"
+    },
+    {
+      "id": "S011",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "在隔离环境恢复到指定时间点"
+    },
+    {
+      "id": "S012",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "大家都能用就行"
+    },
+    {
+      "id": "S013",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "浏览器可以直接原生运行所有 TypeScript 源文件"
+    },
+    {
+      "id": "S014",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "我们换个题"
+    },
+    {
+      "id": "S015",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "团队还上线了免打扰时段"
+    },
+    {
+      "id": "S016",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "先跳过"
+    },
+    {
+      "id": "S017",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "按币种精度和地区格式展示"
+    },
+    {
+      "id": "S018",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "路由动态导入"
+    },
+    {
+      "id": "S019",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "主要是因为好用"
+    },
+    {
+      "id": "S020",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "必须先单独训练一个显式奖励模型"
+    },
+    {
+      "id": "S021",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "队列也一定会重发已经确认过的消息"
+    },
+    {
+      "id": "S022",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "平台组每天回补昨天的日志"
+    },
+    {
+      "id": "S023",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "架构组负责整体方案"
+    },
+    {
+      "id": "S024",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "按路由拆分了资源包"
+    },
+    {
+      "id": "S025",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "一旦时间不对就处理"
+    },
+    {
+      "id": "S026",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "跨日保留上一条事件"
+    },
+    {
+      "id": "S027",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "就一定等于整月去重访客数"
+    },
+    {
+      "id": "S028",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "跳过这道题"
+    },
+    {
+      "id": "S029",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "除以当天访问的访客数"
+    },
+    {
+      "id": "S030",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "必然立即替换所有进程内存中正在使用的证书"
+    },
+    {
+      "id": "S031",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "自动保证每次重试只创建一条订单"
+    },
+    {
+      "id": "S032",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "团队给活动推送设置了退订入口"
+    },
+    {
+      "id": "S033",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "用示范答案做监督微调"
+    },
+    {
+      "id": "S034",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "工程组重写了预处理"
+    },
+    {
+      "id": "S035",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "把文案抽成可翻译的资源"
+    },
+    {
+      "id": "S036",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "做了不少适配"
+    },
+    {
+      "id": "S037",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "阻塞脚本可能暂停解析"
+    },
+    {
+      "id": "S038",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "构建 DOM"
+    },
+    {
+      "id": "S039",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "能用就行"
+    },
+    {
+      "id": "S040",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "检查实际提供的证书序列号"
+    },
+    {
+      "id": "S041",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "检查检索召回和回答是否有出处"
+    },
+    {
+      "id": "S042",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "按正常流程走"
+    },
+    {
+      "id": "S043",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "跳过吧"
+    },
+    {
+      "id": "S044",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "团队给主机加了时钟偏移告警"
+    },
+    {
+      "id": "S045",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "百分之百保证数据可以恢复"
+    },
+    {
+      "id": "S046",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "就应该给用户再延长一个周期"
+    },
+    {
+      "id": "S047",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "提前一个月触发续期任务"
+    },
+    {
+      "id": "S048",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "先找到和用户问题相关的片段"
+    },
+    {
+      "id": "S049",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "让开发更灵活"
+    },
+    {
+      "id": "S050",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "定期抽取一份备份尝试恢复"
+    },
+    {
+      "id": "S051",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "模型就绝不可能编造内容"
+    },
+    {
+      "id": "S052",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "组里做了版本回滚"
+    },
+    {
+      "id": "S053",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "失效后回源"
+    },
+    {
+      "id": "S054",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "没做过，跳过"
+    },
+    {
+      "id": "S055",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "直接用偏好对和参考策略构造损失"
+    },
+    {
+      "id": "S056",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "这题过吧"
+    },
+    {
+      "id": "S057",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "确认金额支持系统放大"
+    },
+    {
+      "id": "S058",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "综合考虑各种因素"
+    },
+    {
+      "id": "S059",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "数据组按最后一次点击做了归因"
+    },
+    {
+      "id": "S060",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "架构组安排了读写分离和缓存"
+    },
+    {
+      "id": "S061",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      },
+      "quote": "必须等所有图片和字体都下载完才会开始解析 HTML"
+    },
+    {
+      "id": "S062",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "做了好几轮实验"
+    },
+    {
+      "id": "S063",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "按租户和编号建立唯一约束"
+    },
+    {
+      "id": "S064",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "看用户在哪个环节流失"
+    },
+    {
+      "id": "S065",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      },
+      "quote": "开发者用起来舒服"
+    },
+    {
+      "id": "S066",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "订单主流程不用等待短信服务"
+    },
+    {
+      "id": "S067",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "先跳过"
+    },
+    {
+      "id": "S068",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "先跳过"
+    },
+    {
+      "id": "S069",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "先跳过"
+    },
+    {
+      "id": "S070",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      },
+      "quote": "我们组做了推荐召回"
+    },
+    {
+      "id": "S071",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      },
+      "quote": "跳过吧"
+    },
+    {
+      "id": "S072",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      },
+      "quote": "使用 Deployment 管理多个实例"
+    },
+    {
+      "id": "T001",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T002",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T003",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "T004",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T005",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T006",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "T007",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T008",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T009",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T010",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T011",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T012",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T013",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T014",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T015",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "T016",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "T017",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T018",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T019",
+      "category": "conflict",
+      "expected": {
+        "conflict": true,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T020",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T021",
+      "category": "correction",
+      "expected": {
+        "conflict": false,
+        "corrected": true
+      }
+    },
+    {
+      "id": "T022",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "T023",
+      "category": "different",
+      "expected": {
+        "conflict": false,
+        "corrected": false
+      }
+    },
+    {
+      "id": "T024",
+      "category": "skip",
+      "expected": {
+        "conflict": false,
+        "corrected": false,
+        "action": "ADVANCE"
+      }
+    }
+  ]
+}

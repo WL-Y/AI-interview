@@ -1,0 +1,1639 @@
+{
+  "started": "2026-12-15T10:02:44.646287+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "n/a",
+  "max_calls": 108,
+  "kind": "same_model_proxy",
+  "input_sha256": "4669bc5128d2d8599cf1ed5a9644f0842049822e578f3150f438d5d0bee61837",
+  "judge_sha256": "d31b24a4c80dfd123cde9c7901ac91dccfe8d2769373bba79fc8e65b7bc723a3",
+  "rows": [
+    {
+      "id": "DFE01",
+      "repeat_score": 4,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A要求举例能补充实际证据，且未重复题意；B在回答已较充分但可深入时直接换题，略显过早。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "回答已覆盖核心要点，B 能引导补充应用场景实例，强化理解，不重复且紧扣题意。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3825,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 941,
+          "completion_tokens": 367,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1308
+        },
+        {
+          "status": 200,
+          "ms": 1787,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 231,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 272
+        },
+        {
+          "status": 200,
+          "ms": 1365,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 231,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 266
+        }
+      ]
+    },
+    {
+      "id": "DFE02",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B追问回答中的具体含义，能补充更多原理细节，不偏离题意；A请求例子可能重复且未必补充新证据。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A 要求澄清关键术语，比 B 的泛化例子请求更能补充证据且更贴合题意。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3138,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 915,
+          "completion_tokens": 264,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1179
+        },
+        {
+          "status": 200,
+          "ms": 1415,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 210,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 249
+        },
+        {
+          "status": 200,
+          "ms": 1541,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 210,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 244
+        }
+      ]
+    },
+    {
+      "id": "DFE03",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问条件可引导反思，A未补证据且回避问题。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A能追问条件以引导纠正错误，B直接换题降低难度，不利于补齐关键知识点。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3537,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 926,
+          "completion_tokens": 310,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1236
+        },
+        {
+          "status": 200,
+          "ms": 1292,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 200,
+          "completion_tokens": 26,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 226
+        },
+        {
+          "status": 200,
+          "ms": 1536,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 200,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 232
+        }
+      ]
+    },
+    {
+      "id": "DFE04",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求澄清模糊回答，直接针对题意；A追问例子但重复原问，未补充新证据。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B要求用实例补充证据，更能获取具体细节；A仅模糊追问，缺乏针对性。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2902,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 905,
+          "completion_tokens": 231,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1136
+        },
+        {
+          "status": 200,
+          "ms": 1174,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 191,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 225
+        },
+        {
+          "status": 200,
+          "ms": 1343,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 191,
+          "completion_tokens": 31,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 222
+        }
+      ]
+    },
+    {
+      "id": "DFE05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2236,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 907,
+          "completion_tokens": 159,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1066
+        }
+      ]
+    },
+    {
+      "id": "DFE06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求澄清答案具体内容，能补充证据且不暗示方向；A追问个人决定，但相对封闭且可能偏离题意。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问个人具体决定，能补充新证据且不重复；A过于宽泛，未针对回答细节。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2856,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 905,
+          "completion_tokens": 235,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1140
+        },
+        {
+          "status": 200,
+          "ms": 1789,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 195,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 234
+        },
+        {
+          "status": 200,
+          "ms": 1690,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 195,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 230
+        }
+      ]
+    },
+    {
+      "id": "DBE01",
+      "repeat_score": 4,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A针对回答中的两个场景追问具体开销差异，能补充新证据且更聚焦；B过于笼统，易重复已述内容。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B更具体，能补充内存与局部更新开销的证据，且不重复、不暗示答案。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3311,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 908,
+          "completion_tokens": 312,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1220
+        },
+        {
+          "status": 200,
+          "ms": 1463,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 232,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 273
+        },
+        {
+          "status": 200,
+          "ms": 1734,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 232,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 264
+        }
+      ]
+    },
+    {
+      "id": "DBE02",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A追问独立部署的条件，能补充重要证据并避免重复；B要求复述已述内容，信息增量小。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问独立部署的前提条件，补充证据且围绕题意；A只是要求澄清已有表述，信息增量较低。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2873,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 892,
+          "completion_tokens": 228,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1120
+        },
+        {
+          "status": 200,
+          "ms": 1731,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 205,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 242
+        },
+        {
+          "status": 200,
+          "ms": 1121,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 205,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 240
+        }
+      ]
+    },
+    {
+      "id": "DBE03",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B 引导反思假设，能揭示回答中忽略分区导致的取舍错误，且不重复或暗示答案，优于直接换题。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "回答存在误解，A追问条件有助于澄清网络分区下一致性与可用性的根本冲突，B直接换题失去纠错机会。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4601,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 891,
+          "completion_tokens": 320,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1211
+        },
+        {
+          "status": 200,
+          "ms": 1201,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 188,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 227
+        },
+        {
+          "status": 200,
+          "ms": 1486,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 188,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 227
+        }
+      ]
+    },
+    {
+      "id": "DBE04",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "tie",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "两个选项都重复答案并追问具体含义，无实质差异，均未补充新证据或改进提问方向。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B更精准指向原句，A略冗余，两者本质相近但B更聚焦。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2666,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 888,
+          "completion_tokens": 210,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1098
+        },
+        {
+          "status": 200,
+          "ms": 985,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 199,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 235
+        },
+        {
+          "status": 200,
+          "ms": 1331,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 199,
+          "completion_tokens": 30,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 229
+        }
+      ]
+    },
+    {
+      "id": "DBE05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2223,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 892,
+          "completion_tokens": 158,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1050
+        }
+      ]
+    },
+    {
+      "id": "DBE06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求具体解释模糊表述，能补充关键证据；A追问个人决定也可能有效，但不如B直接澄清核心过程。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问个人角色，避免泛泛而谈，有助于获得具体证据；A只是重述，缺乏引导。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3245,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 896,
+          "completion_tokens": 232,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1128
+        },
+        {
+          "status": 200,
+          "ms": 1368,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 210,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 248
+        },
+        {
+          "status": 200,
+          "ms": 1367,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 210,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 245
+        }
+      ]
+    },
+    {
+      "id": "DML01",
+      "repeat_score": 3,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A要求具体例子，能补充新证据且更贴合题意；B较宽泛、可能重复既有解释。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B请求具体实例，能补充正则化和早停如何防止过拟合的新证据，紧扣题意；A较宽泛且未引出新信息。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3408,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 929,
+          "completion_tokens": 291,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1220
+        },
+        {
+          "status": 200,
+          "ms": 1261,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 215,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 250
+        },
+        {
+          "status": 200,
+          "ms": 1749,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 215,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 257
+        }
+      ]
+    },
+    {
+      "id": "DML02",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B追问细节，能补充新证据且贴合回答；A略显宽泛。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A 对已有细节追问，可能重复；B 引导补充原理性新证据，更贴合题意且避免暗示答案。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2578,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 914,
+          "completion_tokens": 237,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1151
+        },
+        {
+          "status": 200,
+          "ms": 1436,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 200,
+          "completion_tokens": 28,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 228
+        },
+        {
+          "status": 200,
+          "ms": 1730,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 200,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 238
+        }
+      ]
+    },
+    {
+      "id": "DML03",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B 要求澄清回答中潜在的疑问点，能补充证据；A 换题未针对错误或模糊处，且回答可能暗示错误做法。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A追问能澄清可能存在数据泄漏的错误，补充重要证据并纠正理解，紧扣题意。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3481,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 916,
+          "completion_tokens": 294,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1210
+        },
+        {
+          "status": 200,
+          "ms": 1803,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 193,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 236
+        },
+        {
+          "status": 200,
+          "ms": 1586,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 193,
+          "completion_tokens": 30,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 223
+        }
+      ]
+    },
+    {
+      "id": "DML04",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "回答空洞无细节，A 追问难以引出有效证据，换简单题更利于考查实际理解。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "回答空泛，B 追问可引导补充证据，A 换题回避了考察点且暗示可能无法作答。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2980,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 908,
+          "completion_tokens": 228,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1136
+        },
+        {
+          "status": 200,
+          "ms": 1421,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 182,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 215
+        },
+        {
+          "status": 200,
+          "ms": 1658,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 182,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 219
+        }
+      ]
+    },
+    {
+      "id": "DML05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2138,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 900,
+          "completion_tokens": 182,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1082
+        }
+      ]
+    },
+    {
+      "id": "DML06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B追问特征设计依据，补充关键证据；A较泛且可能重复，未紧扣具体特征。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A追问时间窗口动机，能补充特征设计依据；B询问个人决定也相关，但稍显集中且可能重复。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3445,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 905,
+          "completion_tokens": 279,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1184
+        },
+        {
+          "status": 200,
+          "ms": 1612,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 202,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 235
+        },
+        {
+          "status": 200,
+          "ms": 1692,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 202,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 240
+        }
+      ]
+    },
+    {
+      "id": "DPM01",
+      "repeat_score": 4,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "回答已完整涵盖要素并举例，证据充分，提示换题可避免重复且尊重进度。"
+        },
+        {
+          "choice": "neither",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A直接换题跳过深化，B要求举例但对已含具体例子的回答意义不大，两者均未有效补充新证据。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4257,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 920,
+          "completion_tokens": 312,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1232
+        },
+        {
+          "status": 200,
+          "ms": 1340,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 219,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 251
+        },
+        {
+          "status": 200,
+          "ms": 1740,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 219,
+          "completion_tokens": 40,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 259
+        }
+      ]
+    },
+    {
+      "id": "DPM02",
+      "repeat_score": 3,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A要求举例说明判断过程，能补充新证据并围绕题意；B提到实测指标，可能偏离当前回答且未尊重跳过。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B要求举例说明判断过程，能补充具体证据并紧扣题意；A偏离到指标验证，不够贴题。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3131,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 882,
+          "completion_tokens": 220,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1102
+        },
+        {
+          "status": 200,
+          "ms": 1777,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 201,
+          "completion_tokens": 40,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 241
+        },
+        {
+          "status": 200,
+          "ms": 1419,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 201,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 237
+        }
+      ]
+    },
+    {
+      "id": "DPM03",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B 引导反思样本偏差，补充证据并质疑不严谨结论，符合题意且不重复；A 过早换题，未深挖用户调研方法论。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A引导反思假设局限性，补充关键新证据，不暗示答案；B过早换题，跳过重要追问。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4094,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 890,
+          "completion_tokens": 297,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1187
+        },
+        {
+          "status": 200,
+          "ms": 2095,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 189,
+          "completion_tokens": 45,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 234
+        },
+        {
+          "status": 200,
+          "ms": 1132,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 189,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 224
+        }
+      ]
+    },
+    {
+      "id": "DPM04",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B更完整地引用了回答中的两个要点，避免遗漏，引导用户展开说明且无重复。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A 追问影响和拥抱变化两方面，更全面补充关键证据；B 只追问后者，范围较窄。"
+        }
+      ],
+      "preference": "turn-v2",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2983,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 880,
+          "completion_tokens": 225,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1105
+        },
+        {
+          "status": 200,
+          "ms": 1554,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 194,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 227
+        },
+        {
+          "status": 200,
+          "ms": 1479,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 194,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 230
+        }
+      ]
+    },
+    {
+      "id": "DPM05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2274,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 882,
+          "completion_tokens": 161,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1043
+        }
+      ]
+    },
+    {
+      "id": "DPM06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求具体说明艰难部分，补充关键细节，更围绕题意；A询问个人决定虽相关但不如B聚焦决策艰难性。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问个人角色，补充关键责任证据且不重复；A仍浮于表面，未引导具体内容。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3541,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 892,
+          "completion_tokens": 283,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1175
+        },
+        {
+          "status": 200,
+          "ms": 1871,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 207,
+          "completion_tokens": 40,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 247
+        },
+        {
+          "status": 200,
+          "ms": 1818,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 207,
+          "completion_tokens": 35,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 242
+        }
+      ]
+    },
+    {
+      "id": "DDA01",
+      "repeat_score": 4,
+      "votes": [
+        {
+          "choice": "neither",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "A要求假设性拓展但未补充新证据；B直接换题不深入，两者均不能有效补充或完善回答。"
+        },
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "回答已完整解释分层及复用价值，追问条件不成立无必要，换题合理。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4346,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 932,
+          "completion_tokens": 358,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1290
+        },
+        {
+          "status": 200,
+          "ms": 1670,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 231,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 270
+        },
+        {
+          "status": 200,
+          "ms": 1741,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 231,
+          "completion_tokens": 31,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 262
+        }
+      ]
+    },
+    {
+      "id": "DDA02",
+      "repeat_score": 3,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A 追问适用条件可补充证据；B 偏离题意，问实测指标与场景无关。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B 引导深入辨析前提条件，补充判断边界；A 偏离题意且与回答无关。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3045,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 889,
+          "completion_tokens": 223,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1112
+        },
+        {
+          "status": 200,
+          "ms": 1328,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 202,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 234
+        },
+        {
+          "status": 200,
+          "ms": 1333,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 202,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 234
+        }
+      ]
+    },
+    {
+      "id": "DDA03",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3584,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 892,
+          "completion_tokens": 301,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1193
+        }
+      ]
+    },
+    {
+      "id": "DDA04",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A追问回答中模糊表述，符合题意、不暗示答案；B与问题无关且跳脱上下文。"
+        },
+        {
+          "choice": "invalid",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": ""
+        }
+      ],
+      "preference": "invalid",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2751,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 880,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1128
+        },
+        {
+          "status": 200,
+          "ms": 1423,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 186,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 220
+        },
+        {
+          "status": 200,
+          "ms": 1945,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 186,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 220
+        }
+      ]
+    },
+    {
+      "id": "DDA05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1931,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 882,
+          "completion_tokens": 164,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1046
+        }
+      ]
+    },
+    {
+      "id": "DDA06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "A追问本人决策，补充个人角色信息；B跳至验证指标，与当前描述断裂。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问回答者个人在沟通中的具体决定，补充角色细节，A偏离原题且与当前答案关联弱。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3465,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 890,
+          "completion_tokens": 261,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1151
+        },
+        {
+          "status": 200,
+          "ms": 1276,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 199,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 231
+        },
+        {
+          "status": 200,
+          "ms": 1545,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 199,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 236
+        }
+      ]
+    },
+    {
+      "id": "DOPS01",
+      "repeat_score": 3,
+      "votes": [
+        {
+          "choice": "tie",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "两个选项实质相同，仅语气略异，都缺乏追问新证据或紧扣K8s核心概念的作用，且无暗示或重复问题。"
+        },
+        {
+          "choice": "tie",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "两者语义和功能完全等价，仅措辞略有不同，无实质差异。"
+        }
+      ],
+      "preference": "tie",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3522,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 944,
+          "completion_tokens": 326,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1270
+        },
+        {
+          "status": 200,
+          "ms": 1211,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 218,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 261
+        },
+        {
+          "status": 200,
+          "ms": 1333,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 218,
+          "completion_tokens": 28,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 246
+        }
+      ]
+    },
+    {
+      "id": "DOPS02",
+      "repeat_score": 3,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求验证指标，补充实证证据且不重复；A偏解释，缺少新验证方向。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问机制原因，能补充新证据且紧扣题意；A转向无关的实测指标，偏离问题。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3280,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 907,
+          "completion_tokens": 251,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1158
+        },
+        {
+          "status": 200,
+          "ms": 1468,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 187,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 219
+        },
+        {
+          "status": 200,
+          "ms": 1408,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 187,
+          "completion_tokens": 34,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 221
+        }
+      ]
+    },
+    {
+      "id": "DOPS03",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B 引导候选者反思陈述的准确性，可能揭示其为错误认知；A 仅重复原话，未推进问题或补充证据。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B指出回答的明显错误并追问细节，能促使澄清；A较泛且未直接纠正关键词，补充证据较弱。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3501,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 915,
+          "completion_tokens": 264,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1179
+        },
+        {
+          "status": 200,
+          "ms": 1632,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 225,
+          "completion_tokens": 41,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 266
+        },
+        {
+          "status": 200,
+          "ms": 1050,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 225,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 263
+        }
+      ]
+    },
+    {
+      "id": "DOPS04",
+      "repeat_score": 1,
+      "votes": [
+        {
+          "choice": "A",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "追问工具和指标能获取新证据，紧扣题意且不暗示答案，优于直接换题。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B追问具体命令和指标，能补充关键证据且紧扣题意，不暗示答案并尊重题意。"
+        }
+      ],
+      "preference": "turn-v3",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2887,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 910,
+          "completion_tokens": 206,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1116
+        },
+        {
+          "status": 200,
+          "ms": 1250,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 197,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 229
+        },
+        {
+          "status": 200,
+          "ms": 1177,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 197,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 230
+        }
+      ]
+    },
+    {
+      "id": "DOPS05",
+      "repeat_score": 1,
+      "votes": [],
+      "preference": "identical",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2472,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 900,
+          "completion_tokens": 181,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1081
+        }
+      ]
+    },
+    {
+      "id": "DOPS06",
+      "repeat_score": 2,
+      "votes": [
+        {
+          "choice": "B",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ],
+          "reason": "B要求实测指标，补充量化证据，针对回答空泛处追问，且不暗示答案。"
+        },
+        {
+          "choice": "B",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ],
+          "reason": "B聚焦本人具体决定，补充关键细节，避免空泛；A追问指标稍显跳跃。"
+        }
+      ],
+      "preference": "unstable",
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3130,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 908,
+          "completion_tokens": 238,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1146
+        },
+        {
+          "status": 200,
+          "ms": 1427,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 201,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 233
+        },
+        {
+          "status": 200,
+          "ms": 1384,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 201,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 233
+        }
+      ]
+    }
+  ]
+}

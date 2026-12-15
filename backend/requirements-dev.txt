@@ -1,0 +1,4 @@
+-r requirements.txt
+# Starlette TestClient uses httpx2, while production clients use httpx.
+httpx2==2.18.1
+pytest==9.2.0

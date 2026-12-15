@@ -1,0 +1,489 @@
+{
+  "started": "2026-12-15T10:03:55.303672+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "on",
+  "max_calls": 6,
+  "kind": "indexed_final_review",
+  "input_sha256": "865ab4f3517863403ec8bc8aa2f400838d6d7744b8d1072b455fb18f7897147a",
+  "system_sha256": "ae8ddac6a9d1622a1399676f66b8ab24ff42ca4e16636a89f5838da76294edfa",
+  "rows": [
+    {
+      "role": "DevOps/SRE",
+      "roots": 10,
+      "entries": 36,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 3.2,
+        "role": "DevOps/SRE",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 35,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 0,
+              "end": 110
+            },
+            "question_id": "ccab04662abf4d0bb14decfa4a1099f0",
+            "quote": "服务网格我理解是把服务间通信从业务代码里抽出来，统一做流量管理、安全和可观测。Istio主要解决微服务多了以后，调用链复杂、重试熔断和TLS配置分散的问题。我在在线订购服务里还没上生产级Istio，只用过边车做灰度验证。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "对服务网格、K8s概念阐述基本到位，但缺乏控制面/数据面区分、生产落地权衡等深层说明。建议用Istio或Envoy补充流量劫持与延迟对比。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 104
+            },
+            "question_id": "77a62244297646758f1943457dfce1e8",
+            "quote": "之前在线订购服务做促销活动，流量突然涨了三倍，数据库连接池被打满，下单接口大面积超时。我第一时间看监控确认峰值来源，然后临时扩容应用实例、调大连接池并加了限流。事后把限流阈值和自动扩容策略沉淀下来，防止再犯。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "故障处理有定位、止损和沉淀动作，但未给出根因、影响范围、时间点和复盘指标。建议补充SLA、RTO/RPO和压测数据使案例更完整。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 104
+            },
+            "question_id": "897e890f257849cc8cc0ab9fc70d149b",
+            "quote": "面试官你好，我有两年DevOps/SRE经验。主要工作是保障在线订购服务的稳定性和发布效率，负责CI/CD流程维护、容器化部署、监控告警和故障排查。平时也用Python写自动化脚本，喜欢把重复操作沉淀成工具。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "表达简洁有结构，能主动贴合岗位目标。可练习用STAR法在自我介绍中量化关键成果，增强说服力。"
+          }
+        ],
+        "strengths": [
+          "表达简洁有结构，能主动贴合岗位目标。可练习用STAR法在自我介绍中量化关键成果，增强说服力。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，说明止损决策、根因和演练结果。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3673,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2765,
+          "completion_tokens": 249,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 3014
+        }
+      ]
+    },
+    {
+      "role": "产品经理",
+      "roots": 10,
+      "entries": 35,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 3.4,
+        "role": "产品经理",
+        "weights": {
+          "tech_depth": 15,
+          "project_experience": 30,
+          "communication": 25,
+          "role_fit": 30
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 29,
+              "end": 52
+            },
+            "question_id": "c05812fda44a45f0b3c5df4fb36402e3",
+            "quote": "在订餐平台优化下单流程前，我访谈了8位高频用户",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "能举例说明调研方法和结论，但缺乏抽样偏差、竞争产品比较等深入分析，建议补充方法的局限性。"
+          },
+          {
+            "span": {
+              "start": 38,
+              "end": 69
+            },
+            "question_id": "11e6b68ba7834c07833e07e6c73ac46f",
+            "quote": "我拿出用户行为数据，发现自取使用率不足5%，而外卖转化瓶颈明显",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "有明确冲突目标、数据证据和结果，但未提及备选方案及如何应对团队分歧，可补充说服过程的权衡。"
+          },
+          {
+            "span": {
+              "start": 6,
+              "end": 28
+            },
+            "question_id": "b75b7636a47f44f79cb1375ba770fe5f",
+            "quote": "我有两年产品经理经验，主要做在线订购服务方向",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 3,
+            "comment": "表达清晰且结构化，但欠缺背景铺垫和岗位关联度，回答略显笼统，建议补充目标岗位的匹配点。"
+          }
+        ],
+        "strengths": [
+          "有明确冲突目标、数据证据和结果，但未提及备选方案及如何应对团队分歧，可补充说服过程的权衡。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，解释如何达成共识及结果是否符合预期。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3442,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2512,
+          "completion_tokens": 219,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 2731
+        }
+      ]
+    },
+    {
+      "role": "前端工程师",
+      "roots": 10,
+      "entries": 35,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 3.2,
+        "role": "前端工程师",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 30,
+          "communication": 20,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 0,
+              "end": 130
+            },
+            "question_id": "0ce9ab7ba36745b79cca95211b8a51be",
+            "quote": "跨域问题是因为浏览器同源策略限制脚本访问不同协议、域名或端口的资源。解决方案有 CORS、JSONP、代理等。CORS 适合现代 API，特别是需要认证和复杂请求的场景；JSONP 只支持 GET，适合老系统或简单数据展示。我们项目里支付接口就用了 CORS。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "对跨域原因、方案和CORS适用场景说明基本准确，但未清楚区分“允许发请求”与“脚本可读响应”的限制边界，建议补充这一点和复杂请求预检。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 130
+            },
+            "question_id": "eb02dd45145b44de944abd102659e271",
+            "quote": "在生鲜订购平台，我会先拆分目标：UI 按设计稿做还原和可用性测试；安全上做输入校验、防 XSS 和敏感数据脱敏；性能用代码分割、懒加载和缓存策略；SEO 主要服务端渲染；可维护性用 TypeScript 和组件化；技术栈选 React 加成熟库，避免过度设计。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "能按目标拆分实际项目并提到部分性能手段，但缺少具体验收指标或约束冲突的取舍，建议给出首屏、错误率等数据和至少一次权衡过程。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 88
+            },
+            "question_id": "d7ab6ee9535c47b0b94f13e6e9546724",
+            "quote": "我的三个关键词是状态管理、性能优化和UI还原度。比如生鲜订购平台里，我负责下单流程状态机设计，减少无效渲染，并用懒加载让首屏快了约30%，同时严格按设计稿还原结算页的交互细节。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "结构清晰、关键词有项目实例和量化结果支撑，反问也围绕岗位匹配度展开；可更简要介绍背景部分，保持表达效率。"
+          }
+        ],
+        "strengths": [
+          "结构清晰、关键词有项目实例和量化结果支撑，反问也围绕岗位匹配度展开；可更简要介绍背景部分，保持表达效率。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 4 题，给出一次约束冲突时的取舍。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4528,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2838,
+          "completion_tokens": 247,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 3085
+        }
+      ]
+    },
+    {
+      "role": "后端工程师",
+      "roots": 10,
+      "entries": 30,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 3.2,
+        "role": "后端工程师",
+        "weights": {
+          "tech_depth": 40,
+          "project_experience": 30,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 0,
+              "end": 89
+            },
+            "question_id": "315a330d72764ef0b2187e3cfd5b61c5",
+            "quote": "SQL标准定义了四种隔离级别：读未提交、读已提交、可重复读和串行化。读未提交会有脏读，读已提交避免脏读但可能不可重复读，可重复读是MySQL默认级别，串行化隔离最强但并发性能差。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "能列出四种隔离级别并说明典型异常，但缺乏对锁机制、快照读与当前读、MVCC实现及实际权衡的深入说明。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 105
+            },
+            "question_id": "806a6ab8011e4a90875ad77c0a44d369",
+            "quote": "在在线订购服务里，有次大促时库存扣减接口响应超时，导致下单失败率升高。我先看监控告警发现异常，再用日志和慢SQL定位到数据库锁等待。止损是临时加Redis预扣减降级，复盘后改造成异步扣库存加对账，避免再次发生。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "事故复盘包含发现、定位、止损和改造，逻辑完整，但未说明影响范围、根因验证、责任分工与防复发验证，深度不足。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 102
+            },
+            "question_id": "b7b92eb1f3e44bd29e586368eb1432b7",
+            "quote": "我的核心能力是稳定性、性能优化和协作。比如在在线订购系统里，我通过接口幂等和库存预扣保证订单稳定；用Redis缓存热点商品数据，把查询接口响应从800ms降到200ms；和前端约定接口文档，减少联调返工。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "结构清晰，关键词与具体例证匹配，能体现技术判断和协作方式；可以进一步练习收敛表达和突出业务价值。"
+          }
+        ],
+        "strengths": [
+          "结构清晰，关键词与具体例证匹配，能体现技术判断和协作方式；可以进一步练习收敛表达和突出业务价值。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，说明防复发措施的负责人和验证方式。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 6206,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2530,
+          "completion_tokens": 231,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 2761
+        }
+      ]
+    },
+    {
+      "role": "数据分析师",
+      "roots": 11,
+      "entries": 38,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 4.0,
+        "role": "数据分析师",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 25,
+          "communication": 20,
+          "role_fit": 20
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 0,
+              "end": 94
+            },
+            "question_id": "949aa92bcbb54b829efc4625fd1af7fb",
+            "quote": "辛普森悖论是指分组看趋势与总体相反的现象。比如在在线订购服务中，整体看新客券用户转化率更高，但按渠道拆分后，每个渠道里用券用户转化率反而都更低，原因是用券用户更多集中在转化本来就高的渠道。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "能清晰说明辛普森悖论定义、分组与总体趋势反转，并用渠道权重差异解释原因，技术理解较扎实。建议补充置信区间或假设检验方法以增强归因严谨性。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 119
+            },
+            "question_id": "c8663363906f46b094ac3038db828217",
+            "quote": "在一个在线订购服务项目里，我发现某天支付转化率突然下跌约20%。我先按小时拆分订单漏斗，确认集中在傍晚；再对比活动配置和埋点日志，发现新上的优惠券规则没限制叠加，导致部分订单被风控拒绝。定位后我们临时下线券并与产品修复规则，次日指标恢复。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "能展示异常→拆解→验证→修复的完整链路，并有指标恢复结果，说明项目落地能力强。建议增加数据基线对比或风控阈值的独立验证细节，进一步证明根因可靠。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 68
+            },
+            "question_id": "f4ee78e32d124170bb9bc4f792a2d76d",
+            "quote": "细致、沟通、落地。我会先确认需求口径，保证取数准确；分析中常与产品和运营对齐背景，避免数字脱离业务；最后把结论整理成可执行的报表或建议。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "在关键词回答中结合取数准确、业务对齐和方案落地，逻辑清晰。自我介绍可更突出个人独特点，否则容易与其他候选人同质化。"
+          }
+        ],
+        "strengths": [
+          "能清晰说明辛普森悖论定义、分组与总体趋势反转，并用渠道权重差异解释原因，技术理解较扎实。建议补充置信区间或假设检验方法以增强归因严谨性。",
+          "能展示异常→拆解→验证→修复的完整链路，并有指标恢复结果，说明项目落地能力强。建议增加数据基线对比或风控阈值的独立验证细节，进一步证明根因可靠。",
+          "在关键词回答中结合取数准确、业务对齐和方案落地，逻辑清晰。自我介绍可更突出个人独特点，否则容易与其他候选人同质化。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 2 题，分别举例说明验证方法。哪一项成果最能说明你适合这个岗位？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4137,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2850,
+          "completion_tokens": 257,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 3107
+        }
+      ]
+    },
+    {
+      "role": "算法工程师",
+      "roots": 10,
+      "entries": 34,
+      "report": {
+        "is_estimate": false,
+        "overall_score": 3.5,
+        "role": "算法工程师",
+        "weights": {
+          "tech_depth": 45,
+          "project_experience": 25,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "还需补充证据",
+        "readiness_note": "岗位匹配缺少可验证的依据。分数仅反映已评估部分。",
+        "model": "deepseek-v4-pro",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3.2",
+        "fallback_reason": "",
+        "dimension_scores": [
+          {
+            "span": {
+              "start": 0,
+              "end": 119
+            },
+            "question_id": "cc22c901fb16436ab2200969acf3e678",
+            "quote": "Transformer 主要由多头自注意力、前馈网络、残差连接和层归一化堆叠组成。自注意力让每个位置根据 Query 和 Key 计算相似度，再对 Value 加权求和，捕捉序列内长距离依赖。我在推荐项目中用类似思路建模用户行为序列关系。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "能说明自注意力QKV、AUC、SFT/RLHF/DPO和RAG核心概念，但推导和权衡较浅；建议补充复杂度或训练稳定性等对比。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 108
+            },
+            "question_id": "3e4916dc53984aa2aade6409ef381e58",
+            "quote": "我会先确认线上和离线特征是否一致，检查日志采集、特征拼接和模型版本有没有偏差。再对比离线测试集与线上流量分布，看看人群或商品结构是否变化。在在线订购服务项目里，我们曾发现实时特征延迟导致排序差异，修复后线上指标回升。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "线上离线一致性和实时特征延迟排查思路具体，特征工程能结合业务场景；可进一步补充指标口径和实验结论。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 112
+            },
+            "question_id": "587b2abf3d8a433dbc3bc559c9c236e1",
+            "quote": "面试官你好，我有两年算法工程师经验，主要做推荐系统方向。最近参与过在线订购服务的推荐优化项目，团队负责从数据清洗到模型上线的完整链路。我个人侧重特征工程和排序模型调优，也常和工程同事协作。希望今天能多交流实际问题的处理思路。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "表达结构化，反问紧扣业务和协作方式，能体现匹配意识；可适度精简自我介绍的链条信息。"
+          }
+        ],
+        "strengths": [
+          "线上离线一致性和实时特征延迟排查思路具体，特征工程能结合业务场景；可进一步补充指标口径和实验结论。",
+          "表达结构化，反问紧扣业务和协作方式，能体现匹配意识；可适度精简自我介绍的链条信息。"
+        ],
+        "weaknesses": [],
+        "improvement_plan": "重看第 4 题，验证增益并排查训练时的信息泄漏。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4000,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 2763,
+          "completion_tokens": 226,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 2989
+        }
+      ]
+    }
+  ]
+}

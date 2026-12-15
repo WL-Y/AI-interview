@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>题库修订明细 · M12</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#182b45;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1120px;padding:32px 20px 56px;margin:auto}h1{font-size:30px;letter-spacing:.02em;margin:4px 0}h2{font-size:17px;line-height:1.5;margin:9px 0 0}
+p{margin:6px 0}small,footer,#info,code{font-size:13px;color:#516581}strong{color:#1e57ad}nav,.line,footer{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+nav{margin:24px 0 8px}input,select,button{font:inherit;background:white;color:inherit;border:1px solid #cbd6e6;padding:8px 12px;border-radius:8px;min-width:0;max-width:100%}
+button,summary,select{cursor:pointer}button:disabled{opacity:.45;cursor:default}input{flex:1 0 250px}button:hover:not(:disabled),summary:hover{background:#f3f8ff}
+details{background:white;border-radius:12px;border:1px solid #dce4ed;margin-top:12px;overflow:hidden}summary{padding:16px 20px}
+summary::marker{color:#336acc}.line{gap:6px}code{margin-left:auto;overflow-wrap:anywhere}.tag{border-radius:5px;background:#eaf1ff;color:#204e99;font-size:13px;padding:1px 7px}
+.amber{background:#fff1db;color:#924507}.green{background:#e4f5ef;color:#0b6552}
+.content{padding:4px 20px 20px;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+section{padding:14px;border-radius:8px;background:#f5f7fa}section b{font-size:14px}.change{border-left:3px solid #7aa3e8;padding-left:12px;margin:12px 0}
+.old{color:#785043}.new{color:#0e6350}footer{justify-content:center;margin:20px 0}
+@media(max-width:650px){.grid{grid-template-columns:1fr}main{padding:18px 12px}summary{padding:13px}input{flex-basis:100%}select{flex:1}code{width:100%}}
+</style>
+<main>
+<strong>面试题库　/　M12　·　GLM-5.4</strong>
+<h1>题库修订明细</h1>
+<p id="stats"></p>
+<small>展开题目可查看现行材料、字段变更与每轮判断。初审、二审引用的是改前版本，同一模型的两轮结果仅供复核。</small>
+<nav>
+<input type="search" id="q" placeholder="搜索题干、题号、要点或审核理由" aria-label="搜索">
+<select id="kind" aria-label="题目类型"><option value="">全部类型</option><option value="v">训练变式</option><option value="p">主问题</option></select>
+<select id="role" aria-label="岗位"><option value="">全部岗位</option></select>
+<select id="state" aria-label="修订状态"><option value="">全部记录</option><option value="flag">原审核标记</option><option value="risk">二审标记</option><option value="edited">直接修订</option><option value="tested">已复测</option><option value="more">追加复测</option></select>
+<button id="reset">重置</button>
+</nav>
+<div id="info" aria-live="polite"></div><div id="list"></div>
+<footer><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></footer>
+</main>
+<script>
+const {rows,levels,usage}=/*PAYLOAD*/null;
+const $=id=>document.getElementById(id), esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const fmt=x=>[x].flat().map(esc).join('　/　'), edited=r=>Object.keys(r.changes).length>0, tested=r=>r.tests.some(Boolean);
+const tag=(t,css='')=>'<span class="tag '+css+'">'+esc(t)+'</span>';
+const matches={flag:r=>r.issue,risk:r=>r.cross.code!=='一致',edited,tested,more:r=>!!r.tests[1]};
+const texts=rows.map(r=>JSON.stringify(r).toLowerCase());
+for(const role of new Set(rows.map(r=>r.item.岗位)))$('role').add(new Option(role,role));
+$('stats').textContent=rows.length+' 道题　·　直接修订 '+rows.filter(edited).length+' 道　·　复测覆盖 '+rows.filter(tested).length+' 道　·　变式审核和复测共用 '+usage.total_tokens.toLocaleString()+' tokens';
+function panel(label,v){
+ return '<section><b>'+esc(label)+'　·　请求 #'+v.call+'</b><p>“'+esc(v.quote)+'”</p><p>'+esc(v.reason)+'</p>'+(v.fix?'<p><small>建议</small>　'+esc(v.fix)+'</p>':'')+'</section>';
+}
+function card(r){
+ const t=r.item,last=r.tests[1]||r.tests[0];
+ const chips=tag(r.variant?'训练变式':'主问题')+(r.issue?tag('原审核标记','amber'):'')+(edited(r)?tag('已修订'):last?tag('关联变更'):'')+(last?tag('复测'+levels[Number(Math.max(...last.code))],last.code==='0000000'?'green':'amber'):'');
+ const current=['要点','必答','加分','错误示例','等价解法'].filter(k=>t[k]).map(k=>'<p><b>'+k+'</b>　'+fmt(t[k])+'</p>').join('');
+ const diff=Object.entries(r.changes).map(([field,[a,b]])=>'<div class="change"><strong>'+esc(field)+'</strong><div class="old">原　'+fmt(a)+'</div><div class="new">现　'+fmt(b)+'</div></div>').join('');
+ const tests=r.tests.map((v,i)=>v?panel((i?'追加复测':'首次复测')+' · '+levels[Math.max(...v.code)],v):'').join('');
+ return '<details><summary>'+esc(t.岗位+'　·　'+t.主题)+'<h2>'+esc(t.题干)+'</h2><div class="line" style="margin-top:10px">'+chips+'<code>'+esc(r.key)+'</code></div></summary><div class="content"><small>'+esc(t.阶段)+'　·　难度 '+t.难度+'　·　关联题号 '+esc(r.links.join('、'))+'</small>'+current+diff+'<div class="grid">'+panel('初审 · '+levels[r.level],r.review)+panel('二审 · '+r.cross.code,r.cross)+tests+'</div></div></details>';
+}
+let page=1;
+function draw(){
+ const q=$('q').value.trim().toLowerCase(),kind=$('kind').value,role=$('role').value,state=$('state').value;
+ const result=rows.filter((r,i)=>(!kind||(kind==='v')===r.variant)&&(!role||r.item.岗位===role)&&(!state||matches[state](r))&&(!q||texts[i].includes(q)));
+ const pages=Math.max(1,Math.ceil(result.length/15));
+ $('info').textContent='找到 '+result.length+' 道题，优先展示原审核标记的变式';
+ $('list').innerHTML=result.slice((page-1)*15,page*15).map(card).join('');
+ $('prev').disabled=page===1;$('next').disabled=page===pages;$('page').textContent=page+' / '+pages;
+}
+const filters=['q','role','state','kind'];
+for(const id of filters)$(id).oninput=()=>{page=1;draw()};
+$('reset').onclick=()=>{for(const id of filters)$(id).value='';page=1;draw()};
+for(const id of ['prev','next'])$(id).onclick=()=>{page+=id==='prev'?-1:1;draw();document.querySelector('nav').scrollIntoView()};
+draw();
+</script></html>

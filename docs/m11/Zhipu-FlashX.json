@@ -1,0 +1,210 @@
+{
+  "provider": "zhipu",
+  "model": "glm-4.7-flashx",
+  "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+  "source_sha256": "4669bc5128d2d8599cf1ed5a9644f0842049822e578f3150f438d5d0bee61837",
+  "pair_sha256": "d31b24a4c80dfd123cde9c7901ac91dccfe8d2769373bba79fc8e65b7bc723a3",
+  "score_sha256": "db793dc912ee09c10d32c4b2e3a4384011294c31f045fa58e853261c83a08d0e",
+  "expected": 94,
+  "started": "2026-12-15T10:09:04.011055+08:00",
+  "calls": [
+    {
+      "n": 0,
+      "id": "DFE01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:09:04.256649+08:00",
+      "status": 429,
+      "error": "1113"
+    }
+  ],
+  "completed": 0,
+  "rows": [
+    {
+      "id": "DFE01",
+      "votes": []
+    },
+    {
+      "id": "DFE02",
+      "votes": []
+    },
+    {
+      "id": "DFE03",
+      "votes": []
+    },
+    {
+      "id": "DFE04",
+      "votes": []
+    },
+    {
+      "id": "DFE05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DFE06",
+      "votes": []
+    },
+    {
+      "id": "DBE01",
+      "votes": []
+    },
+    {
+      "id": "DBE02",
+      "votes": []
+    },
+    {
+      "id": "DBE03",
+      "votes": []
+    },
+    {
+      "id": "DBE04",
+      "votes": []
+    },
+    {
+      "id": "DBE05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DBE06",
+      "votes": []
+    },
+    {
+      "id": "DML01",
+      "votes": []
+    },
+    {
+      "id": "DML02",
+      "votes": []
+    },
+    {
+      "id": "DML03",
+      "votes": []
+    },
+    {
+      "id": "DML04",
+      "votes": []
+    },
+    {
+      "id": "DML05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DML06",
+      "votes": []
+    },
+    {
+      "id": "DPM01",
+      "votes": []
+    },
+    {
+      "id": "DPM02",
+      "votes": []
+    },
+    {
+      "id": "DPM03",
+      "votes": []
+    },
+    {
+      "id": "DPM04",
+      "votes": []
+    },
+    {
+      "id": "DPM05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DPM06",
+      "votes": []
+    },
+    {
+      "id": "DDA01",
+      "votes": []
+    },
+    {
+      "id": "DDA02",
+      "votes": []
+    },
+    {
+      "id": "DDA03",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DDA04",
+      "votes": []
+    },
+    {
+      "id": "DDA05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DDA06",
+      "votes": []
+    },
+    {
+      "id": "DOPS01",
+      "votes": []
+    },
+    {
+      "id": "DOPS02",
+      "votes": []
+    },
+    {
+      "id": "DOPS03",
+      "votes": []
+    },
+    {
+      "id": "DOPS04",
+      "votes": []
+    },
+    {
+      "id": "DOPS05",
+      "votes": [],
+      "preference": "identical"
+    },
+    {
+      "id": "DOPS06",
+      "votes": []
+    }
+  ],
+  "usage": {
+    "pair": {
+      "requests": 1,
+      "http_200": 0,
+      "retries": 0,
+      "usage_known": 0,
+      "usage_missing": 1,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    },
+    "score": {
+      "requests": 0,
+      "http_200": 0,
+      "retries": 0,
+      "usage_known": 0,
+      "usage_missing": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "all": {
+      "requests": 1,
+      "http_200": 0,
+      "retries": 0,
+      "usage_known": 0,
+      "usage_missing": 1,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    }
+  },
+  "preferences": {
+    "identical": 7
+  }
+}

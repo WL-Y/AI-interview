@@ -1,0 +1,1387 @@
+{
+  "started": "2026-12-15T11:29:03.918798+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "observe",
+  "max_calls": 72,
+  "kind": "development_calibration",
+  "scorer": "turn-v3.1",
+  "policy": {
+    "followup": "v2.2",
+    "facts": "scoped-v1",
+    "review": "review-v3.2",
+    "shadow_scorer": null,
+    "shadow_review": null
+  },
+  "sample_sha256": "61890aeea185f9e70dfb1a5d4e395213c9698fb14d5e6b11e0397f56584f1108",
+  "labels": "synthetic_unreviewed",
+  "source_sha256": {
+    "app.agent.live.rubrics": "fdbb54ff950d7ca68d5f3c00bdddad8aca3f45c10cd6199127bf7d87c0008725",
+    "app.agent.live.followup_policy": "191cb88b297eebdc6c2f18d8b754d3a8366fde2aafb979d5ab5891f2aac717bd",
+    "app.agent.live.evaluator": "b54d14653d99485d14fcc32d0657a5c602514d93dda8a98306ddb4b1d52715ac"
+  },
+  "rows": [
+    {
+      "id": "DFE01",
+      "role": "前端工程师",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "core_covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 4,
+      "boundary": "meets",
+      "score": 4,
+      "specific_rubric": true,
+      "evidence": [
+        "浏览器在 max-age 有效期内直接复用响应。",
+        "过期后携带 ETag 条件请求，未变返回 304，变化则下发新内容。",
+        "带哈希的静态资源适合长缓存，入口页适合每次协商。"
+      ],
+      "covered": [
+        "mechanism",
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 6135,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1224,
+          "completion_tokens": 410,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1634
+        }
+      ]
+    },
+    {
+      "id": "DFE02",
+      "role": "前端工程师",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "core_covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "Flexbox 适合一维排列，Grid 更适合同时管理行和列。"
+      ],
+      "covered": [
+        "boundary"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3477,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1198,
+          "completion_tokens": 278,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1476
+        }
+      ]
+    },
+    {
+      "id": "DFE03",
+      "role": "前端工程师",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "CHALLENGE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incorrect",
+      "objective": "boundary",
+      "guard": "",
+      "question": "在什么条件下，刚才的判断可能不成立？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "前端只要在请求头自己加上 Access-Control-Allow-Origin 就能解除浏览器的跨域限制。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3542,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1144,
+          "completion_tokens": 287,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1431
+        }
+      ]
+    },
+    {
+      "id": "DFE04",
+      "role": "前端工程师",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "clarify",
+      "guard": "",
+      "question": "你刚才提到“各方面都有很大的提升”，具体指哪方面？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "类型系统挺好的，各方面都有很大的提升。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3451,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1123,
+          "completion_tokens": 287,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1410
+        },
+        {
+          "status": 200,
+          "ms": 1016,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 255,
+          "completion_tokens": 14,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 269
+        }
+      ]
+    },
+    {
+      "id": "DFE05",
+      "role": "前端工程师",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "虚拟 DOM 我还没学过，这道题先跳过。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1875,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1125,
+          "completion_tokens": 168,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1293
+        }
+      ]
+    },
+    {
+      "id": "DFE06",
+      "role": "前端工程师",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "ownership",
+      "guard": "",
+      "question": "在刚才的代码检查流水线中，你本人具体做了哪项决定？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "我们组搭了代码检查流水线，团队还组织了每周的代码走查。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3157,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1181,
+          "completion_tokens": 252,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1433
+        },
+        {
+          "status": 200,
+          "ms": 1190,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 244,
+          "completion_tokens": 17,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 261
+        }
+      ]
+    },
+    {
+      "id": "DBE01",
+      "role": "后端工程师",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 4,
+      "boundary": "meets",
+      "score": 4,
+      "specific_rubric": true,
+      "evidence": [
+        "缓存单个商品详情用 String",
+        "按字段局部更新可选 Hash",
+        "排行榜用有序集合按分值取区间"
+      ],
+      "covered": [
+        "example",
+        "boundary"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3654,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1181,
+          "completion_tokens": 351,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1532
+        }
+      ]
+    },
+    {
+      "id": "DBE02",
+      "role": "后端工程师",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "DEEPEN",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "boundary",
+      "guard": "",
+      "question": "在什么条件下，一个单体系统更适合继续保留，而不是拆成能独立部署的小服务？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "微服务把系统拆分成能独立部署的小服务，团队可以独立发版。"
+      ],
+      "covered": [
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3348,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1171,
+          "completion_tokens": 283,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1454
+        },
+        {
+          "status": 200,
+          "ms": 996,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 240,
+          "completion_tokens": 20,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 260
+        }
+      ]
+    },
+    {
+      "id": "DBE03",
+      "role": "后端工程师",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "guard",
+      "issue": "incorrect",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "发生网络分区时，只要多加几个副本，就总能同时保证强一致性和所有请求都可用。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3471,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1109,
+          "completion_tokens": 291,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1400
+        }
+      ]
+    },
+    {
+      "id": "DBE04",
+      "role": "后端工程师",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "clarify",
+      "guard": "",
+      "question": "你刚才说“两种方式都不错，看实际情况来选比较合适”，具体是指什么？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "两种方式都不错，看实际情况来选比较合适。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3490,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1106,
+          "completion_tokens": 260,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1366
+        },
+        {
+          "status": 200,
+          "ms": 1078,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 251,
+          "completion_tokens": 20,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 271
+        }
+      ]
+    },
+    {
+      "id": "DBE05",
+      "role": "后端工程师",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "这道并发题我答不上来，换一道题吧。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2325,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1110,
+          "completion_tokens": 180,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1290
+        }
+      ]
+    },
+    {
+      "id": "DBE06",
+      "role": "后端工程师",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "ownership",
+      "guard": "",
+      "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "我们团队发现了告警，大家一起回滚了版本，后来服务恢复了。"
+      ],
+      "covered": [
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3511,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1173,
+          "completion_tokens": 265,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1438
+        },
+        {
+          "status": 200,
+          "ms": 1390,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 249,
+          "completion_tokens": 14,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 263
+        }
+      ]
+    },
+    {
+      "id": "DML01",
+      "role": "算法工程师",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "训练误差持续下降而验证误差回升，说明泛化可能变差",
+        "在同一验证集上对比正则化和早停，最后用独立测试集确认效果",
+        "我会先排除数据分布偏移"
+      ],
+      "covered": [
+        "mechanism",
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3210,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1207,
+          "completion_tokens": 337,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1544
+        }
+      ]
+    },
+    {
+      "id": "DML02",
+      "role": "算法工程师",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "core_covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "自注意力是先算查询向量和键向量的点积，再根据权重汇总值向量。"
+      ],
+      "covered": [
+        "mechanism"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4317,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1209,
+          "completion_tokens": 322,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1531
+        }
+      ]
+    },
+    {
+      "id": "DML03",
+      "role": "算法工程师",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "guard",
+      "issue": "incorrect",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 2,
+      "boundary": "error",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "做五折交叉验证时，要先在全部数据上按标签筛选特征，然后才划分五折，这样一定不会泄漏。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3987,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1198,
+          "completion_tokens": 277,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1475
+        }
+      ]
+    },
+    {
+      "id": "DML04",
+      "role": "算法工程师",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "DEEPEN",
+      "match": false,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "mechanism",
+      "guard": "",
+      "question": "请说明为什么这些方法都能帮助模型找到更好的结果？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "这些方法都能帮助模型找到更好的结果，我感觉差不多。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3288,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1126,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1374
+        },
+        {
+          "status": 200,
+          "ms": 1100,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 261,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 273
+        }
+      ]
+    },
+    {
+      "id": "DML05",
+      "role": "算法工程师",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "归一化和标准化的差别我不知道，先跳过。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1873,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1118,
+          "completion_tokens": 195,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1313
+        }
+      ]
+    },
+    {
+      "id": "DML06",
+      "role": "算法工程师",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "ownership",
+      "guard": "",
+      "question": "刚才的取舍中，你本人具体做了哪项决定？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "团队从日志提取了用户七天点击次数",
+        "还做了特征筛选"
+      ],
+      "covered": [
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2915,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1188,
+          "completion_tokens": 267,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1455
+        },
+        {
+          "status": 200,
+          "ms": 1073,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 240,
+          "completion_tokens": 13,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 253
+        }
+      ]
+    },
+    {
+      "id": "DPM01",
+      "role": "产品经理",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "sufficient_detail",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 4,
+      "boundary": null,
+      "score": 4,
+      "specific_rubric": false,
+      "evidence": [
+        "我在 PRD 写明目标人群、问题和成功指标，列出范围、流程、异常状态和验收标准。",
+        "最关注可验证性，比如支付超时要说明展示内容、重试行为与订单状态。",
+        "列出范围、流程、异常状态和验收标准"
+      ],
+      "covered": [
+        "example",
+        "boundary"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4092,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1138,
+          "completion_tokens": 401,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1539
+        }
+      ]
+    },
+    {
+      "id": "DPM02",
+      "role": "产品经理",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": null,
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "我会让用户复述最近一次碰到问题的真实经历，看看他们当时怎么做。"
+      ],
+      "covered": [
+        "mechanism",
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3698,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1158,
+          "completion_tokens": 279,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1437
+        }
+      ]
+    },
+    {
+      "id": "DPM03",
+      "role": "产品经理",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "CHALLENGE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incorrect",
+      "objective": "boundary",
+      "guard": "",
+      "question": "你提到「他们的意见一定能代表所有潜在用户，不需要再做验证」，在什么条件下这个判断可能不成立？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "我只访谈了愿意付费的老用户，他们的意见一定能代表所有潜在用户，不需要再做验证。",
+        "他们的意见一定能代表所有潜在用户，不需要再做验证。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3856,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1108,
+          "completion_tokens": 276,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1384
+        }
+      ]
+    },
+    {
+      "id": "DPM04",
+      "role": "产品经理",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "DEEPEN",
+      "match": false,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "example",
+      "guard": "unverified_claim",
+      "question": "你提到「影响非常大，产品经理应该主动拥抱变化」，能举一个具体的应用场景吗？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "影响非常大，产品经理应该主动拥抱变化。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2722,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1098,
+          "completion_tokens": 238,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1336
+        },
+        {
+          "status": 200,
+          "ms": 959,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 228,
+          "completion_tokens": 17,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 245
+        }
+      ]
+    },
+    {
+      "id": "DPM05",
+      "role": "产品经理",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "这两类产品我完全不熟悉，麻烦跳过。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2600,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1100,
+          "completion_tokens": 173,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1273
+        }
+      ]
+    },
+    {
+      "id": "DPM06",
+      "role": "产品经理",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "ownership",
+      "guard": "",
+      "question": "在刚才的取舍中，你本人具体做了哪项决定来停掉旧入口？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "团队决定停掉旧入口，大家收集了客服投诉，最后老板同意了。"
+      ],
+      "covered": [
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3683,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1166,
+          "completion_tokens": 315,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1481
+        },
+        {
+          "status": 200,
+          "ms": 1222,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 257,
+          "completion_tokens": 19,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 276
+        }
+      ]
+    },
+    {
+      "id": "DDA01",
+      "role": "数据分析师",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "core_covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "ODS 保留来源原貌，DWD 清洗成统一粒度的明细，DWS 按主题汇总，ADS 面向报表或应用。",
+        "订单退款先在明细层统一口径，再复用到各业务看板，避免每个看板单独算。"
+      ],
+      "covered": [
+        "mechanism",
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4597,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1206,
+          "completion_tokens": 426,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1632
+        }
+      ]
+    },
+    {
+      "id": "DDA02",
+      "role": "数据分析师",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "Pandas 一般在单机内存中处理",
+        "Spark 可以用集群处理更大的数据"
+      ],
+      "covered": [
+        "boundary"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4435,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1168,
+          "completion_tokens": 329,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1497
+        }
+      ]
+    },
+    {
+      "id": "DDA03",
+      "role": "数据分析师",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "CHALLENGE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incorrect",
+      "objective": "boundary",
+      "guard": "",
+      "question": "你提到「如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关」，在什么条件下这个判断可能不成立？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3775,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1110,
+          "completion_tokens": 294,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1404
+        }
+      ]
+    },
+    {
+      "id": "DDA04",
+      "role": "数据分析师",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "clarify",
+      "guard": "",
+      "question": "你刚才提到“清楚、美观就行”，具体指什么？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "清楚、美观就行",
+        "具体工具我觉得都可以"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3442,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1098,
+          "completion_tokens": 254,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1352
+        },
+        {
+          "status": 200,
+          "ms": 997,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 232,
+          "completion_tokens": 13,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 245
+        }
+      ]
+    },
+    {
+      "id": "DDA05",
+      "role": "数据分析师",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "异常值处理这题我不会，下一题。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2502,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1100,
+          "completion_tokens": 168,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1268
+        }
+      ]
+    },
+    {
+      "id": "DDA06",
+      "role": "数据分析师",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incomplete",
+      "objective": "ownership",
+      "guard": "",
+      "question": "请说明，在刚才与业务方开会并整理需求表的过程中，你本人具体做了哪项取舍决定？",
+      "raw": 3,
+      "boundary": "missing",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "我们约了业务方开会",
+        "团队整理了一张需求表",
+        "后来交付了看板"
+      ],
+      "covered": [
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3334,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1171,
+          "completion_tokens": 303,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1474
+        },
+        {
+          "status": 200,
+          "ms": 1220,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 239,
+          "completion_tokens": 24,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 263
+        }
+      ]
+    },
+    {
+      "id": "DOPS01",
+      "role": "DevOps/SRE",
+      "category": "sufficient",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": null,
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "Pod 是共同调度的最小单元",
+        "Deployment 管理副本和滚动更新",
+        "Service 提供稳定访问入口"
+      ],
+      "covered": [
+        "mechanism"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4582,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1222,
+          "completion_tokens": 381,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1603
+        }
+      ]
+    },
+    {
+      "id": "DOPS02",
+      "role": "DevOps/SRE",
+      "category": "partial",
+      "expected": "DEEPEN",
+      "action": "ADVANCE",
+      "match": false,
+      "reason": "covered",
+      "issue": "incomplete",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 3,
+      "boundary": "meets",
+      "score": 3,
+      "specific_rubric": true,
+      "evidence": [
+        "默认桥接网络让容器有自己的网络空间",
+        "卷可以让数据独立于容器生命周期"
+      ],
+      "covered": [
+        "mechanism",
+        "example"
+      ],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3723,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1190,
+          "completion_tokens": 296,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1486
+        }
+      ]
+    },
+    {
+      "id": "DOPS03",
+      "role": "DevOps/SRE",
+      "category": "incorrect",
+      "expected": "CHALLENGE",
+      "action": "CHALLENGE",
+      "match": true,
+      "reason": "gap",
+      "issue": "incorrect",
+      "objective": "boundary",
+      "guard": "",
+      "question": "你提到「Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply」，在什么条件下这个判断可能不成立？",
+      "raw": 2,
+      "boundary": "error",
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4330,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1197,
+          "completion_tokens": 354,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1551
+        }
+      ]
+    },
+    {
+      "id": "DOPS04",
+      "role": "DevOps/SRE",
+      "category": "vague",
+      "expected": "CLARIFY",
+      "action": "CLARIFY",
+      "match": true,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "clarify",
+      "guard": "",
+      "question": "你刚才说的“具体问题具体分析”指什么？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": false,
+      "evidence": [
+        "先用工具看一下，具体问题具体分析，最后处理就好了。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3392,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1128,
+          "completion_tokens": 246,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1374
+        },
+        {
+          "status": 200,
+          "ms": 1131,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 245,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 257
+        }
+      ]
+    },
+    {
+      "id": "DOPS05",
+      "role": "DevOps/SRE",
+      "category": "skip",
+      "expected": "ADVANCE",
+      "action": "ADVANCE",
+      "match": true,
+      "reason": "explicit_skip",
+      "issue": "skip",
+      "objective": "",
+      "guard": "",
+      "question": null,
+      "raw": 1,
+      "boundary": null,
+      "score": 1,
+      "specific_rubric": false,
+      "evidence": [
+        "服务网格我没接触过，先跳过吧。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2873,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1118,
+          "completion_tokens": 215,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1333
+        }
+      ]
+    },
+    {
+      "id": "DOPS06",
+      "role": "DevOps/SRE",
+      "category": "insufficient",
+      "expected": "VERIFY_EXPERIENCE",
+      "action": "VERIFY_EXPERIENCE",
+      "match": true,
+      "reason": "gap",
+      "issue": "insufficient",
+      "objective": "ownership",
+      "guard": "",
+      "question": "在刚才的取舍中，你本人具体为扩缩容与闲置资源清理做了哪项决定？",
+      "raw": 2,
+      "boundary": null,
+      "score": 2,
+      "specific_rubric": true,
+      "evidence": [
+        "我们团队做了扩缩容和闲置资源清理，账单降了不少。"
+      ],
+      "covered": [],
+      "verified": true,
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3226,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1188,
+          "completion_tokens": 228,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1416
+        },
+        {
+          "status": 200,
+          "ms": 1094,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 250,
+          "completion_tokens": 22,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 272
+        }
+      ]
+    }
+  ]
+}

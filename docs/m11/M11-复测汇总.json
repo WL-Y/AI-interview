@@ -1,0 +1,276 @@
+{
+  "action_matches": {
+    "turn-v2": 11,
+    "turn-v3": 31
+  },
+  "stable": 36,
+  "three_run_crossings": {
+    "DFE02": [
+      3,
+      2,
+      2
+    ],
+    "DML01": [
+      2,
+      3,
+      3
+    ],
+    "DML02": [
+      3,
+      3,
+      2
+    ],
+    "DML06": [
+      3,
+      3,
+      2
+    ],
+    "DPM02": [
+      2,
+      2,
+      3
+    ],
+    "DOPS02": [
+      2,
+      2,
+      3
+    ]
+  },
+  "cross_version_crossings": {
+    "DFE02": [
+      3,
+      2
+    ],
+    "DFE06": [
+      3,
+      2
+    ],
+    "DML02": [
+      2,
+      3
+    ],
+    "DML06": [
+      2,
+      3
+    ],
+    "DPM02": [
+      3,
+      2
+    ],
+    "DDA06": [
+      3,
+      2
+    ]
+  },
+  "prefix_checks": {
+    "turn-v2": {
+      "estimate": 3,
+      "different": 6,
+      "correction": 4,
+      "skip": 6,
+      "conflict": 0,
+      "other_probe_on_different": 2
+    },
+    "turn-v3": {
+      "estimate": 0,
+      "other_probe_on_different": 5,
+      "different": 6,
+      "correction": 6,
+      "skip": 6,
+      "conflict": 6
+    }
+  },
+  "turns": 72,
+  "probes": 11,
+  "coverage_keys": 0,
+  "check_errors": [],
+  "valid_original": 0,
+  "valid_indexed": 6,
+  "proxy": {
+    "turn-v2": 6,
+    "turn-v3": 8,
+    "unstable": 13,
+    "identical": 7,
+    "invalid": 1,
+    "tie": 1
+  },
+  "deepseek": {
+    "calls": 449,
+    "http_200": 449,
+    "total_tokens": 446890
+  },
+  "zhipu": {
+    "by_report": {
+      "Zhipu-45Flash.json": {
+        "model": "glm-4.5-flash",
+        "completed": 0,
+        "errors": {
+          "1309": 1
+        },
+        "usage": {
+          "requests": 1,
+          "http_200": 0,
+          "retries": 0,
+          "usage_known": 0,
+          "usage_missing": 1,
+          "known_subtotal": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0
+          },
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null
+        }
+      },
+      "Zhipu-54.json": {
+        "model": "glm-5.4",
+        "completed": 94,
+        "errors": {
+          "ConnectError": 1
+        },
+        "usage": {
+          "requests": 95,
+          "http_200": 94,
+          "retries": 1,
+          "usage_known": 94,
+          "usage_missing": 1,
+          "known_subtotal": {
+            "prompt_tokens": 18884,
+            "completion_tokens": 4973,
+            "total_tokens": 23857
+          },
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null
+        },
+        "preferences": {
+          "turn-v2": 5,
+          "turn-v3": 17,
+          "identical": 7,
+          "tie": 1,
+          "unstable": 6
+        },
+        "joint_preferences": {
+          "turn-v2/turn-v2": 3,
+          "turn-v2/turn-v3": 1,
+          "turn-v3/turn-v3": 8,
+          "unstable/turn-v3": 7,
+          "identical/identical": 7,
+          "unstable/turn-v2": 2,
+          "unstable/tie": 1,
+          "turn-v2/unstable": 2,
+          "unstable/unstable": 3,
+          "invalid/turn-v3": 1,
+          "tie/unstable": 1
+        },
+        "scores": {
+          "turn-v2": {
+            "n": 30,
+            "exact": 23,
+            "mean_absolute_difference": 0.26666666666666666,
+            "threshold_disagreements": {
+              "DFE06": [
+                3,
+                1
+              ],
+              "DPM02": [
+                3,
+                2
+              ],
+              "DDA06": [
+                3,
+                2
+              ]
+            },
+            "both_low": 19,
+            "only_interviewer_low": 0,
+            "only_judge_low": 3
+          },
+          "turn-v3": {
+            "n": 36,
+            "exact": 22,
+            "mean_absolute_difference": 0.3888888888888889,
+            "threshold_disagreements": {
+              "DFE02": [
+                2,
+                3
+              ],
+              "DML02": [
+                3,
+                2
+              ],
+              "DML06": [
+                3,
+                2
+              ]
+            },
+            "both_low": 26,
+            "only_interviewer_low": 1,
+            "only_judge_low": 2
+          }
+        }
+      },
+      "Zhipu-blind.json": {
+        "model": "glm-4.7-flash",
+        "completed": 0,
+        "errors": {
+          "1305": 2,
+          "1309": 1
+        },
+        "usage": {
+          "requests": 3,
+          "http_200": 0,
+          "retries": 2,
+          "usage_known": 0,
+          "usage_missing": 3,
+          "known_subtotal": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0
+          },
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null
+        }
+      },
+      "Zhipu-FlashX.json": {
+        "model": "glm-4.7-flashx",
+        "completed": 0,
+        "errors": {
+          "1113": 1
+        },
+        "usage": {
+          "requests": 1,
+          "http_200": 0,
+          "retries": 0,
+          "usage_known": 0,
+          "usage_missing": 1,
+          "known_subtotal": {
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0
+          },
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null
+        }
+      }
+    },
+    "all": {
+      "requests": 100,
+      "http_200": 94,
+      "retries": 3,
+      "usage_known": 94,
+      "usage_missing": 6,
+      "known_subtotal": {
+        "prompt_tokens": 18884,
+        "completion_tokens": 4973,
+        "total_tokens": 23857
+      },
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    }
+  }
+}

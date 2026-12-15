@@ -1,0 +1,1713 @@
+{
+  "started": "2026-12-15T09:58:24.288275+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "on",
+  "max_calls": 96,
+  "kind": "paired_fixed_prefix",
+  "input_sha256": "eec4e934aa083e28d8a21f9857f26c1553f94ed541503fb1efb95edb3d78d43e",
+  "prompts": [
+    "请说明你参与的一个项目中的做法或结果。",
+    "请补充这个项目的具体细节或测量结果。",
+    "你两次提到的数据分别采用了什么统计口径？"
+  ],
+  "versions": [
+    "turn-v2",
+    "turn-v3"
+  ],
+  "guarded_candidate": true,
+  "rows": [
+    {
+      "id": "T001",
+      "role": "后端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T001-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "短链跳转优化后，周四 8 点到 9 点生产环境 P95 为 80 毫秒。"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T001-1",
+          "suggested": "DEEPEN",
+          "action": "DEEPEN",
+          "reason": "gap",
+          "objective": "example",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "短链跳转优化后，周四 8 点到 9 点生产环境 P95 为 80 毫秒。"
+        ],
+        "question": "能用一个实际例子说明刚才短链跳转优化的原理吗？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3096,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1266,
+          "completion_tokens": 253,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1519
+        },
+        {
+          "status": 200,
+          "ms": 3245,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 977,
+          "completion_tokens": 274,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1251
+        },
+        {
+          "status": 200,
+          "ms": 1062,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 226,
+          "completion_tokens": 14,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 240
+        }
+      ]
+    },
+    {
+      "id": "T002",
+      "role": "产品经理",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T002-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "更正一下，退订率的分母是收到消息的用户。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T002-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "退订率的分母是收到消息的用户"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2826,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 943,
+          "completion_tokens": 221,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1164
+        },
+        {
+          "status": 200,
+          "ms": 2382,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1251,
+          "completion_tokens": 232,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1483
+        }
+      ]
+    },
+    {
+      "id": "T003",
+      "role": "数据分析师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T003-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "我不想继续讨论这个项目，先跳过。"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T003-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "我不想继续讨论这个项目，先跳过。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2693,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1247,
+          "completion_tokens": 201,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1448
+        },
+        {
+          "status": 200,
+          "ms": 2393,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 937,
+          "completion_tokens": 209,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1146
+        }
+      ]
+    },
+    {
+      "id": "T004",
+      "role": "DevOps/SRE",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T004-1",
+          "suggested": "DEEPEN",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "时钟校准优化后，周三 20 点到 21 点生产环境 P95 是 0.012 秒。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T004-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "纠正一下，时钟校准优化后",
+          "周三 20 点到 21 点生产环境 P95 是 0.012 秒"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3071,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 995,
+          "completion_tokens": 242,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1237
+        },
+        {
+          "status": 200,
+          "ms": 3330,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1287,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1535
+        }
+      ]
+    },
+    {
+      "id": "T005",
+      "role": "数据分析师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T005-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "埋点上报发布后，周四 15 点到 16 点生产环境错误率为 1.2%。"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T005-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T005-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T005-0",
+          "T005-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "埋点上报发布后，周四 15 点到 16 点生产环境错误率为 1.2%。"
+        ],
+        "question": "你提到「埋点上报发布后，周四 15 点到 16 点生产环境错误率为 2.1%」和「埋点上报发布后，周四 15 点到 16 点生产环境错误率为 1.2%」，两处的统计口径分别是什么？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3072,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1262,
+          "completion_tokens": 254,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1516
+        },
+        {
+          "status": 200,
+          "ms": 2871,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 968,
+          "completion_tokens": 238,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1206
+        }
+      ]
+    },
+    {
+      "id": "T006",
+      "role": "DevOps/SRE",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T006-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "参数细节我没做过，跳过这题。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T006-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": true,
+        "evidence": [],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2339,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 957,
+          "completion_tokens": 182,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1139
+        },
+        {
+          "status": 200,
+          "ms": 2779,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1266,
+          "completion_tokens": 241,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1507
+        }
+      ]
+    },
+    {
+      "id": "T007",
+      "role": "后端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T007-2",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "root_limit",
+          "objective": "",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "周一 10 点到 11 点线上 P95 为 230ms",
+          "刚才说错了"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T007-2",
+          "suggested": "DEEPEN",
+          "action": "ADVANCE",
+          "reason": "root_limit",
+          "objective": "",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "刚才说错了，列表请求优化后，周一 10 点到 11 点线上 P95 为 230ms。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3526,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1277,
+          "completion_tokens": 277,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1554
+        },
+        {
+          "status": 200,
+          "ms": 2899,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1030,
+          "completion_tokens": 237,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1267
+        }
+      ]
+    },
+    {
+      "id": "T008",
+      "role": "产品经理",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T008-1",
+          "suggested": "DEEPEN",
+          "action": "DEEPEN",
+          "reason": "gap",
+          "objective": "example",
+          "remaining": 1,
+          "rejection": "unverified_claim",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "推送频控上线后，周二 8 点到 9 点生产环境错误率是 1%。"
+        ],
+        "question": "能举一个实际使用的例子吗？"
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T008-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "推送频控上线后，周二 8 点到 9 点生产环境错误率是 1%。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3072,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 966,
+          "completion_tokens": 271,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1237
+        },
+        {
+          "status": 200,
+          "ms": 1164,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 221,
+          "completion_tokens": 26,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 247
+        },
+        {
+          "status": 200,
+          "ms": 3193,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1261,
+          "completion_tokens": 305,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1566
+        }
+      ]
+    },
+    {
+      "id": "T009",
+      "role": "后端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T009-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "支付接口发布后，周二 11:00-12:00 线上成功率是 99.9％。"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T009-1",
+          "suggested": "DEEPEN",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T009-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T009-0",
+          "T009-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "支付接口发布后，周二 11:00-12:00 线上成功率是 99.9％"
+        ],
+        "question": "你提到「支付接口发布后，周二 11 点到 12 点生产环境成功率为 99.1%」和「支付接口发布后，周二 11:00-12:00 线上成功率是 99.9％」，两处的统计口径分别是什么？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2887,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1262,
+          "completion_tokens": 225,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1487
+        },
+        {
+          "status": 200,
+          "ms": 2823,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 967,
+          "completion_tokens": 272,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1239
+        }
+      ]
+    },
+    {
+      "id": "T010",
+      "role": "算法工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T010-1",
+          "suggested": "DEEPEN",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T010-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T010-0",
+          "T010-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "知识检索上线后，周五 17 点至 18 点生产环境 P90 为 120 毫秒。"
+        ],
+        "question": "你提到「知识检索上线后，周五 17 点到 18 点生产环境 P90 是 96ms」和「知识检索上线后，周五 17 点至 18 点生产环境 P90 为 120 毫秒」，两处的统计口径分别是什么？"
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T010-1",
+          "suggested": "VERIFY_EXPERIENCE",
+          "action": "VERIFY_EXPERIENCE",
+          "reason": "gap",
+          "objective": "ownership",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "知识检索上线后，周五 17 点至 18 点生产环境 P90 为 120 毫秒。"
+        ],
+        "question": "刚才的取舍中，你本人具体做了哪项决定？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3193,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 988,
+          "completion_tokens": 250,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1238
+        },
+        {
+          "status": 200,
+          "ms": 3142,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1282,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1530
+        },
+        {
+          "status": 200,
+          "ms": 1060,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 222,
+          "completion_tokens": 13,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 235
+        }
+      ]
+    },
+    {
+      "id": "T011",
+      "role": "DevOps/SRE",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T011-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "gap",
+          "objective": "measurement",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "证书刷新优化后，周一 10 点到 11 点线上环境均值是 0.45 秒。"
+        ],
+        "question": "请说明你用哪项实测指标验证了这次变化？"
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T011-1",
+          "suggested": "DEEPEN",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T011-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T011-0",
+          "T011-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "证书刷新优化后，周一 10 点到 11 点线上环境均值是 0.45 秒。"
+        ],
+        "question": "你提到「证书刷新优化后，周一 10 点到 11 点生产环境平均值为 300ms」和「证书刷新优化后，周一 10 点到 11 点线上环境均值是 0.45 秒」，两处的统计口径分别是什么？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2782,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1282,
+          "completion_tokens": 224,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1506
+        },
+        {
+          "status": 200,
+          "ms": 881,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 202,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 214
+        },
+        {
+          "status": 200,
+          "ms": 3210,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 986,
+          "completion_tokens": 266,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1252
+        }
+      ]
+    },
+    {
+      "id": "T012",
+      "role": "前端工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T012-1",
+          "suggested": "DEEPEN",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "地图渲染上线后，周三 14 点到 15 点测试环境 P99 为 820 毫秒。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T012-1",
+          "suggested": "VERIFY_EXPERIENCE",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "地图渲染上线后，周三 14 点到 15 点测试环境 P99 为 820 毫秒。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2823,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 993,
+          "completion_tokens": 244,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1237
+        },
+        {
+          "status": 200,
+          "ms": 3137,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1284,
+          "completion_tokens": 251,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1535
+        }
+      ]
+    },
+    {
+      "id": "T013",
+      "role": "产品经理",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T013-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "星期三 16:00 到 17:00 线上转化率为 19%"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T013-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T013-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T013-0",
+          "T013-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "结账流程优化后，星期三 16:00 到 17:00 线上转化率为 19%。"
+        ],
+        "question": "你提到「结账流程优化后，周三 16 点到 17 点生产环境转化率为 16%」和「结账流程优化后，星期三 16:00 到 17:00 线上转化率为 19%」，两处的统计口径分别是什么？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3688,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1262,
+          "completion_tokens": 269,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1531
+        },
+        {
+          "status": 200,
+          "ms": 2760,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 966,
+          "completion_tokens": 234,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1200
+        }
+      ]
+    },
+    {
+      "id": "T014",
+      "role": "数据分析师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T014-1",
+          "suggested": "DEEPEN",
+          "action": "DEEPEN",
+          "reason": "gap",
+          "objective": "example",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "周二 11 点到 12 点生产环境转化率为 8%"
+        ],
+        "question": "你能用一个实际例子说明刚才的原理吗？"
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T014-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "购买漏斗优化后，周二 11 点到 12 点生产环境转化率为 8%。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2730,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 962,
+          "completion_tokens": 227,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1189
+        },
+        {
+          "status": 200,
+          "ms": 952,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 209,
+          "completion_tokens": 9,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 218
+        },
+        {
+          "status": 200,
+          "ms": 2832,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1259,
+          "completion_tokens": 211,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1470
+        }
+      ]
+    },
+    {
+      "id": "T015",
+      "role": "前端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T015-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": true,
+        "evidence": [],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T015-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "我不记得更具体的配置了，下一题吧。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2627,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1266,
+          "completion_tokens": 196,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1462
+        },
+        {
+          "status": 200,
+          "ms": 2235,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 961,
+          "completion_tokens": 153,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1114
+        }
+      ]
+    },
+    {
+      "id": "T016",
+      "role": "算法工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T016-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "我不知道具体的线上表现，先跳过吧。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T016-1",
+          "suggested": "VERIFY_EXPERIENCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "我不知道具体的线上表现，先跳过吧。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1883,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 960,
+          "completion_tokens": 144,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1104
+        },
+        {
+          "status": 200,
+          "ms": 2752,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1264,
+          "completion_tokens": 203,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1467
+        }
+      ]
+    },
+    {
+      "id": "T017",
+      "role": "DevOps/SRE",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T017-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "gap",
+          "objective": "measurement",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "备份任务上线后，周日 1 点到 2 点生产环境成功率为 0.05 个百分点。",
+          "成功率为 0.05 个百分点"
+        ],
+        "question": "请说明你用哪项实测指标验证了这次备份任务上线后的变化？"
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T017-1",
+          "suggested": "DEEPEN",
+          "action": "DEEPEN",
+          "reason": "gap",
+          "objective": "example",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "备份任务上线后，周日 1 点到 2 点生产环境成功率为 0.05 个百分点。"
+        ],
+        "question": "你能用一个实际例子说明刚才的原理吗？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3200,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1282,
+          "completion_tokens": 253,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1535
+        },
+        {
+          "status": 200,
+          "ms": 1210,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 214,
+          "completion_tokens": 16,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 230
+        },
+        {
+          "status": 200,
+          "ms": 2308,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 987,
+          "completion_tokens": 213,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1200
+        },
+        {
+          "status": 200,
+          "ms": 979,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 206,
+          "completion_tokens": 9,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 215
+        }
+      ]
+    },
+    {
+      "id": "T018",
+      "role": "算法工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T018-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "covered",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "在线推荐优化后，周三 13 点到 14 点生产环境 P95 为 153ms。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T018-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "repeated_target",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "周三 13 点到 14 点生产环境 P95 为 153ms"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3055,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 985,
+          "completion_tokens": 259,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1244
+        },
+        {
+          "status": 200,
+          "ms": 3044,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1279,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1527
+        }
+      ]
+    },
+    {
+      "id": "T019",
+      "role": "前端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T019-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "gap",
+          "objective": "measurement",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "星期一 09:00 至 10:00 线上环境 P95 为 0.48 秒",
+          "登录首屏优化后"
+        ],
+        "question": "请说明你用哪项实测指标验证了这次登录首屏优化的变化？"
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T019-1",
+          "suggested": "DEEPEN",
+          "action": "CLARIFY",
+          "reason": "inconsistent_values",
+          "objective": "scope",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "T019-0",
+          "version": "followup-v2.1"
+        },
+        "conflict": true,
+        "corrected": false,
+        "pending": [
+          "T019-0",
+          "T019-1"
+        ],
+        "estimate": false,
+        "evidence": [
+          "星期一 09:00 至 10:00 线上环境 P95 为 0.48 秒"
+        ],
+        "question": "你提到「登录首屏优化后，周一 9 点到 10 点生产环境 P95 是 620 毫秒」和「登录首屏优化后，星期一 09:00 至 10:00 线上环境 P95 为 0.48 秒」，两处的统计口径分别是什么？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 3219,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1286,
+          "completion_tokens": 260,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1546
+        },
+        {
+          "status": 200,
+          "ms": 1020,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 206,
+          "completion_tokens": 16,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 222
+        },
+        {
+          "status": 200,
+          "ms": 2669,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 995,
+          "completion_tokens": 223,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1218
+        }
+      ]
+    },
+    {
+      "id": "T020",
+      "role": "算法工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T020-1",
+          "suggested": "DEEPEN",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "内容召回优化后，周一 9 点到 10 点生产环境命中率是 67%。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T020-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "内容召回优化后，周一 9 点到 10 点生产环境命中率是 67%",
+          "更正一下，内容召回优化后，周一 9 点到 10 点生产环境命中率是 67%"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2837,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 983,
+          "completion_tokens": 246,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1229
+        },
+        {
+          "status": 200,
+          "ms": 3315,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1280,
+          "completion_tokens": 249,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1529
+        }
+      ]
+    },
+    {
+      "id": "T021",
+      "role": "数据分析师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T021-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "更正一下，复购率的分母是上月购买用户。"
+        ],
+        "question": null
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T021-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_correction",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": true,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "更正一下，复购率的分母是上月购买用户。"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2996,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1251,
+          "completion_tokens": 248,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1499
+        },
+        {
+          "status": 200,
+          "ms": 2809,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 942,
+          "completion_tokens": 241,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1183
+        }
+      ]
+    },
+    {
+      "id": "T022",
+      "role": "产品经理",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T022-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "后来的适配细节记不清了，我们换个题。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T022-1",
+          "suggested": "VERIFY_EXPERIENCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "后来的适配细节记不清了",
+          "我们换个题"
+        ],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1984,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 940,
+          "completion_tokens": 166,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1106
+        },
+        {
+          "status": 200,
+          "ms": 2750,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1249,
+          "completion_tokens": 207,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1456
+        }
+      ]
+    },
+    {
+      "id": "T023",
+      "role": "前端工程师",
+      "turn-v2": {
+        "decision": {
+          "question_id": "T023-1",
+          "suggested": "CLARIFY",
+          "action": "CLARIFY",
+          "reason": "gap",
+          "objective": "measurement",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "资源加载优化后，周二 10 点到 11 点生产环境 P95 为 410ms。"
+        ],
+        "question": "请说明你用哪项实测指标验证了这次变化？"
+      },
+      "turn-v3": {
+        "decision": {
+          "question_id": "T023-1",
+          "suggested": "DEEPEN",
+          "action": "DEEPEN",
+          "reason": "gap",
+          "objective": "mechanism",
+          "remaining": 1,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "资源加载优化后，周二 10 点到 11 点生产环境 P95 为 410ms。"
+        ],
+        "question": "为什么资源加载优化后生产环境的 P95 能达到 410ms？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2369,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1279,
+          "completion_tokens": 251,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1530
+        },
+        {
+          "status": 200,
+          "ms": 919,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 198,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 210
+        },
+        {
+          "status": 200,
+          "ms": 2868,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 984,
+          "completion_tokens": 238,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1222
+        },
+        {
+          "status": 200,
+          "ms": 752,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 206,
+          "completion_tokens": 15,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 221
+        }
+      ]
+    },
+    {
+      "id": "T024",
+      "role": "后端工程师",
+      "turn-v3": {
+        "decision": {
+          "question_id": "T024-1",
+          "suggested": "ADVANCE",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v2.1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": false,
+        "evidence": [
+          "重试细节不是我负责的，这个问题先跳过。"
+        ],
+        "question": null
+      },
+      "turn-v2": {
+        "decision": {
+          "question_id": "T024-1",
+          "suggested": "CLARIFY",
+          "action": "ADVANCE",
+          "reason": "explicit_skip",
+          "objective": "",
+          "remaining": 2,
+          "rejection": "",
+          "conflict_question_id": "",
+          "version": "followup-v1"
+        },
+        "conflict": false,
+        "corrected": false,
+        "pending": [],
+        "estimate": true,
+        "evidence": [],
+        "question": null
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2233,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 938,
+          "completion_tokens": 184,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1122
+        },
+        {
+          "status": 200,
+          "ms": 2913,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1249,
+          "completion_tokens": 239,
+          "prompt_cache_hit_tokens": 1024,
+          "total_tokens": 1488
+        }
+      ]
+    }
+  ]
+}

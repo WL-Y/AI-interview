@@ -1,0 +1,242 @@
+[
+  {
+    "role": "前端工程师",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 2,
+    "examples": [
+      "m12:fe-memo:3",
+      "m12:fe-worker:4"
+    ]
+  },
+  {
+    "role": "前端工程师",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "local:97c576f307bbf337",
+      "m12:fe-vue:4"
+    ]
+  },
+  {
+    "role": "前端工程师",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "local:f996cc34f7c1df09",
+      "local:f996cc34f7c1df09"
+    ]
+  },
+  {
+    "role": "前端工程师",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:fe-test:4",
+      "m12:fe-upgrade:4"
+    ]
+  },
+  {
+    "role": "后端工程师",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 3,
+    "examples": [
+      "redis:125",
+      "redis:412"
+    ]
+  },
+  {
+    "role": "后端工程师",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "redis:113",
+      "m12:be-msg:4"
+    ]
+  },
+  {
+    "role": "后端工程师",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 19,
+    "examples": [
+      "m12:be-profile:4",
+      "m12:be-profile:4"
+    ]
+  },
+  {
+    "role": "后端工程师",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:be-profile:4",
+      "local:b3d58a57633a232f"
+    ]
+  },
+  {
+    "role": "产品经理",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:pm-push:4",
+      "m12:pm-push:4"
+    ]
+  },
+  {
+    "role": "产品经理",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:pm-form:3",
+      "m12:pm-cart:4"
+    ]
+  },
+  {
+    "role": "产品经理",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "local:c23e75f2f0b5900c",
+      "local:c23e75f2f0b5900c"
+    ]
+  },
+  {
+    "role": "产品经理",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:pm-b2b:4",
+      "m12:pm-pilot:4"
+    ]
+  },
+  {
+    "role": "算法工程师",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:ml-factors:3",
+      "m12:ml-factors:3"
+    ]
+  },
+  {
+    "role": "算法工程师",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:ml-rec:4",
+      "m12:ml-detect:3"
+    ]
+  },
+  {
+    "role": "算法工程师",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:ml-drift:3",
+      "m12:ml-drift:3"
+    ]
+  },
+  {
+    "role": "算法工程师",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:ml-feature:3",
+      "m12:ml-review:4"
+    ]
+  },
+  {
+    "role": "数据分析师",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:da-test:4",
+      "m12:da-test:4"
+    ]
+  },
+  {
+    "role": "数据分析师",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:da-retention:4",
+      "m12:da-null:4"
+    ]
+  },
+  {
+    "role": "数据分析师",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:da-dict:3",
+      "m12:da-dict:3"
+    ]
+  },
+  {
+    "role": "数据分析师",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:da-tracking:4",
+      "m12:da-data:4"
+    ]
+  },
+  {
+    "role": "DevOps/SRE",
+    "phase": "tech_foundation",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:ops-mem:4",
+      "m12:ops-mem:4"
+    ]
+  },
+  {
+    "role": "DevOps/SRE",
+    "phase": "tech_foundation",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:ops-release:4",
+      "m12:ops-region:3"
+    ]
+  },
+  {
+    "role": "DevOps/SRE",
+    "phase": "project_deep_dive",
+    "planned": false,
+    "same": 100,
+    "examples": [
+      "m12:ops-rollback:4",
+      "m12:ops-rollback:4"
+    ]
+  },
+  {
+    "role": "DevOps/SRE",
+    "phase": "project_deep_dive",
+    "planned": true,
+    "same": 0,
+    "examples": [
+      "m12:ops-build:3",
+      "m12:ops-backup:4"
+    ]
+  }
+]

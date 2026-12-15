@@ -1,0 +1,3673 @@
+{
+  "manifest": {
+    "model": "glm-5.4",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+    "options": {
+      "temperature": 1,
+      "top_p": 0.95,
+      "max_tokens": 10240,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low",
+      "stream": false
+    },
+    "source_sha256": "80190836b5712a804edf9b03da8334479efcc772b193423a1be6680f6d226b4d",
+    "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+    "plan_sha256": "37dec276052743cfe86491336cf5bdc5d94d0076d3e344128a6e859211b3e43e",
+    "expected": 330,
+    "dimensions": [
+      "事实准确",
+      "评分公平",
+      "提问质量",
+      "岗位与主题",
+      "面试阶段",
+      "难度",
+      "时效与适用条件"
+    ]
+  },
+  "started": "2026-12-15T17:21:16+08:00",
+  "calls": [
+    {
+      "seq": 1,
+      "job": 0,
+      "kind": "review",
+      "at": "2026-12-15T17:21:16+08:00",
+      "requested": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2471,
+      "completion_tokens": 379,
+      "total_tokens": 2850,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:22+08:00"
+    },
+    {
+      "seq": 2,
+      "job": 1,
+      "kind": "review",
+      "at": "2026-12-15T17:21:16+08:00",
+      "requested": [
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2404,
+      "completion_tokens": 550,
+      "total_tokens": 2954,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:27+08:00"
+    },
+    {
+      "seq": 3,
+      "job": 2,
+      "kind": "review",
+      "at": "2026-12-15T17:21:16+08:00",
+      "requested": [
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2592,
+      "completion_tokens": 457,
+      "total_tokens": 3049,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:25+08:00"
+    },
+    {
+      "seq": 4,
+      "job": 3,
+      "kind": "review",
+      "at": "2026-12-15T17:21:16+08:00",
+      "requested": [
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2588,
+      "completion_tokens": 458,
+      "total_tokens": 3046,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:25+08:00"
+    },
+    {
+      "seq": 5,
+      "job": 4,
+      "kind": "review",
+      "at": "2026-12-15T17:21:22+08:00",
+      "requested": [
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2546,
+      "completion_tokens": 557,
+      "total_tokens": 3103,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:32+08:00"
+    },
+    {
+      "seq": 6,
+      "job": 5,
+      "kind": "review",
+      "at": "2026-12-15T17:21:25+08:00",
+      "requested": [
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2569,
+      "completion_tokens": 1140,
+      "total_tokens": 3709,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:43+08:00"
+    },
+    {
+      "seq": 7,
+      "job": 6,
+      "kind": "review",
+      "at": "2026-12-15T17:21:25+08:00",
+      "requested": [
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2586,
+      "completion_tokens": 462,
+      "total_tokens": 3048,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:33+08:00"
+    },
+    {
+      "seq": 8,
+      "job": 7,
+      "kind": "review",
+      "at": "2026-12-15T17:21:27+08:00",
+      "requested": [
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2535,
+      "completion_tokens": 570,
+      "total_tokens": 3105,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:36+08:00"
+    },
+    {
+      "seq": 9,
+      "job": 8,
+      "kind": "review",
+      "at": "2026-12-15T17:21:32+08:00",
+      "requested": [
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2825,
+      "completion_tokens": 599,
+      "total_tokens": 3424,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:42+08:00"
+    },
+    {
+      "seq": 10,
+      "job": 9,
+      "kind": "review",
+      "at": "2026-12-15T17:21:33+08:00",
+      "requested": [
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2453,
+      "completion_tokens": 701,
+      "total_tokens": 3154,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:45+08:00"
+    },
+    {
+      "seq": 11,
+      "job": 10,
+      "kind": "review",
+      "at": "2026-12-15T17:21:36+08:00",
+      "requested": [
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2399,
+      "completion_tokens": 486,
+      "total_tokens": 2885,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:46+08:00"
+    },
+    {
+      "seq": 12,
+      "job": 11,
+      "kind": "review",
+      "at": "2026-12-15T17:21:42+08:00",
+      "requested": [
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2610,
+      "completion_tokens": 604,
+      "total_tokens": 3214,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:21:53+08:00"
+    },
+    {
+      "seq": 13,
+      "job": 12,
+      "kind": "review",
+      "at": "2026-12-15T17:21:43+08:00",
+      "requested": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2503,
+      "completion_tokens": 839,
+      "total_tokens": 3342,
+      "finish": "stop",
+      "accepted": 0,
+      "ended": "2026-12-15T17:21:58+08:00"
+    },
+    {
+      "seq": 14,
+      "job": 13,
+      "kind": "review",
+      "at": "2026-12-15T17:21:45+08:00",
+      "requested": [
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2618,
+      "completion_tokens": 679,
+      "total_tokens": 3297,
+      "finish": "stop",
+      "accepted": 11,
+      "ended": "2026-12-15T17:21:57+08:00"
+    },
+    {
+      "seq": 15,
+      "job": 14,
+      "kind": "review",
+      "at": "2026-12-15T17:21:46+08:00",
+      "requested": [
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2607,
+      "completion_tokens": 826,
+      "total_tokens": 3433,
+      "finish": "stop",
+      "accepted": 11,
+      "ended": "2026-12-15T17:22:00+08:00"
+    },
+    {
+      "seq": 16,
+      "job": 15,
+      "kind": "review",
+      "at": "2026-12-15T17:21:53+08:00",
+      "requested": [
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2706,
+      "completion_tokens": 671,
+      "total_tokens": 3377,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:05+08:00"
+    },
+    {
+      "seq": 17,
+      "job": 13,
+      "kind": "review",
+      "at": "2026-12-15T17:22:00+08:00",
+      "requested": [
+        492
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 810,
+      "completion_tokens": 41,
+      "total_tokens": 851,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:22:05+08:00"
+    },
+    {
+      "seq": 18,
+      "job": 12,
+      "kind": "review",
+      "at": "2026-12-15T17:22:01+08:00",
+      "requested": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2503,
+      "completion_tokens": 712,
+      "total_tokens": 3215,
+      "finish": "stop",
+      "accepted": 2,
+      "ended": "2026-12-15T17:22:13+08:00"
+    },
+    {
+      "seq": 19,
+      "job": 14,
+      "kind": "review",
+      "at": "2026-12-15T17:22:03+08:00",
+      "requested": [
+        509
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 799,
+      "completion_tokens": 39,
+      "total_tokens": 838,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:22:05+08:00"
+    },
+    {
+      "seq": 20,
+      "job": 16,
+      "kind": "review",
+      "at": "2026-12-15T17:22:05+08:00",
+      "requested": [
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2600,
+      "completion_tokens": 917,
+      "total_tokens": 3517,
+      "finish": "stop",
+      "accepted": 11,
+      "ended": "2026-12-15T17:22:22+08:00"
+    },
+    {
+      "seq": 21,
+      "job": 17,
+      "kind": "review",
+      "at": "2026-12-15T17:22:05+08:00",
+      "requested": [
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2704,
+      "completion_tokens": 585,
+      "total_tokens": 3289,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:15+08:00"
+    },
+    {
+      "seq": 22,
+      "job": 18,
+      "kind": "review",
+      "at": "2026-12-15T17:22:05+08:00",
+      "requested": [
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2726,
+      "completion_tokens": 837,
+      "total_tokens": 3563,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:20+08:00"
+    },
+    {
+      "seq": 23,
+      "job": 19,
+      "kind": "review",
+      "at": "2026-12-15T17:22:15+08:00",
+      "requested": [
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2491,
+      "completion_tokens": 571,
+      "total_tokens": 3062,
+      "finish": "stop",
+      "accepted": 0,
+      "ended": "2026-12-15T17:22:26+08:00"
+    },
+    {
+      "seq": 24,
+      "job": 12,
+      "kind": "review",
+      "at": "2026-12-15T17:22:19+08:00",
+      "requested": [
+        475,
+        476,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2208,
+      "completion_tokens": 424,
+      "total_tokens": 2632,
+      "finish": "stop",
+      "accepted": 10,
+      "ended": "2026-12-15T17:22:32+08:00"
+    },
+    {
+      "seq": 25,
+      "job": 20,
+      "kind": "review",
+      "at": "2026-12-15T17:22:20+08:00",
+      "requested": [
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2754,
+      "completion_tokens": 391,
+      "total_tokens": 3145,
+      "finish": "stop",
+      "accepted": 11,
+      "ended": "2026-12-15T17:22:28+08:00"
+    },
+    {
+      "seq": 26,
+      "job": 16,
+      "kind": "review",
+      "at": "2026-12-15T17:22:25+08:00",
+      "requested": [
+        525
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 818,
+      "completion_tokens": 42,
+      "total_tokens": 860,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:22:28+08:00"
+    },
+    {
+      "seq": 27,
+      "job": 21,
+      "kind": "review",
+      "at": "2026-12-15T17:22:28+08:00",
+      "requested": [
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2693,
+      "completion_tokens": 689,
+      "total_tokens": 3382,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:40+08:00"
+    },
+    {
+      "seq": 28,
+      "job": 19,
+      "kind": "review",
+      "at": "2026-12-15T17:22:29+08:00",
+      "requested": [
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2491,
+      "completion_tokens": 449,
+      "total_tokens": 2940,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:37+08:00"
+    },
+    {
+      "seq": 29,
+      "job": 20,
+      "kind": "review",
+      "at": "2026-12-15T17:22:31+08:00",
+      "requested": [
+        582
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 831,
+      "completion_tokens": 52,
+      "total_tokens": 883,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:22:33+08:00"
+    },
+    {
+      "seq": 30,
+      "job": 22,
+      "kind": "review",
+      "at": "2026-12-15T17:22:32+08:00",
+      "requested": [
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2606,
+      "completion_tokens": 712,
+      "total_tokens": 3318,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:44+08:00"
+    },
+    {
+      "seq": 31,
+      "job": 23,
+      "kind": "review",
+      "at": "2026-12-15T17:22:33+08:00",
+      "requested": [
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2777,
+      "completion_tokens": 762,
+      "total_tokens": 3539,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:46+08:00"
+    },
+    {
+      "seq": 32,
+      "job": 24,
+      "kind": "review",
+      "at": "2026-12-15T17:22:37+08:00",
+      "requested": [
+        619,
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2672,
+      "completion_tokens": 459,
+      "total_tokens": 3131,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:45+08:00"
+    },
+    {
+      "seq": 33,
+      "job": 25,
+      "kind": "review",
+      "at": "2026-12-15T17:22:40+08:00",
+      "requested": [
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2510,
+      "completion_tokens": 375,
+      "total_tokens": 2885,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:49+08:00"
+    },
+    {
+      "seq": 34,
+      "job": 26,
+      "kind": "review",
+      "at": "2026-12-15T17:22:44+08:00",
+      "requested": [
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 2647,
+      "completion_tokens": 593,
+      "total_tokens": 3240,
+      "finish": "stop",
+      "accepted": 12,
+      "ended": "2026-12-15T17:22:55+08:00"
+    },
+    {
+      "seq": 35,
+      "job": 27,
+      "kind": "review",
+      "at": "2026-12-15T17:22:45+08:00",
+      "requested": [
+        655,
+        656,
+        657,
+        658,
+        659,
+        660
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "7efac434d78aba96efc5a6838bc116300d4ddd0a1941f2285f91b5c8f2888161",
+      "status": 200,
+      "prompt_tokens": 1537,
+      "completion_tokens": 370,
+      "total_tokens": 1907,
+      "finish": "stop",
+      "accepted": 6,
+      "ended": "2026-12-15T17:22:54+08:00"
+    }
+  ],
+  "reviews": {
+    "m12:pm-compete:1": {
+      "n": 331,
+      "code": "0000000",
+      "quote": "你本人主导过竞品分析的具体项目",
+      "reason": "项目深挖问亲历决策与交付合理，要点覆盖业务问题与交付物，错误示例确为错误主张",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-compete:2": {
+      "n": 332,
+      "code": "0000000",
+      "quote": "如何确定要对比哪些竞品",
+      "reason": "要点强调由决策反推维度，逻辑正确，与题1考点不重复",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-compete:3": {
+      "n": 333,
+      "code": "0000000",
+      "quote": "竞品分析结论被团队质疑",
+      "reason": "考察回应质疑与修正，要点合理，难度3恰当",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-compete:4": {
+      "n": 334,
+      "code": "0000000",
+      "quote": "转化为具体的差异化决策",
+      "reason": "与题1侧重交付不同，本题考察转化与验证，要点合理",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-compete:5": {
+      "n": 335,
+      "code": "0000000",
+      "quote": "时间或资源紧张时做竞品分析",
+      "reason": "取舍权衡符合难度4，要点正确，错误示例识别无误",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-pm-compete": {
+      "n": 336,
+      "code": "0000000",
+      "quote": "小范围竞品对比来支持决策",
+      "reason": "变式为假设场景可独立作答，与主问题考点有区分",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-roadmap:1": {
+      "n": 337,
+      "code": "0000000",
+      "quote": "哪些需求应当延期",
+      "reason": "目标调整与延期判断要点清晰，错误示例确为错误",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-roadmap:2": {
+      "n": 338,
+      "code": "0000000",
+      "quote": "核实新信息是否足以改变原有计划",
+      "reason": "考察核实动作而非转述上级，要点合理可区分",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-roadmap:3": {
+      "n": 339,
+      "code": "0000000",
+      "quote": "达成共识",
+      "reason": "跨角色对齐与沟通节奏要点合理，题干可独立回答",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-roadmap:4": {
+      "n": 340,
+      "code": "0000000",
+      "quote": "路线图被中途推翻",
+      "reason": "评估承诺影响与重新排期要点正确，难度3恰当",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-roadmap:5": {
+      "n": 341,
+      "code": "0000000",
+      "quote": "增长目标和交付稳定性冲突",
+      "reason": "复杂约束取舍符合难度4，要点与加分合理",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-pm-roadmap": {
+      "n": 342,
+      "code": "0000000",
+      "quote": "放弃、延后还是并行",
+      "reason": "变式聚焦机会成本比较，可独立作答，与主问题不重复",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-fail:1": {
+      "n": 355,
+      "code": "0000000",
+      "quote": "如何确认是实验设计问题还是执行偏差",
+      "reason": "题干亲历决策与结果导向，要点可区分正误，与岗位阶段匹配",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-fail:2": {
+      "n": 356,
+      "code": "0000000",
+      "quote": "如何判断该提前停止还是继续收集数据",
+      "reason": "要点涉及停止规则与边际信息量，机制正确且可评分",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-fail:3": {
+      "n": 357,
+      "code": "0000000",
+      "quote": "如何把结果转化为后续产品决策",
+      "reason": "考察复盘到决策转化，要点具体可区分，阶段难度合理",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-fail:4": {
+      "n": 358,
+      "code": "1100000",
+      "quote": "如何区分是假设本身错了还是落地执行走样",
+      "reason": "与第1题题干和要点几乎一致，属直接重复，仅难度标3",
+      "fix": "建议替换为实验复盘其他角度，如样本污染或指标选择争议，或删除",
+      "call": 3
+    },
+    "m12:pm-fail:5": {
+      "n": 359,
+      "code": "0000000",
+      "quote": "继续投入能验证长期价值",
+      "reason": "资源取舍属复杂权衡，难度4合理，要点无事实错误",
+      "fix": "",
+      "call": 3
+    },
+    "variant:m12-pm-fail": {
+      "n": 360,
+      "code": "0000000",
+      "quote": "如何从用户行为数据定位问题",
+      "reason": "变式转向行为数据定位，考点独立，要点可评分",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-calib:1": {
+      "n": 361,
+      "code": "0000000",
+      "quote": "每组用什么统计量比较预测与实际频率",
+      "reason": "分箱均值与观测正例比例为标准做法，错误示例确属错误",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-calib:2": {
+      "n": 362,
+      "code": "0000000",
+      "quote": "最可能说明什么",
+      "reason": "过拟合或分布偏移解释合理，要点区分准确率与校准，正确",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-calib:3": {
+      "n": 363,
+      "code": "0000000",
+      "quote": "为什么能改善校准而不改变分类结果",
+      "reason": "温度缩放不改变logits排序，机制表述准确，难度3合理",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-calib:4": {
+      "n": 364,
+      "code": "0000000",
+      "quote": "整体可靠性曲线仍差",
+      "reason": "指和为1约束被破坏的机制成立，要点可操作可评分",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-calib:5": {
+      "n": 365,
+      "code": "0000000",
+      "quote": "校准会略微降低AUC，怎么取舍",
+      "reason": "取舍题难度4合理，要点按下游用途决策，逻辑正确",
+      "fix": "",
+      "call": 3
+    },
+    "variant:m12-ml-calib": {
+      "n": 366,
+      "code": "0000000",
+      "quote": "高分区间点击率明显低于打分",
+      "reason": "变式为应用排查场景，与主问题角度不同，可独立作答",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ml-reg:1": {
+      "n": 367,
+      "code": "0000000",
+      "quote": "验证集明显更差",
+      "reason": "考察过拟合判断与正则选择，要点准确可区分对错，错误示例确为错误主张。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-reg:2": {
+      "n": 368,
+      "code": "0000000",
+      "quote": "L2通常不会",
+      "reason": "L1零点次梯度产生精确稀疏的机制表述准确，难度与阶段匹配。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-reg:3": {
+      "n": 369,
+      "code": "0000000",
+      "quote": "线上延迟变高",
+      "reason": "定位延迟来源与评估正则收益的排查思路合理，要点覆盖主问。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-reg:4": {
+      "n": 370,
+      "code": "0000000",
+      "quote": "如何权衡并给出决策依据",
+      "reason": "正则强度权衡逻辑清晰，与第1、5题考点有区分，非直接重复。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-reg:5": {
+      "n": 371,
+      "code": "0000000",
+      "quote": "正则化方案之间出现冲突",
+      "reason": "体积与效果取舍属复杂约束决策，难度4合理，要点公平。",
+      "fix": "",
+      "call": 4
+    },
+    "variant:m12-ml-reg": {
+      "n": 372,
+      "code": "0000000",
+      "quote": "医疗文本分类项目",
+      "reason": "小样本高维场景的正则与特征筛选方案正确，变式独立可答。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-pca:1": {
+      "n": 373,
+      "code": "0000000",
+      "quote": "丢掉的信息大概有多少",
+      "reason": "舍弃特征值占比与重构误差两种判断均准确，可独立作答。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-pca:2": {
+      "n": 374,
+      "code": "0000000",
+      "quote": "特征量纲差异很大",
+      "reason": "量纲主导主成分及先标准化的结论准确，错误示例确为错误。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-pca:3": {
+      "n": 375,
+      "code": "0000000",
+      "quote": "看似很好的效果",
+      "reason": "协方差估计不稳与线性PCA也可过拟合的辨析准确，难度合理。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-pca:4": {
+      "n": 376,
+      "code": "0000000",
+      "quote": "你如何判断该信哪个",
+      "reason": "重构误差与任务指标不一致的解释准确，以任务目标取舍合理。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:ml-pca:5": {
+      "n": 377,
+      "code": "0000000",
+      "quote": "又要保住少数类样本",
+      "reason": "硬约束排序加分层评估思路合理，难度4与复杂取舍匹配。",
+      "fix": "",
+      "call": 4
+    },
+    "variant:m12-ml-pca": {
+      "n": 378,
+      "code": "0000000",
+      "quote": "新用户行为稀疏",
+      "reason": "分层评估低频用户降维损失方案正确，变式场景独立，非雷同。",
+      "fix": "",
+      "call": 4
+    },
+    "m12:pm-b2b:1": {
+      "n": 343,
+      "code": "0000000",
+      "quote": "定制需求与产品标准化冲突",
+      "reason": "考察亲历取舍与跨方对齐，要点可区分对错，难度2合理",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-b2b:2": {
+      "n": 344,
+      "code": "0000000",
+      "quote": "定制功能上线后变成长期维护负担",
+      "reason": "聚焦负担表现与收敛路径，错误示例确属错误主张",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-b2b:3": {
+      "n": 345,
+      "code": "0000000",
+      "quote": "该进标准版还是走定制交付",
+      "reason": "评审判断维度与决策记录覆盖主问，难度3恰当",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-b2b:4": {
+      "n": 346,
+      "code": "0000000",
+      "quote": "标准化路线图被大客户定制需求反复打断",
+      "reason": "考察保护机制与准入规则，与主题匹配",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-b2b:5": {
+      "n": 347,
+      "code": "0000000",
+      "quote": "客户定制诉求强但标准化收益更高",
+      "reason": "冲突权衡与共识争取，难度4符合复杂取舍定位",
+      "fix": "",
+      "call": 2
+    },
+    "variant:m12-pm-b2b": {
+      "n": 348,
+      "code": "0000000",
+      "quote": "沉淀为可复用标准能力",
+      "reason": "变式聚焦沉淀动作与验证，可与主问题区分",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-pilot:1": {
+      "n": 349,
+      "code": "0000000",
+      "quote": "最初定的放量判断标准是什么",
+      "reason": "考察事前定标准与调整留痕，错误示例确为错误",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-pilot:2": {
+      "n": 350,
+      "code": "0000000",
+      "quote": "试点放量决策中",
+      "reason": "要求本人判断与具体动作，要点覆盖数据与风险依据",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-pilot:3": {
+      "n": 351,
+      "code": "0000000",
+      "quote": "试点用户和对照用户区分开的",
+      "reason": "分组可比性与偏差处理为正确实验方法，难度3合理",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-pilot:4": {
+      "n": 352,
+      "code": "0000000",
+      "quote": "试点结果和预期不一致时",
+      "reason": "先核查埋点样本再判效果，要点科学可区分对错",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-pilot:5": {
+      "n": 353,
+      "code": "0000000",
+      "quote": "放量目标与风险控制冲突",
+      "reason": "双目标冲突折中取舍，难度4恰当",
+      "fix": "",
+      "call": 2
+    },
+    "variant:m12-pm-pilot": {
+      "n": 354,
+      "code": "0100000",
+      "quote": "上线后发现功能效果不及预期",
+      "reason": "与第10题考点高度重叠，均问效果不达预期的核查与动作",
+      "fix": "建议改问试点前如何预设止损阈值或回滚预案，与第10题区分",
+      "call": 2
+    },
+    "m12:ml-factors:1": {
+      "n": 379,
+      "code": "0000000",
+      "quote": "直接做独热编码会怎样",
+      "reason": "低频类别独热列方差小易过拟合，要点与加分均正确，难度2合适",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-factors:2": {
+      "n": 380,
+      "code": "0000000",
+      "quote": "训练时没见过的类别",
+      "reason": "未知类别默认编码分布偏移分析准确，兜底槽位方案合理",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-factors:3": {
+      "n": 381,
+      "code": "0000000",
+      "quote": "用交叉验证折外编码",
+      "reason": "折外编码与平滑防泄漏机制正确，难度3合适",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-factors:4": {
+      "n": 382,
+      "code": "0000000",
+      "quote": "判断问题出在哪",
+      "reason": "对比覆盖率与冻结映射表排查思路正确，可独立作答",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-factors:5": {
+      "n": 383,
+      "code": "0000000",
+      "quote": "高基数类别编码方案",
+      "reason": "效果与延迟取舍分析正确，错误示例确为错误主张，难度4合理",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-ml-factors": {
+      "n": 384,
+      "code": "0000000",
+      "quote": "预留统一兜底编码",
+      "reason": "兜底加父类目回退方案正确，变式与主问题考点有区分",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-kfold:1": {
+      "n": 385,
+      "code": "0000000",
+      "quote": "每折都要单独拟合标准化",
+      "reason": "标准化泄漏机制表述准确，难度2合适",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-kfold:2": {
+      "n": 386,
+      "code": "0000000",
+      "quote": "反复挑模型和超参数",
+      "reason": "验证集反复使用致乐观偏差，嵌套CV改进正确",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-kfold:3": {
+      "n": 387,
+      "code": "0000100",
+      "quote": "若某折正样本极少",
+      "reason": "题干已设定分层划分，要点却讲随机划分，存在错位",
+      "fix": "建议要点改为分层后仍需检查各折少数类数量与指标方差",
+      "call": 5
+    },
+    "m12:ml-kfold:4": {
+      "n": 388,
+      "code": "0000000",
+      "quote": "大量组合表现都很差",
+      "reason": "粗筛加精评的搜索策略合理，错误示例确为错误",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ml-kfold:5": {
+      "n": 389,
+      "code": "0000000",
+      "quote": "交付期限紧",
+      "reason": "评估可信与效率的权衡取舍合理，难度4合适",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-ml-kfold": {
+      "n": 390,
+      "code": "0000200",
+      "quote": "亲身经历的交叉验证",
+      "reason": "题干要求亲历项目决策与结果，属项目深挖而非专业基础",
+      "fix": "建议阶段改为项目深挖，或将题干改为假设场景题",
+      "call": 5
+    },
+    "m12:ml-seg:1": {
+      "n": 403,
+      "code": "0000000",
+      "quote": "交并比是怎么算出来的",
+      "reason": "交并比定义与类别不均衡解释均准确，错误示例确为错误主张。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-seg:2": {
+      "n": 404,
+      "code": "0000000",
+      "quote": "边界F值和普通交并比",
+      "reason": "两指标敏感性描述准确，要点区分清楚，无事实错误。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-seg:3": {
+      "n": 405,
+      "code": "0000000",
+      "quote": "真实改进还是评价口径问题",
+      "reason": "考察口径核对与误差归因，要点合理不冗余，难度3合适。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-seg:4": {
+      "n": 406,
+      "code": "0000000",
+      "quote": "真值边界上有少量离群点",
+      "reason": "平均距离对离群点敏感的描述正确，处理建议合理。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-seg:5": {
+      "n": 407,
+      "code": "0000000",
+      "quote": "推理延迟受限和边界精度",
+      "reason": "延迟与指标取舍考察到位，难度4合理，无错档。",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-ml-seg": {
+      "n": 408,
+      "code": "0000000",
+      "quote": "病灶边缘有几像素的模糊带",
+      "reason": "模糊带评价设计合理，变式场景独立可答，考点不重复。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-series:1": {
+      "n": 409,
+      "code": "0000000",
+      "quote": "构造哪些时间特征",
+      "reason": "日历与滞后特征要点正确，含防泄露意识，难度2合适。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-series:2": {
+      "n": 410,
+      "code": "0000000",
+      "quote": "最容易出什么错",
+      "reason": "特征泄露与时间对齐是滚动预测核心错误，要点准确。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-series:3": {
+      "n": 411,
+      "code": "0000000",
+      "quote": "过去三十天均值做特征",
+      "reason": "多步误差累积机制描述正确，难度3合适。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-series:4": {
+      "n": 412,
+      "code": "0000000",
+      "quote": "促销后销量骤降又回升",
+      "reason": "排查思路清晰，促销特征延迟分析合理，无预设经历。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-series:5": {
+      "n": 413,
+      "code": "0000000",
+      "quote": "既准又要能解释促销影响",
+      "reason": "准确率与可解释性取舍为典型复杂权衡，难度4合理。",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-ml-series": {
+      "n": 414,
+      "code": "0000000",
+      "quote": "只能拿到每小时数据",
+      "reason": "粒度设计与时序回测要点正确，变式可独立作答。",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ml-rank:1": {
+      "n": 415,
+      "code": "0000000",
+      "quote": "怎么避免它扭曲训练目标",
+      "reason": "要点正确区分曝光价值与相关性真值，难度与岗位匹配，可独立作答",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-rank:2": {
+      "n": 416,
+      "code": "0000000",
+      "quote": "只算整体点击率容易掩盖问题",
+      "reason": "NDCG与分位置分解的建议准确，覆盖主问，评分公平",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-rank:3": {
+      "n": 417,
+      "code": "0000000",
+      "quote": "直接拿历史点击训练排序模型",
+      "reason": "位置偏差机制与逆倾向加权校正表述准确，无事实错误",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-rank:4": {
+      "n": 418,
+      "code": "0000000",
+      "quote": "样本按时间切分还是随机切分",
+      "reason": "时间泄漏与分布漂移分析准确，切分建议合理",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-rank:5": {
+      "n": 419,
+      "code": "0000000",
+      "quote": "离线评估时你会怎么权衡",
+      "reason": "多目标权衡含约束与帕累托比较，符合难度4的取舍考察",
+      "fix": "",
+      "call": 8
+    },
+    "variant:m12-ml-rank": {
+      "n": 420,
+      "code": "0000000",
+      "quote": "离线该怎么做初步判断",
+      "reason": "人工标注与随机曝光小流量方案可行，变式考点不与主问题重复",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-distill:1": {
+      "n": 421,
+      "code": "0000000",
+      "quote": "软标签为什么通常比硬标签",
+      "reason": "类别相似结构解释准确，难度2合适",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-distill:2": {
+      "n": 422,
+      "code": "0000000",
+      "quote": "教师输出分布很尖锐",
+      "reason": "温度软化与T平方缩放符合Hinton蒸馏做法，事实准确",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-distill:3": {
+      "n": 423,
+      "code": "0001000",
+      "quote": "蒸馏时怎么处理教师与学生容量差距",
+      "reason": "要点称容量差大软目标缓解过拟合略偏乐观，研究显示容量差过大反降效果，建议补充容量差过大的应对说明",
+      "fix": "建议要点改为强调中间层对齐或助教模型缓解容量差距",
+      "call": 8
+    },
+    "m12:ml-distill:4": {
+      "n": 424,
+      "code": "0000000",
+      "quote": "学生该如何融合",
+      "reason": "按可信度加权与分歧处理建议合理，覆盖主问",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-distill:5": {
+      "n": 425,
+      "code": "0000000",
+      "quote": "蒸馏方案如何取舍",
+      "reason": "延迟预算优先与权衡曲线考察取舍，符合难度4",
+      "fix": "",
+      "call": 8
+    },
+    "variant:m12-ml-distill": {
+      "n": 426,
+      "code": "0000000",
+      "quote": "软标签该从哪层取",
+      "reason": "输出层软标签与中间层对齐区分准确，变式场景合理",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ml-mini:1": {
+      "n": 427,
+      "code": "0000000",
+      "quote": "常用的梯度累积做法是什么",
+      "reason": "要点覆盖累积后更新清零与损失缩放，机制正确，提问清晰，难度2合适",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-mini:2": {
+      "n": 428,
+      "code": "0000000",
+      "quote": "参数更新量会怎样变化",
+      "reason": "不缩放时更新量放大约K倍的分析正确，评分要点明确，难度2恰当",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-mini:3": {
+      "n": 429,
+      "code": "0000000",
+      "quote": "批归一化训练时",
+      "reason": "批统计按小批量单独计算的解释准确，加分替代方案合理，难度3合适",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-mini:4": {
+      "n": 430,
+      "code": "0000000",
+      "quote": "恢复后loss曲线出现跳变",
+      "reason": "需保存优化器、累积步数与梯度的排查要点专业合理，难度3恰当",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-mini:5": {
+      "n": 431,
+      "code": "0000000",
+      "quote": "训练吞吐和收敛稳定性之间取舍",
+      "reason": "累积不省算力等取舍分析正确，考察复杂权衡，难度4合理",
+      "fix": "",
+      "call": 9
+    },
+    "variant:m12-ml-mini": {
+      "n": 432,
+      "code": "0000000",
+      "quote": "各进程应如何安排累积与同步",
+      "reason": "先本地累积再归约的时机分析正确，与主问题考点有区分，可独立作答",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-bayes:1": {
+      "n": 433,
+      "code": "0000000",
+      "quote": "把整类概率拉到接近零",
+      "reason": "零概率与拉普拉斯平滑机制解释准确，错误示例确为错误，难度2合适",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-bayes:2": {
+      "n": 434,
+      "code": "0000000",
+      "quote": "对概率取对数再相加",
+      "reason": "下溢与单调性不改变排序的要点正确，错误示例确为错误，难度2恰当",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-bayes:3": {
+      "n": 435,
+      "code": "0000000",
+      "quote": "按词频计数和只记是否出现",
+      "reason": "多项与伯努利模型差异分析准确，要点可区分对错，难度3合适",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-bayes:4": {
+      "n": 436,
+      "code": "0000000",
+      "quote": "先验概率和特征概率分别该怎么处理",
+      "reason": "先验调整与类内词频检查的要点合理，错误示例确为错误，难度3恰当",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-bayes:5": {
+      "n": 437,
+      "code": "0000000",
+      "quote": "平滑强度、先验调整和特征裁剪",
+      "reason": "偏差方差折中与分离评估的要点专业，考察复杂取舍，难度4合理",
+      "fix": "",
+      "call": 9
+    },
+    "variant:m12-ml-bayes": {
+      "n": 438,
+      "code": "0000000",
+      "quote": "是否可信",
+      "reason": "单次共现证据弱的判断与验证方法正确，可独立作答，难度3合适",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ml-cv:1": {
+      "n": 391,
+      "code": "0000000",
+      "quote": "直方图均衡和伽马校正",
+      "reason": "以映射单调性判断明暗顺序保持，机制正确，前提为合理假设场景，难度与阶段相符",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-cv:2": {
+      "n": 392,
+      "code": "0000000",
+      "quote": "为什么不能只看整图平均灰度",
+      "reason": "零均值噪声均值不变但扰动局部统计，要点区分一阶与局部统计，准确无误",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-cv:3": {
+      "n": 393,
+      "code": "0000000",
+      "quote": "局部窗口内出现明显光晕",
+      "reason": "光晕归因于增益跨边缘突变与窗口尺度，排查方向专业正确，难度3合适",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-cv:4": {
+      "n": 394,
+      "code": "0000000",
+      "quote": "怎样确认增强没有改变目标标签的语义",
+      "reason": "区分分类可分辨性与检测边界可定位性，验收思路合理，覆盖主问",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-cv:5": {
+      "n": 395,
+      "code": "0000000",
+      "quote": "这两项目标冲突时怎么取舍",
+      "reason": "考察复杂约束下的取舍与分区增益策略，难度4与要点匹配",
+      "fix": "",
+      "call": 6
+    },
+    "variant:m12-ml-cv": {
+      "n": 396,
+      "code": "0000000",
+      "quote": "医疗影像中为提升病灶可见性",
+      "reason": "变式聚焦边界梯度保持，与前题考点有区分，可独立作答",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-detect:1": {
+      "n": 397,
+      "code": "0000000",
+      "quote": "判断问题出在匹配阶段还是回归阶段",
+      "reason": "按正样本归属与回归偏差二分定位，诊断逻辑清晰，错误示例确为错误主张",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-detect:2": {
+      "n": 398,
+      "code": "0000000",
+      "quote": "你按什么规则决定它归给谁",
+      "reason": "IoU最高归属加并列打破规则是主流做法，等价解法条款已兜底其他分配策略",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-detect:3": {
+      "n": 399,
+      "code": "0000000",
+      "quote": "你在后处理里怎样去掉重复",
+      "reason": "NMS流程与阈值权衡表述准确，难度3合理",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-detect:4": {
+      "n": 400,
+      "code": "0000000",
+      "quote": "NMS阈值调高会保留重复框",
+      "reason": "密集场景抑制权衡与替代抑制方式正确，错误示例确为错误",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ml-detect:5": {
+      "n": 401,
+      "code": "0000000",
+      "quote": "在训练匹配和推理抑制之间做取舍",
+      "reason": "跨训练与推理的联合权衡属复杂取舍，难度4恰当，要点互补不冗余",
+      "fix": "",
+      "call": 6
+    },
+    "variant:m12-ml-detect": {
+      "n": 402,
+      "code": "0000002",
+      "quote": "请说明你为处理重复预测具体做了哪项改动",
+      "reason": "要求候选人亲历改动与效果判断，属项目深挖而非专业基础，阶段错档",
+      "fix": "建议将阶段改为项目深挖，或改写为假设场景的诊断题",
+      "call": 6
+    },
+    "m12:ml-outlier:1": {
+      "n": 439,
+      "code": "0000000",
+      "quote": "孤立森林做异常检测，训练前最该检查什么",
+      "reason": "前提只含正常样本合理，要点覆盖量纲与数据污染，误报漏报机制正确，错误示例确为错误",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-outlier:2": {
+      "n": 440,
+      "code": "0000000",
+      "quote": "判断是阈值问题还是特征问题",
+      "reason": "排查思路先特征分布后阈值分析，顺序合理，要点可区分正误答案",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-outlier:3": {
+      "n": 441,
+      "code": "0000000",
+      "quote": "正常样本重构误差小，但线上误报仍多",
+      "reason": "输入分布偏移与敏感维度定位是自编码器排查关键，机制准确",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-outlier:4": {
+      "n": 442,
+      "code": "0000000",
+      "quote": "在概念漂移下误报上升",
+      "reason": "滑动窗口与监控回路是漂移应对标准做法，错误示例绝对化表述确属错误",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-outlier:5": {
+      "n": 443,
+      "code": "0000000",
+      "quote": "误报率尽量低，同时不能漏掉严重故障",
+      "reason": "按代价分层取舍属复杂约束权衡，难度4合理，要点覆盖业务代价框架",
+      "fix": "",
+      "call": 10
+    },
+    "variant:m12-ml-outlier": {
+      "n": 444,
+      "code": "0000000",
+      "quote": "新产线只有正常样本，你如何用无监督方法",
+      "reason": "与第1题考点相近但问建检测与控误报全流程，含阈值校准与分工况建模，可独立作答",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-ablate:1": {
+      "n": 445,
+      "code": "0000000",
+      "quote": "判断这个改进本身是否带来增益的",
+      "reason": "固定变量对照加多次运行波动属标准归因方法，符合项目深挖定位",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-ablate:2": {
+      "n": 446,
+      "code": "0000000",
+      "quote": "消融结果和预期相反，你当时怎么处理的",
+      "reason": "先查实现错误再定位原因的排查顺序合理，错误示例武断删除确为错误",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-ablate:3": {
+      "n": 447,
+      "code": "0000000",
+      "quote": "如何保证各实验之间只差一个变量",
+      "reason": "统一数据版本与配置固化是控制变量的核心做法，要点可区分对错",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-ablate:4": {
+      "n": 448,
+      "code": "0000000",
+      "quote": "把整体增益拆到各模块上",
+      "reason": "逐项移除/加入与交互作用承认是增益拆解正确方法，错误示例确为错误",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-ablate:5": {
+      "n": 449,
+      "code": "0000000",
+      "quote": "提升效果和推理成本冲突",
+      "reason": "成本上限加单位成本增益比较属复杂取舍，难度4合理，要求亲历决策符合阶段",
+      "fix": "",
+      "call": 10
+    },
+    "variant:m12-ml-ablate": {
+      "n": 450,
+      "code": "0000000",
+      "quote": "确认不是流量波动造成的",
+      "reason": "分流对照与护栏指标是排除波动的标准归因手段，变式与主问题考点相关但可独立作答",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ml-feature:1": {
+      "n": 451,
+      "code": "0000000",
+      "quote": "特征在线预测时能及时取得",
+      "reason": "项目题要求亲历合理，要点围绕可用时间对比，可区分对错，错误示例确为错误",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-feature:2": {
+      "n": 452,
+      "code": "0000000",
+      "quote": "对齐一个类别特征的编码规则",
+      "reason": "考察双端一致性核对，要点具体可评，错误示例揭示按序编号陷阱，难度恰当",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-feature:3": {
+      "n": 453,
+      "code": "0000000",
+      "quote": "只看到当时可用的信息",
+      "reason": "考察时间穿越防范，三时间点要点准确，错误示例确为错误主张",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-feature:4": {
+      "n": 454,
+      "code": "0000000",
+      "quote": "定位线上和离线同一统计特征",
+      "reason": "逐环节定位思路合理，样本级对比优于总体均值，要点可区分排查能力",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-feature:5": {
+      "n": 455,
+      "code": "0000000",
+      "quote": "实时计算能改善效果却增加延迟",
+      "reason": "效果与延迟取舍属复杂约束，难度4合理，要点强调量化依据与实验验证",
+      "fix": "",
+      "call": 11
+    },
+    "variant:m12-ml-feature": {
+      "n": 456,
+      "code": "0000000",
+      "quote": "避免新模型读到旧格式数据",
+      "reason": "变式聚焦版本切换与格式兼容，考点与主问题相关但不重复，可独立作答",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-repro:1": {
+      "n": 457,
+      "code": "0000000",
+      "quote": "保证别人能复现你的实验结果",
+      "reason": "复现要素要点完整准确，加分容器化合理，错误示例确为错误",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-repro:2": {
+      "n": 458,
+      "code": "0000000",
+      "quote": "重跑结果不一致时你是怎样定位",
+      "reason": "定位方法论要点正确，错误示例正确否定单一归因，与题7考点不同",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-repro:3": {
+      "n": 459,
+      "code": "0000000",
+      "quote": "版本和实验记录是怎么对应起来",
+      "reason": "追溯绑定要点准确，考察上线管理实践，难度3合理",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-repro:4": {
+      "n": 460,
+      "code": "0000000",
+      "quote": "避免实验结果互相污染",
+      "reason": "多人协作隔离要点合理，冒烟基线加分正确，错误示例确为错误",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-repro:5": {
+      "n": 461,
+      "code": "0000000",
+      "quote": "同时保证实验可复现和迭代速度",
+      "reason": "分级固化取舍属复杂权衡，难度4合理，要点正确且与题7不直接重复",
+      "fix": "",
+      "call": 11
+    },
+    "variant:m12-ml-repro": {
+      "n": 462,
+      "code": "0000000",
+      "quote": "复现同事半年前的一次训练",
+      "reason": "变式改为假设场景仍可答，反查配置思路正确，错误示例合理",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ml-review:1": {
+      "n": 463,
+      "code": "0000000",
+      "quote": "怎么发现并定位到具体原因",
+      "reason": "考察错误样本发现渠道与归因证据，阶段为项目深挖合理，要点可区分对错，错误示例确属错误。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ml-review:2": {
+      "n": 464,
+      "code": "0000000",
+      "quote": "做过哪一项具体改动",
+      "reason": "聚焦改动与验证闭环，与第1题归因环节考点不同，要点覆盖主问且不窄。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ml-review:3": {
+      "n": 465,
+      "code": "0000000",
+      "quote": "依据什么决定先修哪一类",
+      "reason": "优先级排序为取舍问题，难度3合适，要点要求可比较判断，公平可评。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ml-review:4": {
+      "n": 466,
+      "code": "0000000",
+      "quote": "与团队原有判断冲突",
+      "reason": "考察冲突推动与证据回应，属亲历决策深挖，错误示例确为错误主张。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ml-review:5": {
+      "n": 467,
+      "code": "0000000",
+      "quote": "控制迭代成本发生冲突",
+      "reason": "多目标冲突与取舍，难度4合理，要点覆盖冲突表现与取舍依据。",
+      "fix": "",
+      "call": 12
+    },
+    "variant:m12-ml-review": {
+      "n": 468,
+      "code": "0000000",
+      "quote": "被整体指标掩盖",
+      "reason": "变式聚焦评测方式改进，与主问题考点不重复，可独立作答，要点清晰。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-hydrate:1": {
+      "n": 469,
+      "code": "0000000",
+      "quote": "到能响应点击之间",
+      "reason": "考查水合基本机制，难度2合适，要点准确区分HTML解析与事件绑定时机。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-hydrate:2": {
+      "n": 470,
+      "code": "0000000",
+      "quote": "React会怎么处理",
+      "reason": "水合不一致处理且已注明版本差异，要点准确，错误示例确为错误。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-hydrate:3": {
+      "n": 471,
+      "code": "0000000",
+      "quote": "价格闪成另一个值",
+      "reason": "典型水合差异定位题，要点涵盖数据源一致与延迟更新，方案正确。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-hydrate:4": {
+      "n": 472,
+      "code": "0000000",
+      "quote": "少阻塞交互",
+      "reason": "加载与水合调度，难度3合理，要点为选择性水合与延后加载，机制正确。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-hydrate:5": {
+      "n": 473,
+      "code": "0000000",
+      "quote": "改造成本和排期都紧",
+      "reason": "多约束取舍题，难度4合理，要点能量化排序，错误示例确为绝对化错误。",
+      "fix": "",
+      "call": 12
+    },
+    "variant:m12-fe-hydrate": {
+      "n": 474,
+      "code": "0000000",
+      "quote": "倒计时",
+      "reason": "时间基准与延迟渲染方案正确，变式考点为水合闪动设计，与主问题不重复。",
+      "fix": "",
+      "call": 12
+    },
+    "m12:fe-img:1": {
+      "n": 487,
+      "code": "0000000",
+      "quote": "图片加载后下方文字被顶下去",
+      "reason": "考察布局偏移成因与宽高比预留，要点正确覆盖主因，错误示例确为错误主张，难度与阶段匹配",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-img:2": {
+      "n": 488,
+      "code": "0000000",
+      "quote": "同时写了srcset和sizes",
+      "reason": "考察sizes语义与宽度描述符，机制准确，排错思路合理，难度2恰当",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-img:3": {
+      "n": 489,
+      "code": "0000000",
+      "quote": "卡片高度忽高忽低",
+      "reason": "排查与修复思路完整，覆盖预留比例与CSS拉伸两个主因，难度3合理",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-img:4": {
+      "n": 490,
+      "code": "0000000",
+      "quote": "怎么判断某个断点该换图",
+      "reason": "考察art direction判断依据，要点围绕主体裁切与媒体条件，正确且不雷同",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-img:5": {
+      "n": 491,
+      "code": "0000000",
+      "quote": "既要在慢网下尽快出现",
+      "reason": "多约束取舍题，难度4合理，低清占位加分方案正确，错误示例确为错误",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-font:1": {
+      "n": 493,
+      "code": "0000000",
+      "quote": "避免文字长时间空白或突然跳动",
+      "reason": "考察FOUT/FOIT与回退策略，要点正确，错误示例确为错误主张",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-font:2": {
+      "n": 494,
+      "code": "0000000",
+      "quote": "显示得比设计稿更宽或更窄",
+      "reason": "考察跨平台字体渲染差异，原因分析准确，难度2合适",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-font:3": {
+      "n": 495,
+      "code": "0000000",
+      "quote": "整包字体很大，怎样减少加载量",
+      "reason": "子集化思路正确，要点覆盖字符统计与分包，错误示例确为错误",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-font:4": {
+      "n": 496,
+      "code": "0000000",
+      "quote": "字体加载失败时",
+      "reason": "失败回退处理要点准确；题干提到脚本影响稍牵强但要点已澄清，可接受",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-font:5": {
+      "n": 497,
+      "code": "0000000",
+      "quote": "首屏速度和品牌字体效果冲突",
+      "reason": "取舍与验证并重，难度4合理，加分验证方法正确",
+      "fix": "",
+      "call": 14
+    },
+    "variant:m12-fe-font": {
+      "n": 498,
+      "code": "0000000",
+      "quote": "弱网下展示商品名称和价格",
+      "reason": "变式聚焦价格数字宽度稳定，考点与主问题互补，要点正确可独立作答",
+      "fix": "",
+      "call": 14
+    },
+    "m12:fe-form:1": {
+      "n": 499,
+      "code": "0000000",
+      "quote": "还没选字，输入框的校验就报",
+      "reason": "考察compositionstart/end组合事件处理，要点准确可区分对错，难度2合理",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-form:2": {
+      "n": 500,
+      "code": "1000000",
+      "quote": "校验通过但实际是拼音的情况",
+      "reason": "手机号正则通常仅允许数字，拼音未必通过，题干前提依赖宽松正则，需限定规则",
+      "fix": "题干应补充该手机号校验规则较宽松（如仅限字母数字）的前提",
+      "call": 15
+    },
+    "m12:fe-form:3": {
+      "n": 501,
+      "code": "0000000",
+      "quote": "提交时校验却提示为空",
+      "reason": "组合未结束时值未定，要点与加分逻辑正确，错误示例确为错误主张",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-form:4": {
+      "n": 502,
+      "code": "0000000",
+      "quote": "组合期间频繁触发，导致页面卡顿",
+      "reason": "组合期跳过校验加结束补校验为标准优化，要点准确",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-form:5": {
+      "n": 503,
+      "code": "0000000",
+      "quote": "既要实时校验又要避免输入法组合期间误报",
+      "reason": "多约束取舍含实时防抖与提交强校验，难度4合理，要点覆盖完整",
+      "fix": "",
+      "call": 15
+    },
+    "variant:m12-fe-form": {
+      "n": 504,
+      "code": "0000000",
+      "quote": "输入“nihao”后直接按回车提交",
+      "reason": "变式聚焦回车提交场景，检查组合状态避免拼音提交，与主问题角度有别",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-observe:1": {
+      "n": 505,
+      "code": "0000000",
+      "quote": "切到后台后，你怎样判断",
+      "reason": "visibilitychange配合暂停恢复补刷正确，后台节流机制描述准确",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-observe:2": {
+      "n": 506,
+      "code": "0000000",
+      "quote": "多个组件都要监听可见性变化",
+      "reason": "集中管理订阅加卸载注销为合理设计，要点可区分正误",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-observe:3": {
+      "n": 507,
+      "code": "0000000",
+      "quote": "图表组件需要重新拉数据并重绘",
+      "reason": "缓存判断与隐藏期尺寸为零的重绘问题均为真实要点，专业准确",
+      "fix": "",
+      "call": 15
+    },
+    "m12:fe-observe:4": {
+      "n": 508,
+      "code": "0000000",
+      "quote": "进入后台后你怎样分级处理",
+      "reason": "按用户感知分级处理资源，冻结丢弃生命周期提示合理，难度3恰当",
+      "fix": "",
+      "call": 15
+    },
+    "variant:m12-fe-observe": {
+      "n": 510,
+      "code": "2000010",
+      "quote": "请说明你本人做了什么判断和改动",
+      "reason": "训练变式改为亲历项目复盘，阶段应为项目深挖而非专业基础，且变式未承接组内知识点",
+      "fix": "改为假设场景知识题，或阶段改为项目深挖并归入项目组",
+      "call": 15
+    },
+    "m12:fe-memo:1": {
+      "n": 511,
+      "code": "0000000",
+      "quote": "React.memo却仍重渲染",
+      "reason": "浅比较机制与useMemo/自定义比较修复均准确，错误示例确为错误主张，难度2恰当",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-memo:2": {
+      "n": 512,
+      "code": "0000000",
+      "quote": "列表项组件在父级状态更新时",
+      "reason": "排查思路与稳定引用方案正确，要点覆盖主问且可区分对错",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-memo:3": {
+      "n": 513,
+      "code": "0000000",
+      "quote": "useMemo缓存一个昂贵的计算结果",
+      "reason": "依赖变化重算与缓存可被丢弃的说明准确，属机制理解，难度3合理",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-memo:4": {
+      "n": 514,
+      "code": "0000000",
+      "quote": "useCallback包住onChange",
+      "reason": "正确指出回调稳定不阻止父级渲染及瓶颈可能在同步过滤，错误示例确为错误",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-memo:5": {
+      "n": 515,
+      "code": "0000000",
+      "quote": "权衡全面使用和只优化热点",
+      "reason": "测量先行与成本分析合理，属复杂取舍，难度4恰当",
+      "fix": "",
+      "call": 16
+    },
+    "variant:m12-fe-memo": {
+      "n": 516,
+      "code": "0000000",
+      "quote": "带筛选条件的表格页",
+      "reason": "变式聚焦状态下沉与列引用稳定，与主问题考点有区分度，要点准确",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-key:1": {
+      "n": 517,
+      "code": "0000000",
+      "quote": "删除中间某项后",
+      "reason": "位置复用导致状态错位的机制准确，稳定id修复方案正确，难度2合理",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-key:2": {
+      "n": 518,
+      "code": "0000000",
+      "quote": "希望某个子组件的内部状态被重置",
+      "reason": "key变化触发卸载重建的说明准确，挂载层级建议合理",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-key:3": {
+      "n": 519,
+      "code": "0000000",
+      "quote": "排序后行顺序变化",
+      "reason": "主键key迁移状态与状态外置方案均正确，要点区分度高",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-key:4": {
+      "n": 520,
+      "code": "0000000",
+      "quote": "旧请求结果覆盖了新列表",
+      "reason": "明确key不自动取消请求，需请求序号或AbortController，技术准确",
+      "fix": "",
+      "call": 16
+    },
+    "m12:fe-key:5": {
+      "n": 521,
+      "code": "0000000",
+      "quote": "同时又要保留每项的输入内容",
+      "reason": "key与滚动位置归属的取舍分析正确，属复杂约束，难度4合理",
+      "fix": "",
+      "call": 16
+    },
+    "variant:m12-fe-key": {
+      "n": 522,
+      "code": "1000000",
+      "quote": "切换回来时希望保留之前的勾选",
+      "reason": "题干保留与清空的切换条件略含糊，可明确何时清空以便独立作答",
+      "fix": "建议题干改写为切到其他分类时清空该分类勾选、切回时保留的明确规则",
+      "call": 16
+    },
+    "m12:fe-observe:5": {
+      "n": 509,
+      "code": "0000000",
+      "quote": "你会怎样取舍",
+      "reason": "考查可见性驱动降频与补齐数据的取舍，要点正确可区分，无冗余",
+      "fix": "",
+      "call": 19
+    },
+    "variant:m12-fe-img": {
+      "n": 492,
+      "code": "0000000",
+      "quote": "怎么设计轮播容器",
+      "reason": "变式聚焦轮播高度一致与object-fit，方案正确可独立作答，无误。",
+      "fix": "",
+      "call": 17
+    },
+    "m12:fe-route:3": {
+      "n": 477,
+      "code": "1000000",
+      "quote": "怎么定位原因",
+      "reason": "浏览器默认有scrollRestoration自动恢复，要点绝对化表述宜修正",
+      "fix": "建议要点改为：SPA动态渲染下自动恢复常失效，需手动记录并恢复",
+      "call": 18
+    },
+    "variant:m12-fe-worker": {
+      "n": 486,
+      "code": "2000000",
+      "quote": "页面关闭后Worker会自动立即终止",
+      "reason": "页面卸载时专用Worker确会被浏览器终止，错误示例实为正确主张",
+      "fix": "换错误示例，如关闭后仍能保证拿到完整结果",
+      "call": 18
+    },
+    "m12:fe-memory:1": {
+      "n": 535,
+      "code": "0000000",
+      "quote": "怎么判断是不是它导致内存泄漏",
+      "reason": "要点覆盖快照对比与闭包引用持有，机制准确，错误示例确为错误主张。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-memory:2": {
+      "n": 536,
+      "code": "0000000",
+      "quote": "组件卸载后定时器没清",
+      "reason": "要点正确描述闭包引用导致实例无法回收及无效更新，评分点清晰。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-memory:3": {
+      "n": 537,
+      "code": "0000000",
+      "quote": "往全局缓存塞入大对象",
+      "reason": "定位思路为快照对比加缓存淘汰策略检查，符合难度3的应用定位要求。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-memory:4": {
+      "n": 538,
+      "code": "0000000",
+      "quote": "反复打开关闭后内存不降",
+      "reason": "清理点覆盖移除引用与注销监听定时器，iframe泄漏机制描述准确。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-memory:5": {
+      "n": 539,
+      "code": "0000000",
+      "quote": "内存占用和渲染成本冲突",
+      "reason": "考察复杂约束取舍，要点给出缓冲保留与卸载DOM的权衡思路，难度4合理。",
+      "fix": "",
+      "call": 21
+    },
+    "variant:m12-fe-memory": {
+      "n": 540,
+      "code": "0000000",
+      "quote": "如何设计清理时机",
+      "reason": "变式聚焦清理时机设计，与本组主问题考点不重复，可独立作答。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-grid:1": {
+      "n": 541,
+      "code": "0000000",
+      "quote": "为什么1fr没起作用",
+      "reason": "fr最小值为auto的机制解释准确，minmax(0,1fr)与min-width:0两种解法等价。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-grid:2": {
+      "n": 542,
+      "code": "0000000",
+      "quote": "整页横向滚动，怎么排查",
+      "reason": "排查思路区分溢出层级，图片最小宽度auto说明正确。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-grid:3": {
+      "n": 543,
+      "code": "0000000",
+      "quote": "轨道最小尺寸还是溢出处理",
+      "reason": "硬下限200px解释准确，加分中改0观察是有效定位手段。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-grid:4": {
+      "n": 544,
+      "code": "0000000",
+      "quote": "跨满整行",
+      "reason": "跨列子项参与轨道计算的说法准确，min-width:0及文本换行方案正确。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-grid:5": {
+      "n": 545,
+      "code": "0000000",
+      "quote": "这三个目标冲突时怎么取舍",
+      "reason": "考察多目标取舍，auto-fit加minmax下限方案正确，错误示例确为错误。",
+      "fix": "",
+      "call": 21
+    },
+    "variant:m12-fe-grid": {
+      "n": 546,
+      "code": "0000000",
+      "quote": "怎么让每张卡片高度贴合自身内容",
+      "reason": "行高取最高项的机制正确，align-items:start方案有效，变式考点独立。",
+      "fix": "",
+      "call": 21
+    },
+    "m12:fe-drag:1": {
+      "n": 547,
+      "code": "1000000",
+      "quote": "对touchmove调用preventDefault",
+      "reason": "要点正确但未提touchmove监听需passive:false否则阻止默认滚动无效，属可补充细节",
+      "fix": "在要点中补充需显式声明非passive监听或用touch-action pan-y",
+      "call": 22
+    },
+    "m12:fe-drag:2": {
+      "n": 548,
+      "code": "0000000",
+      "quote": "可拖动滑块和可滚动列表",
+      "reason": "手势归属标记与touch-action要点准确，可独立作答，难度2恰当",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-drag:3": {
+      "n": 549,
+      "code": "0000000",
+      "quote": "快速滑动翻页还是缓慢拖动",
+      "reason": "速度+位移+时间综合判定机制正确，错误示例确为错误主张，难度3合适",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-drag:4": {
+      "n": 550,
+      "code": "0000000",
+      "quote": "两个方向的滚动互不打架",
+      "reason": "方向锁定与单侧拦截要点正确，与题干场景一致，难度3合理",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-drag:5": {
+      "n": 551,
+      "code": "0100000",
+      "quote": "你会如何取舍并验证",
+      "reason": "要点与第4题方向锁定+touch-action基本重复，仅多验证维度，考点雷同",
+      "fix": "建议改为聚焦量化验证方法或嵌套手势冲突的新场景，避免与第4题重复",
+      "call": 22
+    },
+    "variant:m12-fe-drag": {
+      "n": 552,
+      "code": "0000000",
+      "quote": "该滚内容还是拖面板",
+      "reason": "变式考滚动边界手势交接，考点独立于主问题，要点机制正确",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-lib:1": {
+      "n": 553,
+      "code": "0000000",
+      "quote": "哪些组件必须先迁",
+      "reason": "迁移优先级依据合理，项目题允许要求亲历，难度2合适",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-lib:2": {
+      "n": 554,
+      "code": "0000000",
+      "quote": "不会破坏已有调用方",
+      "reason": "兼容性验证要点完整，错误示例确为错误主张，题干可独立作答",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-lib:3": {
+      "n": 555,
+      "code": "0000000",
+      "quote": "迁移进度落后于计划",
+      "reason": "项目深挖问亲历调整，要点合理不唯一强求，难度3恰当",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-lib:4": {
+      "n": 556,
+      "code": "0000000",
+      "quote": "新旧版本并存期间",
+      "reason": "文档并存维护要点合理，无事实错误，考察迁移治理能力匹配",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-lib:5": {
+      "n": 557,
+      "code": "0000000",
+      "quote": "减少重复代码又要保证",
+      "reason": "抽象层级取舍要点正确，复杂约束难度4标注合理",
+      "fix": "",
+      "call": 22
+    },
+    "variant:m12-fe-lib": {
+      "n": 558,
+      "code": "0000000",
+      "quote": "决定回退还是修复",
+      "reason": "变式考升级后故障定位与决策，可独立作答，要点机制正确",
+      "fix": "",
+      "call": 22
+    },
+    "m12:fe-vue:1": {
+      "n": 523,
+      "code": "0000000",
+      "quote": "依赖收集方式有什么不同",
+      "reason": "ref经value getter、reactive经Proxy按属性收集依赖，要点准确且可区分对错",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-vue:2": {
+      "n": 524,
+      "code": "0000000",
+      "quote": "缓存会失效吗",
+      "reason": "正确区分响应式依赖与普通变量对缓存脏标记的影响，错误示例确为错误",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-vue:4": {
+      "n": 526,
+      "code": "0000000",
+      "quote": "出现循环更新，你会怎么定位",
+      "reason": "定位思路与保持computed纯函数的结论正确，评分点可操作",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-vue:5": {
+      "n": 527,
+      "code": "0000000",
+      "quote": "性能和可维护性怎么取舍",
+      "reason": "缓存与可取消的矛盾分析合理，方案可行，难度4的取舍定位恰当",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-fe-vue": {
+      "n": 528,
+      "code": "0000000",
+      "quote": "计算与监听的分工",
+      "reason": "computed派生与watch副作用的分工要点准确，变式与主组考点有区分",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-split:1": {
+      "n": 529,
+      "code": "0000000",
+      "quote": "首屏加载流程会发生哪些变化",
+      "reason": "按需加载后请求流程描述准确，错误示例确为错误结论",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-split:2": {
+      "n": 530,
+      "code": "0000020",
+      "quote": "无需任何判断",
+      "reason": "vue-router 4本身会取消过期导航，错误示例并非必然错误，可能误评正确回答",
+      "fix": "修订错误示例，明确限定为手写动态导入场景",
+      "call": 20
+    },
+    "m12:fe-split:3": {
+      "n": 531,
+      "code": "0000000",
+      "quote": "怎样设计失败处理",
+      "reason": "失败捕获、重试与区分资源更新的要点准确可评",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-split:4": {
+      "n": 532,
+      "code": "0000000",
+      "quote": "兼顾缓存与请求数",
+      "reason": "共享块拆分与粒度权衡的要点准确，符合专业基础定位",
+      "fix": "",
+      "call": 20
+    },
+    "m12:fe-split:5": {
+      "n": 533,
+      "code": "0000000",
+      "quote": "你会如何取舍",
+      "reason": "预取策略与并发限制体现复杂取舍，难度4标注合理",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-fe-split": {
+      "n": 534,
+      "code": "0000010",
+      "quote": "滚动到可视区才加载图片",
+      "reason": "题目本身正确可答，但图片懒加载偏离路由级代码分割主题，变式关联弱",
+      "fix": "建议变式改为路由预取或路由块懒加载场景",
+      "call": 20
+    },
+    "m12:fe-upgrade:1": {
+      "n": 571,
+      "code": "0000000",
+      "quote": "怎么判断哪些依赖该一起升",
+      "reason": "考察分组依据与回滚验证，要点区分度高，题干可独立作答",
+      "fix": "",
+      "call": 25
+    },
+    "m12:fe-upgrade:2": {
+      "n": 572,
+      "code": "0000000",
+      "quote": "哪个兼容问题最隐蔽",
+      "reason": "项目深挖问亲历定位过程，二分回退与最小复现要点合理",
+      "fix": "",
+      "call": 25
+    },
+    "m12:fe-upgrade:3": {
+      "n": 573,
+      "code": "0000000",
+      "quote": "没有自动化测试覆盖的老页面",
+      "reason": "按影响面圈定回归范围并人工验证，要点覆盖主问且合理",
+      "fix": "",
+      "call": 25
+    },
+    "m12:fe-upgrade:4": {
+      "n": 574,
+      "code": "0000000",
+      "quote": "怎么让新旧写法在过渡期共存",
+      "reason": "兼容层加分门规则要点正确，错误示例确为错误主张",
+      "fix": "",
+      "call": 25
+    },
+    "m12:fe-upgrade:5": {
+      "n": 575,
+      "code": "0000000",
+      "quote": "如何在进度和风险间取舍",
+      "reason": "分级验证加回滚与灰度方案，复杂取舍符合难度4",
+      "fix": "",
+      "call": 25
+    },
+    "variant:m12-fe-upgrade": {
+      "n": 576,
+      "code": "0000000",
+      "quote": "升级大版本",
+      "reason": "依赖方向迁移顺序要点正确，变式聚焦多包仓库可独立作答",
+      "fix": "",
+      "call": 25
+    },
+    "m12:be-pool:1": {
+      "n": 577,
+      "code": "0000000",
+      "quote": "某接口偶发拿不到连接报超时",
+      "reason": "区分池满与建连慢，指标定位路径正确，难度2合适",
+      "fix": "",
+      "call": 25
+    },
+    "m12:be-pool:2": {
+      "n": 578,
+      "code": "0000000",
+      "quote": "和数据库查询超时有什么区别",
+      "reason": "两超时阶段区分准确，要点清晰无歧义",
+      "fix": "",
+      "call": 25
+    },
+    "m12:be-pool:3": {
+      "n": 579,
+      "code": "0000000",
+      "quote": "是否存在连接泄漏",
+      "reason": "借还计数与低峰观察法正确，错误示例确为错误",
+      "fix": "",
+      "call": 25
+    },
+    "m12:be-pool:4": {
+      "n": 580,
+      "code": "0000000",
+      "quote": "第二条因锁等待变慢",
+      "reason": "事务期间连接占用机制描述准确，因果推理正确",
+      "fix": "",
+      "call": 25
+    },
+    "m12:be-pool:5": {
+      "n": 581,
+      "code": "0000000",
+      "quote": "既要保证核心下单接口拿到连接",
+      "reason": "独立池加快速失败取舍合理，符合难度4",
+      "fix": "",
+      "call": 25
+    },
+    "m12:fe-vue:3": {
+      "n": 525,
+      "code": "0000000",
+      "quote": "getter 读取时被收集",
+      "reason": "依赖收集机制描述准确，要点覆盖条件分支依赖变化，错误示例确为错误主张。",
+      "fix": "",
+      "call": 26
+    },
+    "m12:fe-route:1": {
+      "n": 475,
+      "code": "0000000",
+      "quote": "不触发整页刷新",
+      "reason": "pushState加popstate要点准确覆盖主问，难度2与阶段匹配，错误示例确为错误主张。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-route:2": {
+      "n": 476,
+      "code": "0000000",
+      "quote": "服务器返回 404",
+      "reason": "history回退与前端兜底要点完整准确，加分行为可行，难度2恰当。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-route:4": {
+      "n": 478,
+      "code": "0000000",
+      "quote": "异步校验权限",
+      "reason": "竞态导航分析正确，要点可区分对错，难度3符合机制应用层。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-route:5": {
+      "n": 479,
+      "code": "0000000",
+      "quote": "路由预加载策略",
+      "reason": "预加载取舍分析准确，加分测量方法正确，难度4符合复杂取舍定位。",
+      "fix": "",
+      "call": 24
+    },
+    "variant:m12-fe-route": {
+      "n": 480,
+      "code": "0000000",
+      "quote": "迁到 history 路由",
+      "reason": "迁移步骤与旧链接重定向要点正确，变式角度独立不雷同。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-worker:1": {
+      "n": 481,
+      "code": "0000000",
+      "quote": "结构化克隆会复制数据",
+      "reason": "结构化克隆与可转移对象机制描述准确，错误示例确为错误。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-worker:2": {
+      "n": 482,
+      "code": "0000000",
+      "quote": "Worker里报错时",
+      "reason": "error事件与postMessage回传错误两条路径均正确，覆盖主问。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-worker:3": {
+      "n": 483,
+      "code": "0000000",
+      "quote": "保证结果顺序不乱",
+      "reason": "任务标识匹配与串行队列方案均正确，错误示例确为错误主张。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-worker:4": {
+      "n": 484,
+      "code": "0000000",
+      "quote": "怎么考虑",
+      "reason": "检查点轮询取消机制准确，terminate不能取消单个任务的判断正确。",
+      "fix": "",
+      "call": 24
+    },
+    "m12:fe-worker:5": {
+      "n": 485,
+      "code": "0000000",
+      "quote": "在Worker里做大量排序",
+      "reason": "传输开销与更新频率取舍分析到位，TypedArray加分建议正确。",
+      "fix": "",
+      "call": 24
+    },
+    "variant:m12-be-pool": {
+      "n": 582,
+      "code": "0000000",
+      "quote": "离线报表服务批量导出时长时间占用连接",
+      "reason": "机制正确：拆批归还与隔离连接池均为标准做法，要点覆盖主问，错误示例确为错误主张",
+      "fix": "",
+      "call": 29
+    },
+    "m12:fe-metrics:1": {
+      "n": 559,
+      "code": "0000000",
+      "quote": "你怎样确定要采集哪些页面体验指标",
+      "reason": "要点要求说明取舍依据与试点验证，能区分答案质量，主题与前端监测匹配，难度2合理。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-metrics:2": {
+      "n": 560,
+      "code": "0000000",
+      "quote": "如何设计数据上报机制",
+      "reason": "异步批量限流与降级策略要点准确，错误示例确为错误，评分维度清晰。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-metrics:3": {
+      "n": 561,
+      "code": "0000000",
+      "quote": "如何处理指标数据中的异常值和噪声",
+      "reason": "分位数判断与保留原始数据的要点专业正确，难度3标注恰当。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-metrics:4": {
+      "n": 562,
+      "code": "0000000",
+      "quote": "转化为可定位的问题",
+      "reason": "关联版本与下钻定位要点合理，错误示例确属错误归因，评分可操作。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-metrics:5": {
+      "n": 563,
+      "code": "0000000",
+      "quote": "采集覆盖度和页面性能开销发生冲突",
+      "reason": "冲突取舍属复杂权衡，难度4合理，验证要点确保答案完整。",
+      "fix": "",
+      "call": 28
+    },
+    "variant:m12-fe-metrics": {
+      "n": 564,
+      "code": "0000000",
+      "quote": "上线后才发现体验问题的项目",
+      "reason": "训练变式仍可独立作答，聚焦亲历分析与协作，与主问题考点不直接重复。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-fallback:1": {
+      "n": 565,
+      "code": "0000000",
+      "quote": "某个模块出错后拖垮整页的经历",
+      "reason": "错误边界与恢复策略要点准确，项目题要求亲历合理，难度2合适。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-fallback:2": {
+      "n": 566,
+      "code": "0000000",
+      "quote": "异步请求失败后页面状态被写坏",
+      "reason": "脏状态避免与重试验证要点专业，错误示例确为错误做法。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-fallback:3": {
+      "n": 567,
+      "code": "0000000",
+      "quote": "多个独立区块共用状态",
+      "reason": "按区块拆分状态的要点正确，验证恢复后状态的设计可区分答案。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-fallback:4": {
+      "n": 568,
+      "code": "0000000",
+      "quote": "第三方组件抛错导致整页不可用",
+      "reason": "独立边界加降级展示要点合理，取舍判断考察决策能力，难度3恰当。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:fe-fallback:5": {
+      "n": 569,
+      "code": "0000000",
+      "quote": "不丢用户输入和尽快恢复可用",
+      "reason": "保留输入与恢复的取舍属复杂约束，难度4合理，要点无错误。",
+      "fix": "",
+      "call": 28
+    },
+    "variant:m12-fe-fallback": {
+      "n": 570,
+      "code": "0000000",
+      "quote": "表单提交失败后既要提示用户",
+      "reason": "防重复提交与失败分类要点准确，错误示例确为不良方案，变式可独立作答。",
+      "fix": "",
+      "call": 28
+    },
+    "m12:be-page:1": {
+      "n": 583,
+      "code": "0000000",
+      "quote": "翻页时出现重复或漏数据",
+      "reason": "考察联合排序键与组合比较条件，机制正确，难度2与岗位匹配",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-page:2": {
+      "n": 584,
+      "code": "0000000",
+      "quote": "用户删掉一条记录",
+      "reason": "要点正确：键值游标定位不受删除整体错位，边界处理清晰",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-page:3": {
+      "n": 585,
+      "code": "0000000",
+      "quote": "按更新时间排序做游标分页",
+      "reason": "可变排序键导致跨页重复的机制准确，改用不可变键的方案合理",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-page:4": {
+      "n": 586,
+      "code": "0000000",
+      "quote": "索引该怎么设计才不失效",
+      "reason": "等值列前置、排序列紧随的索引设计正确，错误示例确为错误",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-page:5": {
+      "n": 587,
+      "code": "0000000",
+      "quote": "游标分页和快照读各有权衡",
+      "reason": "权衡分析准确，难度4合理，错误示例确为错误主张",
+      "fix": "",
+      "call": 27
+    },
+    "variant:m12-be-page": {
+      "n": 588,
+      "code": "1000000",
+      "quote": "有没有因为排序不稳定",
+      "reason": "要求亲历项目定位经历，却标注为专业基础阶段，阶段错档",
+      "fix": "建议阶段改为项目深挖",
+      "call": 27
+    },
+    "m12:be-outbox:1": {
+      "n": 589,
+      "code": "0000000",
+      "quote": "偶尔出现订单已落库但消息丢失",
+      "reason": "发件箱同事务写入机制准确，加分方案可行，错误示例确为错误",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-outbox:2": {
+      "n": 590,
+      "code": "0000000",
+      "quote": "消费方收到两次同一订单事件",
+      "reason": "消费端幂等及与业务处理同事务的要点准确完整",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-outbox:3": {
+      "n": 591,
+      "code": "0000000",
+      "quote": "多个实例同时捞到同一批",
+      "reason": "条件更新抢占加租约超时的领取设计正确",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-outbox:4": {
+      "n": 592,
+      "code": "0000000",
+      "quote": "发送成功但还没来得及标记已发",
+      "reason": "至少一次语义与幂等吸收重复的结论准确",
+      "fix": "",
+      "call": 27
+    },
+    "m12:be-outbox:5": {
+      "n": 593,
+      "code": "0000000",
+      "quote": "轮询间隔和批量大小",
+      "reason": "延迟与数据库压力的取舍分析到位，难度4合理",
+      "fix": "",
+      "call": 27
+    },
+    "variant:m12-be-outbox": {
+      "n": 594,
+      "code": "2000000",
+      "quote": "退款服务在本地事务提交后调用消息队列",
+      "reason": "与第7题考点雷同，仅把订单换成退款，变式缺乏独立区分度",
+      "fix": "建议改造为考察重试风暴、死信或顺序性等不同子问题",
+      "call": 27
+    },
+    "m12:be-read:1": {
+      "n": 595,
+      "code": "0000000",
+      "quote": "偶发查不到刚下的单",
+      "reason": "前提符合读写分离典型症状，排查要点准确覆盖主从延迟定位，错误示例确为错误主张",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-read:2": {
+      "n": 596,
+      "code": "0000000",
+      "quote": "事务内读写必须走同一主库",
+      "reason": "事务内读副本导致旧值误判的机制描述准确，要点可区分对错",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-read:3": {
+      "n": 597,
+      "code": "0000000",
+      "quote": "复制链路瓶颈还是主库写入压力",
+      "reason": "区分链路慢与写入压力的诊断思路准确，难度3定位合理",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-read:4": {
+      "n": 598,
+      "code": "0000000",
+      "quote": "降低这种不一致",
+      "reason": "读己之写与最终一致策略正确，要点覆盖主问且允许多解",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-read:5": {
+      "n": 599,
+      "code": "0000000",
+      "quote": "又不想让所有读都压主库",
+      "reason": "分级路由与粘滞窗口的取舍符合复杂约束场景，难度4合理",
+      "fix": "",
+      "call": 30
+    },
+    "variant:m12-be-read": {
+      "n": 600,
+      "code": "0100000",
+      "quote": "按工单维度做读己之写",
+      "reason": "变式解法与第4题读己之写几乎雷同，仅换业务名词，建议改为延迟监控或回退判断考点",
+      "fix": "建议改为考察副本位点比对或延迟量化方案，避免与第4题重复",
+      "call": 30
+    },
+    "m12:be-deadline:1": {
+      "n": 601,
+      "code": "0000000",
+      "quote": "为什么超时不等于取消",
+      "reason": "超时与取消的语义区分准确，机制解释无错误，难度2合适",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-deadline:2": {
+      "n": 602,
+      "code": "0000000",
+      "quote": "怎样让取消沿链路传下去",
+      "reason": "上下文绑定传播取消的要点准确，可独立作答",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-deadline:3": {
+      "n": 603,
+      "code": "0000000",
+      "quote": "超时之和超过总预算",
+      "reason": "剩余预算逐层收紧的截止时间传播方案正确，要点清晰",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-deadline:4": {
+      "n": 604,
+      "code": "0000000",
+      "quote": "排队中和执行中的任务",
+      "reason": "队列任务的取消标记与检查点机制描述准确，覆盖两类任务状态",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-deadline:5": {
+      "n": 605,
+      "code": "0000000",
+      "quote": "取消时立即中断和先完成当前批次",
+      "reason": "批次检查点与一致性保护的取舍合理，属复杂约束题，难度4合适",
+      "fix": "",
+      "call": 30
+    },
+    "variant:m12-be-deadline": {
+      "n": 606,
+      "code": "0000000",
+      "quote": "避免留下半成品文件",
+      "reason": "临时文件加原子改名的方案正确，错误示例确为错误主张，可独立作答",
+      "fix": "",
+      "call": 30
+    },
+    "m12:be-schema:1": {
+      "n": 619,
+      "code": "0000000",
+      "quote": "线上订单表要给已有数据加一个默认值为0的标记列",
+      "reason": "题干前提与要点符合MySQL等在线加列机制，难度与岗位匹配，评分要点可区分对错",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-schema:2": {
+      "n": 620,
+      "code": "0000000",
+      "quote": "应用先写新列再读旧列",
+      "reason": "新旧代码共存致空列的问题描述准确，要点覆盖原因与兼容方案，难度合理",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-schema:3": {
+      "n": 621,
+      "code": "0000000",
+      "quote": "回填期间新写入的数据不丢",
+      "reason": "增量同步加校验追平的要点专业准确，错误示例确为错误，难度3恰当",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-schema:4": {
+      "n": 622,
+      "code": "0000000",
+      "quote": "控制对正常业务的影响",
+      "reason": "分批小事务与监控降速要点准确可评，无事实错误，岗位阶段匹配",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-schema:5": {
+      "n": 623,
+      "code": "0000000",
+      "quote": "双写又带来一致性和性能开销",
+      "reason": "一致性窗口与影子表替代方案的取舍考察符合难度4，要点开放可评",
+      "fix": "",
+      "call": 32
+    },
+    "variant:m12-be-schema": {
+      "n": 624,
+      "code": "0000000",
+      "quote": "边迁边提供服务，你会怎样设计切换步骤",
+      "reason": "双写回填切读流程完整，含回退路径，与主问题考点相关但可独立作答",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-batch:1": {
+      "n": 625,
+      "code": "0000000",
+      "quote": "按订单号批量查上千条订单",
+      "reason": "批量IN查询与去重控量要点准确，错误示例确为错误，难度2合适",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-batch:2": {
+      "n": 626,
+      "code": "0000000",
+      "quote": "区分不存在与查询失败",
+      "reason": "未命中与异常区分的要点专业，可区分对错，无冗余或过窄",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-batch:3": {
+      "n": 627,
+      "code": "0000000",
+      "quote": "反复查同一批用户",
+      "reason": "请求级缓存与聚合批量查询要点准确，评分维度清晰，难度3合理",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-batch:4": {
+      "n": 628,
+      "code": "0000000",
+      "quote": "结果要按原顺序返回",
+      "reason": "去重后按原序映射方案正确，加分校验合理，错误示例确为错误",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-batch:5": {
+      "n": 629,
+      "code": "0000000",
+      "quote": "缓存与直查冲突时你怎么取舍",
+      "reason": "按一致性要求分层与合并查询要点体现复杂取舍，难度4匹配",
+      "fix": "",
+      "call": 32
+    },
+    "variant:m12-be-batch": {
+      "n": 630,
+      "code": "0000000",
+      "quote": "编号有重复且数量很大",
+      "reason": "去重分批加库侧聚合方案准确，可独立作答，非简单换名词的变式",
+      "fix": "",
+      "call": 32
+    },
+    "m12:be-upload:1": {
+      "n": 607,
+      "code": "0000000",
+      "quote": "客户端已传完前300片",
+      "reason": "考察续传比对机制，要点覆盖服务端权威查询与校验，错误示例确为错误主张，难度2合适",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-upload:2": {
+      "n": 608,
+      "code": "0000000",
+      "quote": "避免同一分片被存成多份",
+      "reason": "幂等键与原子写要点正确区分对错，错误示例确属错误，难度2合理",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-upload:3": {
+      "n": 609,
+      "code": "0000000",
+      "quote": "合并成完整文件，但用户下载后发现文件损坏",
+      "reason": "排查思路要点覆盖分片校验与顺序拼接，加分整文件校验正确，难度3恰当",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-upload:4": {
+      "n": 610,
+      "code": "0000000",
+      "quote": "清理长期未完成的临时分片",
+      "reason": "清理策略要点含活跃时间与续传保护，取舍属机制应用，难度3合理",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-upload:5": {
+      "n": 611,
+      "code": "0000000",
+      "quote": "低延迟响应和分片数据可靠落盘",
+      "reason": "可靠性与延迟取舍属复杂约束，两条要点均成立，错误示例确为错误，难度4合适",
+      "fix": "",
+      "call": 31
+    },
+    "variant:m12-be-upload": {
+      "n": 612,
+      "code": "0000000",
+      "quote": "中途进程重启后如何保证已处理项不被重复处理",
+      "reason": "变式迁移到幂等断点处理，考点为状态记录与原子写，可独立作答，与主问题不重复",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-decimal:1": {
+      "n": 613,
+      "code": "0000000",
+      "quote": "各行相加比订单总额多出一分钱",
+      "reason": "定位尾差来源与规则核查要点准确，错误示例确为错误，难度2合适",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-decimal:2": {
+      "n": 614,
+      "code": "0000000",
+      "quote": "订单金额以分为单位存储时",
+      "reason": "整数分避免浮点误差的机制正确，要点能区分对错，难度2合理",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-decimal:3": {
+      "n": 615,
+      "code": "0000000",
+      "quote": "通常怎么处理尾差",
+      "reason": "尾差归约定行并校验为通行做法，最大余数法加分正确，难度3恰当",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-decimal:4": {
+      "n": 616,
+      "code": "0000000",
+      "quote": "若原订单各行已做过尾差调整",
+      "reason": "退款按原分摊额计算并维护余额的要点准确，错误示例确为错误，难度3合理",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-decimal:5": {
+      "n": 617,
+      "code": "0000000",
+      "quote": "同时还要支持多次部分退款",
+      "reason": "总额约束、尾差归属与退款核对的多重取舍，难度4恰当，要点可区分对错",
+      "fix": "",
+      "call": 31
+    },
+    "variant:m12-be-decimal": {
+      "n": 618,
+      "code": "0000000",
+      "quote": "活动结束后部分商品退货",
+      "reason": "变式考察优惠分摊退款一致性，要点覆盖按行退回与余额校验，与主问题角度不同可独立作答",
+      "fix": "",
+      "call": 31
+    },
+    "m12:be-search:1": {
+      "n": 631,
+      "code": "0000000",
+      "quote": "修改价格后，搜索列表仍显示旧价格",
+      "reason": "排查路径从写库到事件投递到幂等应用层层递进，符合难度2",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-search:2": {
+      "n": 632,
+      "code": "0000000",
+      "quote": "部分文档在索引中缺失",
+      "reason": "对比数量与逐条响应定位法准确，错误示例确为错误主张",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-search:3": {
+      "n": 633,
+      "code": "0000000",
+      "quote": "近实时可见",
+      "reason": "事件驱动加重放补偿是标准方案，难度3机制题定位合理",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-search:4": {
+      "n": 634,
+      "code": "0000000",
+      "quote": "索引别名切换",
+      "reason": "构建追平后原子切别名与保留回滚符合ES实践",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-search:5": {
+      "n": 635,
+      "code": "0000000",
+      "quote": "秒级可见",
+      "reason": "限速重建加增量链路加陈旧窗口的取舍体现难度4",
+      "fix": "",
+      "call": 33
+    },
+    "variant:m12-be-search": {
+      "n": 636,
+      "code": "0000000",
+      "quote": "订单状态从待支付变为已支付",
+      "reason": "变式聚焦乱序与版本幂等，与主问题考点有区分",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-split:1": {
+      "n": 637,
+      "code": "0000000",
+      "quote": "最先划出的边界依据",
+      "reason": "项目题要求亲历合理，评分围绕业务与数据归属",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-split:2": {
+      "n": 638,
+      "code": "0000000",
+      "quote": "跨服务事务处理",
+      "reason": "改方案决策题聚焦最终一致与幂等，属项目深挖",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-split:3": {
+      "n": 639,
+      "code": "0000000",
+      "quote": "接口性能下降",
+      "reason": "链路追踪定位加合并调用措施具体可评",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-split:4": {
+      "n": 640,
+      "code": "0000000",
+      "quote": "迁移数据",
+      "reason": "双写校验加可回滚切换为在线迁移标准做法",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-split:5": {
+      "n": 641,
+      "code": "0000000",
+      "quote": "交付速度与一致性风险冲突",
+      "reason": "灰度加回退开关体现难度4取舍，加分影子流量正确",
+      "fix": "",
+      "call": 33
+    },
+    "variant:m12-be-split": {
+      "n": 642,
+      "code": "0000000",
+      "quote": "一个模块被两个服务同时依赖",
+      "reason": "变式考归属决策，与主问题考点不同且可独立作答",
+      "fix": "",
+      "call": 33
+    },
+    "m12:be-test:1": {
+      "n": 655,
+      "code": "0000000",
+      "quote": "怎样处理测试环境依赖",
+      "reason": "项目深挖问亲历集成测试的环境依赖处理，要点覆盖依赖分类、数据与可靠性判断，难度2合理，错误示例确为错误主张。",
+      "fix": "",
+      "call": 35
+    },
+    "m12:be-test:2": {
+      "n": 656,
+      "code": "0000000",
+      "quote": "准备和清理测试数据",
+      "reason": "要点区分数据隔离与清理兜底，可公平评分，错误示例明显错误，主题与阶段匹配。",
+      "fix": "",
+      "call": 35
+    },
+    "m12:be-test:3": {
+      "n": 657,
+      "code": "0000000",
+      "quote": "排查集成测试偶发失败",
+      "reason": "考察偶发失败根因区分与隔离重试策略，难度3合理，要点可区分对错。",
+      "fix": "",
+      "call": 35
+    },
+    "m12:be-test:4": {
+      "n": 658,
+      "code": "0000000",
+      "quote": "本地和流水线上运行",
+      "reason": "配置注入与依赖就绪判断是流水线集成测试核心能力，要点合理，错误示例错误。",
+      "fix": "",
+      "call": 35
+    },
+    "m12:be-test:5": {
+      "n": 659,
+      "code": "0000000",
+      "quote": "权衡执行速度与真实依赖",
+      "reason": "速度与覆盖取舍属复杂约束权衡，难度4合理，加分要求量化验证恰当。",
+      "fix": "",
+      "call": 35
+    },
+    "variant:m12-be-test": {
+      "n": 660,
+      "code": "0000010",
+      "quote": "你本人会怎么改造",
+      "reason": "变式为假设场景，与项目深挖阶段问亲历经历略有偏差，但作训练变式可接受，建议改问亲身改造经历。",
+      "fix": "题干可改为让候选人以亲历或假设改造经历叙述决策与验证。",
+      "call": 35
+    },
+    "m12:be-profile:1": {
+      "n": 643,
+      "code": "0000000",
+      "quote": "怎么一步步定位到耗时来源",
+      "reason": "分段计时加对照复现能区分真定位与凭感觉，项目题亲历要求合理，难度2恰当。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-profile:2": {
+      "n": 644,
+      "code": "0000000",
+      "quote": "而不是碰巧赶上流量低谷",
+      "reason": "同条件对比与灰度回滚要点可判别答案优劣，题干口语清楚，难度档合适。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-profile:3": {
+      "n": 645,
+      "code": "0000000",
+      "quote": "把问题范围缩小到具体环节",
+      "reason": "占比排除加频次放大的两条要点互补不冗余，覆盖排查思路，难度3合理。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-profile:4": {
+      "n": 646,
+      "code": "0000000",
+      "quote": "怎么决定验证哪些场景和指标",
+      "reason": "考察验证方案设计能力，要点给出可核对标准，与岗位主题匹配。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-profile:5": {
+      "n": 647,
+      "code": "0000000",
+      "quote": "怎么权衡并验证取舍",
+      "reason": "速度与一致性取舍属复杂约束，难度4合理，对照量化要点可区分答案。",
+      "fix": "",
+      "call": 34
+    },
+    "variant:m12-be-profile": {
+      "n": 648,
+      "code": "0000000",
+      "quote": "瓶颈在并发度、单条处理还是外部依赖",
+      "reason": "变式转为批量任务场景，测量与调并发要点独立可答，不与主问题直接重复。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-rebuild:1": {
+      "n": 649,
+      "code": "0000000",
+      "quote": "确认要补哪些数据、补到什么范围",
+      "reason": "圈范围、抽样核对、口径冻结要点具体可评，亲历要求合规，难度2合适。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-rebuild:2": {
+      "n": 650,
+      "code": "0000000",
+      "quote": "该重跑、续跑还是回滚",
+      "reason": "以数据状态和可重入性判断取舍正确，错误示例确为错误主张。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-rebuild:3": {
+      "n": 651,
+      "code": "0000000",
+      "quote": "不重复处理也不漏处理",
+      "reason": "持久化进度加幂等是标准解法，核对要点可评，与变式12场景不同不重复。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-rebuild:4": {
+      "n": 652,
+      "code": "0000000",
+      "quote": "处理冲突和先后顺序",
+      "reason": "版本号或时间戳判有效、留原始值的要点正确可区分，难度3合理。",
+      "fix": "",
+      "call": 34
+    },
+    "m12:be-rebuild:5": {
+      "n": 653,
+      "code": "0000000",
+      "quote": "在速度和回滚成本之间取舍",
+      "reason": "分批可逆性排序体现复杂取舍，难度4合理，回滚演练加分合理。",
+      "fix": "",
+      "call": 34
+    },
+    "variant:m12-be-rebuild": {
+      "n": 654,
+      "code": "0000000",
+      "quote": "既不丢单也不重复计费",
+      "reason": "变式为假设场景设计题可独立作答，幂等键加批次边界续跑要点正确，对账加分合理。",
+      "fix": "",
+      "call": 34
+    }
+  },
+  "pairs": {}
+}

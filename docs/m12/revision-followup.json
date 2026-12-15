@@ -1,0 +1,233 @@
+{
+  "manifest": {
+    "model": "glm-5.4",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+    "options": {
+      "temperature": 1,
+      "top_p": 0.95,
+      "max_tokens": 10240,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low",
+      "stream": false
+    },
+    "source_sha256": "0cfad87ac1fad96577aeebcb85e54b5f875dc3036695f88c9c807ec9e6468253",
+    "prompt_sha256": "eb47f81945104e5b30f9c291163f89c5b8dc425d2fdb6dab3db05fb9ca50a85c",
+    "plan_sha256": "05c0165792f9e61398353fce7e3d3645d74e715efd97564c3c6d8ef33a9a443a",
+    "expected": 18,
+    "dimensions": [
+      "事实准确",
+      "评分公平",
+      "提问质量",
+      "岗位与主题",
+      "面试阶段",
+      "难度",
+      "时效与适用条件"
+    ]
+  },
+  "started": "2026-12-15T14:04:05+08:00",
+  "calls": [
+    {
+      "seq": 1,
+      "job": 0,
+      "kind": "revision",
+      "at": "2026-12-15T14:04:05+08:00",
+      "requested": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "eb47f81945104e5b30f9c291163f89c5b8dc425d2fdb6dab3db05fb9ca50a85c",
+      "status": 200,
+      "prompt_tokens": 1410,
+      "completion_tokens": 510,
+      "total_tokens": 1920,
+      "finish": "stop",
+      "accepted": 10,
+      "ended": "2026-12-15T14:04:21+08:00"
+    },
+    {
+      "seq": 2,
+      "job": 1,
+      "kind": "revision",
+      "at": "2026-12-15T14:04:05+08:00",
+      "requested": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "eb47f81945104e5b30f9c291163f89c5b8dc425d2fdb6dab3db05fb9ca50a85c",
+      "status": 200,
+      "prompt_tokens": 2261,
+      "completion_tokens": 356,
+      "total_tokens": 2617,
+      "finish": "stop",
+      "accepted": 8,
+      "ended": "2026-12-15T14:04:11+08:00"
+    }
+  ],
+  "reviews": {
+    "redis:723": {
+      "n": 11,
+      "code": "0000000",
+      "quote": "内存上限后有哪些淘汰策略",
+      "reason": "考查内存淘汰策略及选择机制，要点覆盖allkeys/volatile与LRU/LFU/noeviction，事实准确、覆盖主问，难度3合适。",
+      "fix": "",
+      "call": 2
+    },
+    "transformer:1440": {
+      "n": 12,
+      "code": "0000000",
+      "quote": "Pre-Norm、Post-Norm",
+      "reason": "位置维度与归一化方法维度区分正确，要点准确区分概念并可组合，覆盖主问，难度合理。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:be-intro": {
+      "n": 13,
+      "code": "0000000",
+      "quote": "简短介绍自己的后端技术优势",
+      "reason": "自我介绍阶段要求讲职责与交付，可独立作答，变体切入合理，不强制特定经历，难度2合适。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:css-match": {
+      "n": 14,
+      "code": "0000000",
+      "quote": "如何判断哪些规则最终生效",
+      "reason": "层叠、特异性与计算样式排查均正确，要点覆盖判断路径与验证手段，切合前端基础考查。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:jvm": {
+      "n": 15,
+      "code": "0000000",
+      "quote": "有的只运行几秒",
+      "reason": "围绕JIT与AOT在启动/稳态的取舍，事实准确，场景引导到位，变体可独立作答。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:ops-intro": {
+      "n": 16,
+      "code": "0000000",
+      "quote": "用一次稳定性改进介绍",
+      "reason": "自我介绍阶段讲本人职责与结果，指标要求合理（非强求数据），切合SRE岗位。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:redis-expiry": {
+      "n": 17,
+      "code": "0000000",
+      "quote": "午夜同时失效后数据库负载陡增",
+      "reason": "逻辑过期与物理回收区分正确，缓解措施（随机偏移、限流回源）准确，综合场景难度3合适。",
+      "fix": "",
+      "call": 2
+    },
+    "variant:web-challenge": {
+      "n": 18,
+      "code": "0000000",
+      "quote": "临近上线才改变交互方案",
+      "reason": "项目深挖要求亲历决策与验证结果，阶段匹配，要点聚焦本人取舍与回归，可独立作答。",
+      "fix": "",
+      "call": 2
+    },
+    "local:164db25fdb0a87e0": {
+      "n": 1,
+      "code": "0000000",
+      "quote": "介绍一下你自己和你的运维/SRE 经验",
+      "reason": "自我介绍阶段要求概括规模、责任与稳定性目标，符合SRE背景考察，难度2恰当，无强制个人经历以外的预设",
+      "fix": "",
+      "call": 1
+    },
+    "web:74": {
+      "n": 2,
+      "code": "0000000",
+      "quote": "类 (classes) 和 ID 的区别",
+      "reason": "class可复用与id唯一、特异性比较均准确，专业基础难度2合适，要点能区分对错",
+      "fix": "",
+      "call": 1
+    },
+    "web:75": {
+      "n": 3,
+      "code": "0000000",
+      "quote": "在 CSS Reset 和 Normalize 之间做选择",
+      "reason": "Reset与Normalize目标描述准确，要求结合项目约束取舍，难度3合理",
+      "fix": "",
+      "call": 1
+    },
+    "web:94": {
+      "n": 4,
+      "code": "0000000",
+      "quote": "如何判断元素是否匹配某个 CSS 选择器",
+      "reason": "从右向左匹配机制属应用层理解，区分匹配与级联取值要点准确，难度3合适",
+      "fix": "",
+      "call": 1
+    },
+    "web:95": {
+      "n": 5,
+      "code": "0000000",
+      "quote": "描述伪元素 (pseudo-elements)",
+      "reason": "伪元素用途与::before示例准确，属直接概念应用，难度2恰当",
+      "fix": "",
+      "call": 1
+    },
+    "local:67d0e98890b4572a": {
+      "n": 6,
+      "code": "0000000",
+      "quote": "在两种可行方案之间作出取舍",
+      "reason": "项目深挖要求亲历决策与验证结果，符合阶段定义，难度3合理",
+      "fix": "",
+      "call": 1
+    },
+    "local:8e33bf505493fb19": {
+      "n": 7,
+      "code": "0000000",
+      "quote": "用三个关键词概括你作为后端工程师的核心能力",
+      "reason": "题干问核心能力，要点限定为三个技术能力，范围略窄但可接受",
+      "fix": "可放宽为技术或工程能力，避免误伤非纯技术关键词",
+      "call": 1
+    },
+    "local:ace1e3383b7e8c94": {
+      "n": 8,
+      "code": "0000000",
+      "quote": "尤其是你的后端技术栈和主要项目经验",
+      "reason": "考察技术栈与业务边界并举例，符合自我介绍阶段，难度2恰当",
+      "fix": "",
+      "call": 1
+    },
+    "java:15": {
+      "n": 9,
+      "code": "0000000",
+      "quote": "从类型系统、运行方式和内存管理",
+      "reason": "静态类型、字节码与JIT、GC描述均准确，专业基础难度2合适",
+      "fix": "",
+      "call": 1
+    },
+    "redis:616": {
+      "n": 10,
+      "code": "0000000",
+      "quote": "为什么过期后可能仍占用内存",
+      "reason": "惰性删除与逻辑过期/物理回收区分准确，第二要点防止'读到旧值'误区，难度3合理",
+      "fix": "",
+      "call": 1
+    }
+  },
+  "pairs": {}
+}

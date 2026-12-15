@@ -1,0 +1,3530 @@
+{
+  "manifest": {
+    "model": "glm-5.4",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+    "options": {
+      "temperature": 1,
+      "top_p": 0.95,
+      "max_tokens": 10240,
+      "thinking": {
+        "type": "enabled"
+      },
+      "reasoning_effort": "low",
+      "stream": false
+    },
+    "source_sha256": "27e7a73b36e6bb6d97b743bb2850b666c5a0cdbc00c8c12d6406bb3874305979",
+    "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+    "plan_sha256": "b027b5b2efc38c9ac2c9975f1289ffc6269138ecfbd96836df34154edebc7537",
+    "expected": 330,
+    "dimensions": [
+      "一致",
+      "串题",
+      "要点错误",
+      "加分冲突",
+      "错误示例不当",
+      "等价解法不当",
+      "评分偏窄",
+      "条件缺失"
+    ]
+  },
+  "started": "2026-12-15T17:22:55+08:00",
+  "calls": [
+    {
+      "seq": 1,
+      "job": 0,
+      "kind": "alignment",
+      "at": "2026-12-15T17:22:55+08:00",
+      "requested": [
+        179,
+        317,
+        240,
+        318,
+        156,
+        330,
+        146,
+        272,
+        153,
+        95,
+        254,
+        260,
+        325,
+        122,
+        159
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2925,
+      "completion_tokens": 519,
+      "total_tokens": 3444,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:04+08:00"
+    },
+    {
+      "seq": 2,
+      "job": 1,
+      "kind": "alignment",
+      "at": "2026-12-15T17:22:55+08:00",
+      "requested": [
+        178,
+        44,
+        312,
+        125,
+        118,
+        230,
+        90,
+        67,
+        56,
+        209,
+        199,
+        25,
+        290,
+        166,
+        34
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2930,
+      "completion_tokens": 572,
+      "total_tokens": 3502,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:06+08:00"
+    },
+    {
+      "seq": 3,
+      "job": 2,
+      "kind": "alignment",
+      "at": "2026-12-15T17:22:55+08:00",
+      "requested": [
+        147,
+        135,
+        225,
+        213,
+        191,
+        40,
+        326,
+        287,
+        189,
+        9,
+        124,
+        18,
+        249,
+        214,
+        262
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2970,
+      "completion_tokens": 465,
+      "total_tokens": 3435,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:04+08:00"
+    },
+    {
+      "seq": 4,
+      "job": 3,
+      "kind": "alignment",
+      "at": "2026-12-15T17:22:55+08:00",
+      "requested": [
+        229,
+        297,
+        246,
+        257,
+        313,
+        112,
+        163,
+        55,
+        271,
+        245,
+        128,
+        69,
+        184,
+        116,
+        85
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2908,
+      "completion_tokens": 477,
+      "total_tokens": 3385,
+      "finish": "stop",
+      "accepted": 0,
+      "ended": "2026-12-15T17:23:04+08:00"
+    },
+    {
+      "seq": 5,
+      "job": 4,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:04+08:00",
+      "requested": [
+        268,
+        73,
+        105,
+        216,
+        48,
+        123,
+        152,
+        270,
+        235,
+        115,
+        284,
+        164,
+        171,
+        210,
+        3
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2904,
+      "completion_tokens": 726,
+      "total_tokens": 3630,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:16+08:00"
+    },
+    {
+      "seq": 6,
+      "job": 5,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:04+08:00",
+      "requested": [
+        162,
+        236,
+        1,
+        278,
+        61,
+        227,
+        140,
+        201,
+        30,
+        136,
+        119,
+        150,
+        203,
+        218,
+        41
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2950,
+      "completion_tokens": 462,
+      "total_tokens": 3412,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:12+08:00"
+    },
+    {
+      "seq": 7,
+      "job": 6,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:06+08:00",
+      "requested": [
+        285,
+        72,
+        137,
+        63,
+        144,
+        269,
+        7,
+        45,
+        282,
+        47,
+        132,
+        316,
+        195,
+        305,
+        300
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 3011,
+      "completion_tokens": 443,
+      "total_tokens": 3454,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:14+08:00"
+    },
+    {
+      "seq": 8,
+      "job": 3,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:07+08:00",
+      "requested": [
+        229,
+        297,
+        246,
+        257,
+        313,
+        112,
+        163,
+        55,
+        271,
+        245,
+        128,
+        69,
+        184,
+        116,
+        85
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2908,
+      "completion_tokens": 491,
+      "total_tokens": 3399,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:16+08:00"
+    },
+    {
+      "seq": 9,
+      "job": 7,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:12+08:00",
+      "requested": [
+        14,
+        324,
+        251,
+        175,
+        20,
+        169,
+        183,
+        212,
+        185,
+        311,
+        2,
+        281,
+        274,
+        50,
+        177
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2930,
+      "completion_tokens": 444,
+      "total_tokens": 3374,
+      "finish": "stop",
+      "accepted": 14,
+      "ended": "2026-12-15T17:23:22+08:00"
+    },
+    {
+      "seq": 10,
+      "job": 8,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:14+08:00",
+      "requested": [
+        58,
+        52,
+        181,
+        89,
+        79,
+        188,
+        77,
+        75,
+        33,
+        42,
+        196,
+        280,
+        239,
+        81,
+        60
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2921,
+      "completion_tokens": 480,
+      "total_tokens": 3401,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:24+08:00"
+    },
+    {
+      "seq": 11,
+      "job": 9,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:16+08:00",
+      "requested": [
+        276,
+        224,
+        315,
+        8,
+        51,
+        187,
+        131,
+        228,
+        273,
+        190,
+        226,
+        83,
+        57,
+        267,
+        198
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2850,
+      "completion_tokens": 528,
+      "total_tokens": 3378,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:25+08:00"
+    },
+    {
+      "seq": 12,
+      "job": 10,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:16+08:00",
+      "requested": [
+        248,
+        21,
+        143,
+        194,
+        279,
+        321,
+        127,
+        4,
+        223,
+        233,
+        130,
+        110,
+        192,
+        220,
+        211
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2957,
+      "completion_tokens": 421,
+      "total_tokens": 3378,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:24+08:00"
+    },
+    {
+      "seq": 13,
+      "job": 11,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:24+08:00",
+      "requested": [
+        221,
+        111,
+        294,
+        104,
+        303,
+        314,
+        266,
+        293,
+        100,
+        292,
+        151,
+        26,
+        129,
+        247,
+        101
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2931,
+      "completion_tokens": 492,
+      "total_tokens": 3423,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:33+08:00"
+    },
+    {
+      "seq": 14,
+      "job": 12,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:24+08:00",
+      "requested": [
+        252,
+        70,
+        82,
+        108,
+        22,
+        168,
+        261,
+        160,
+        19,
+        193,
+        121,
+        299,
+        92,
+        32,
+        323
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 3107,
+      "completion_tokens": 566,
+      "total_tokens": 3673,
+      "finish": "stop",
+      "accepted": 14,
+      "ended": "2026-12-15T17:23:35+08:00"
+    },
+    {
+      "seq": 15,
+      "job": 7,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:25+08:00",
+      "requested": [
+        14
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 651,
+      "completion_tokens": 38,
+      "total_tokens": 689,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:23:27+08:00"
+    },
+    {
+      "seq": 16,
+      "job": 13,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:25+08:00",
+      "requested": [
+        206,
+        97,
+        238,
+        182,
+        71,
+        13,
+        328,
+        155,
+        291,
+        91,
+        258,
+        306,
+        74,
+        35,
+        320
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2993,
+      "completion_tokens": 526,
+      "total_tokens": 3519,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:34+08:00"
+    },
+    {
+      "seq": 17,
+      "job": 14,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:27+08:00",
+      "requested": [
+        103,
+        80,
+        141,
+        53,
+        172,
+        87,
+        93,
+        142,
+        253,
+        215,
+        180,
+        298,
+        255,
+        327,
+        102
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2959,
+      "completion_tokens": 476,
+      "total_tokens": 3435,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:36+08:00"
+    },
+    {
+      "seq": 18,
+      "job": 15,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:33+08:00",
+      "requested": [
+        288,
+        120,
+        15,
+        134,
+        264,
+        217,
+        173,
+        176,
+        170,
+        234,
+        114,
+        204,
+        17,
+        186,
+        283
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2963,
+      "completion_tokens": 427,
+      "total_tokens": 3390,
+      "finish": "stop",
+      "accepted": 14,
+      "ended": "2026-12-15T17:23:41+08:00"
+    },
+    {
+      "seq": 19,
+      "job": 16,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:34+08:00",
+      "requested": [
+        66,
+        205,
+        243,
+        49,
+        24,
+        16,
+        158,
+        138,
+        6,
+        109,
+        78,
+        307,
+        232,
+        265,
+        43
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2937,
+      "completion_tokens": 410,
+      "total_tokens": 3347,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:42+08:00"
+    },
+    {
+      "seq": 20,
+      "job": 17,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:36+08:00",
+      "requested": [
+        37,
+        126,
+        244,
+        222,
+        84,
+        241,
+        39,
+        12,
+        11,
+        302,
+        301,
+        31,
+        207,
+        309,
+        154
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 3044,
+      "completion_tokens": 442,
+      "total_tokens": 3486,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:44+08:00"
+    },
+    {
+      "seq": 21,
+      "job": 12,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:38+08:00",
+      "requested": [
+        168
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 676,
+      "completion_tokens": 38,
+      "total_tokens": 714,
+      "finish": "stop",
+      "accepted": 0,
+      "ended": "2026-12-15T17:23:41+08:00"
+    },
+    {
+      "seq": 22,
+      "job": 18,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:42+08:00",
+      "requested": [
+        197,
+        202,
+        263,
+        289,
+        54,
+        139,
+        275,
+        98,
+        36,
+        148,
+        68,
+        157,
+        174,
+        145,
+        149
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 3042,
+      "completion_tokens": 478,
+      "total_tokens": 3520,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:51+08:00"
+    },
+    {
+      "seq": 23,
+      "job": 19,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:44+08:00",
+      "requested": [
+        86,
+        107,
+        65,
+        106,
+        161,
+        64,
+        296,
+        231,
+        242,
+        250,
+        62,
+        27,
+        117,
+        319,
+        259
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2927,
+      "completion_tokens": 655,
+      "total_tokens": 3582,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:55+08:00"
+    },
+    {
+      "seq": 24,
+      "job": 15,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:44+08:00",
+      "requested": [
+        283
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 665,
+      "completion_tokens": 37,
+      "total_tokens": 702,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:23:46+08:00"
+    },
+    {
+      "seq": 25,
+      "job": 20,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:46+08:00",
+      "requested": [
+        286,
+        219,
+        167,
+        277,
+        295,
+        208,
+        329,
+        308,
+        304,
+        46,
+        23,
+        5,
+        76,
+        310,
+        237
+      ],
+      "state": "incomplete",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2946,
+      "completion_tokens": 469,
+      "total_tokens": 3415,
+      "finish": "stop",
+      "accepted": 14,
+      "ended": "2026-12-15T17:23:55+08:00"
+    },
+    {
+      "seq": 26,
+      "job": 12,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:47+08:00",
+      "requested": [
+        168
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 676,
+      "completion_tokens": 63,
+      "total_tokens": 739,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:23:51+08:00"
+    },
+    {
+      "seq": 27,
+      "job": 21,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:51+08:00",
+      "requested": [
+        59,
+        99,
+        165,
+        256,
+        94,
+        133,
+        38,
+        29,
+        28,
+        96,
+        113,
+        322,
+        88,
+        200,
+        10
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 2957,
+      "completion_tokens": 513,
+      "total_tokens": 3470,
+      "finish": "stop",
+      "accepted": 15,
+      "ended": "2026-12-15T17:23:59+08:00"
+    },
+    {
+      "seq": 28,
+      "job": 20,
+      "kind": "alignment",
+      "at": "2026-12-15T17:23:58+08:00",
+      "requested": [
+        208
+      ],
+      "state": "ok",
+      "local_numbering": true,
+      "prompt_sha256": "c71489880473510ba192d57c1b96bd67c14d4192d67d0654059c38247ba7a7a4",
+      "status": 200,
+      "prompt_tokens": 647,
+      "completion_tokens": 34,
+      "total_tokens": 681,
+      "finish": "stop",
+      "accepted": 1,
+      "ended": "2026-12-15T17:24:01+08:00"
+    }
+  ],
+  "reviews": {
+    "m12:ops-region:5": {
+      "n": 179,
+      "code": "一致",
+      "quote": "只把核心流量切到备区",
+      "reason": "要点围绕降级取舍与回切条件，契合快速恢复目标",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-book:5": {
+      "n": 317,
+      "code": "一致",
+      "quote": "保留普通用户的公平候补通道",
+      "reason": "要点与加分均围绕透明规则与公平通道，逻辑自洽",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-ops-release": {
+      "n": 240,
+      "code": "一致",
+      "quote": "验证调整后没有放过真实问题",
+      "reason": "要点聚焦本人决策与回归验证，符合深挖考察目的",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-pm-book": {
+      "n": 318,
+      "code": "一致",
+      "quote": "按登记顺序通知候补学生",
+      "reason": "要点按序通知与匹配机制符合候补场景，无冲突",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-ops-pod": {
+      "n": 156,
+      "code": "一致",
+      "quote": "确保任意时刻就绪副本不少于两个",
+      "reason": "要点符合PDB逐台排空机制，错误示例确为错误主张",
+      "fix": "",
+      "call": 1
+    },
+    "variant:m12-pm-empty": {
+      "n": 330,
+      "code": "一致",
+      "quote": "示例项目要标注清楚并支持一键移除",
+      "reason": "要点区分示例与正式内容，加分与之不矛盾",
+      "fix": "",
+      "call": 1
+    },
+    "m12:ops-pvc:2": {
+      "n": 146,
+      "code": "一致",
+      "quote": "区分卷挂载失败与容器启动失败",
+      "reason": "要点定位路径覆盖kubelet与插件，切合挂载故障排查",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-content:2": {
+      "n": 272,
+      "code": "一致",
+      "quote": "而非单一播放量计酬",
+      "reason": "要点以质量信号防刷量，加分回溯扣减方向一致",
+      "fix": "",
+      "call": 1
+    },
+    "m12:ops-pod:3": {
+      "n": 153,
+      "code": "一致",
+      "quote": "第二台的驱逐会被PDB拒绝",
+      "reason": "要点符合maxUnavailable按副本计数机制，错误示例正确",
+      "fix": "",
+      "call": 1
+    },
+    "m12:da-dict:5": {
+      "n": 95,
+      "code": "一致",
+      "quote": "标注待确认项或分批交付",
+      "reason": "要点要求本人取舍与风险控制，符合项目深挖目标",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-return:2": {
+      "n": 254,
+      "code": "一致",
+      "quote": "退款金额不得超过该行实付金额",
+      "reason": "要点校验关系与优惠券分摊逻辑正确，加分防超退一致",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-cart:2": {
+      "n": 260,
+      "code": "一致",
+      "quote": "在价格变化时明确提示用户",
+      "reason": "要点强调服务端校验与提示，符合价格透明度主题",
+      "fix": "",
+      "call": 1
+    },
+    "m12:pm-empty:1": {
+      "n": 325,
+      "code": "一致",
+      "quote": "先说明这个页面能做什么",
+      "reason": "要点先引导后示例的顺序合理，加分可验证引导效果",
+      "fix": "",
+      "call": 1
+    },
+    "m12:ops-log:2": {
+      "n": 122,
+      "code": "一致",
+      "quote": "恢复后可按位点续读",
+      "reason": "要点符合本地文件缓冲与位点续读机制，科学准确",
+      "fix": "",
+      "call": 1
+    },
+    "m12:ops-deploy:3": {
+      "n": 159,
+      "code": "一致",
+      "quote": "看失败发生在启动阶段还是运行阶段",
+      "reason": "要点时间线对比与探针参数检查切合卡住诊断",
+      "fix": "",
+      "call": 1
+    },
+    "m12:ops-pvc:3": {
+      "n": 147,
+      "code": "一致",
+      "quote": "访问模式，ReadWriteOnce",
+      "reason": "要点覆盖RWO单节点挂载限制与调度检查，错误示例确属错误主张",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-mem:3": {
+      "n": 135,
+      "code": "一致",
+      "quote": "监控采样间隔过粗",
+      "reason": "要点解释采样间隙尖峰与宿主机指标错位，切中OOM曲线平稳机制",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-post:3": {
+      "n": 225,
+      "code": "一致",
+      "quote": "拆成具体动作、负责人和完成标准",
+      "reason": "要点与加分围绕可验收跟踪，符复合盘改进跟踪考察目标",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-cost:3": {
+      "n": 213,
+      "code": "一致",
+      "quote": "提供使用数据和回收收益",
+      "reason": "要点给出数据驱动与复核周期策略，错误示例确属不当行为",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-image:5": {
+      "n": 191,
+      "code": "一致",
+      "quote": "固定摘要全量拉取",
+      "reason": "要点在一致性与资源开销间取舍，加分分层复用方向正确",
+      "fix": "",
+      "call": 3
+    },
+    "m12:da-size:4": {
+      "n": 40,
+      "code": "一致",
+      "quote": "实际有效样本量是否达到规划值",
+      "reason": "要点从样本量与方差两方面排查MDE偏差，符合统计机制",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-empty:2": {
+      "n": 326,
+      "code": "一致",
+      "quote": "示例数据要有明显标识",
+      "reason": "要点标识与数据隔离切中误认风险，错误示例确属错误",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-notice:5": {
+      "n": 287,
+      "code": "一致",
+      "quote": "撤回采用软删除并保留已读明细",
+      "reason": "要点软删除与增量同步解决统计与闪烁两难，加分一致",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-image:3": {
+      "n": 189,
+      "code": "一致",
+      "quote": "通过镜像摘要而非标签比对",
+      "reason": "摘要校验控制标签漂移符合题意，加分源头拦截合理",
+      "fix": "",
+      "call": 3
+    },
+    "m12:da-ratio:3": {
+      "n": 9,
+      "code": "一致",
+      "quote": "用总成交数除以总访客数",
+      "reason": "加权汇总口径正确，加分指出加权平均等价结果无误",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-log:4": {
+      "n": 124,
+      "code": "一致",
+      "quote": "退避重试",
+      "reason": "限流退避与死信队列防静默丢失，要点与加分方向一致",
+      "fix": "",
+      "call": 3
+    },
+    "variant:m12-da-increment": {
+      "n": 18,
+      "code": "一致",
+      "quote": "结合订单创建时间或状态变更事件",
+      "reason": "回看重抽与主键去重解决迟到更新漏单，要点正确",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-growth:3": {
+      "n": 249,
+      "code": "一致",
+      "quote": "唯一约束是否覆盖被邀请人维度",
+      "reason": "重复提交与并发竞态定位修复路径完整，加分日志还原合理",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-cost:4": {
+      "n": 214,
+      "code": "一致",
+      "quote": "标签归属与账单明细",
+      "reason": "要点从数据与规则两侧定位争议，符合分摊冲突考察目标",
+      "fix": "",
+      "call": 3
+    },
+    "m12:pm-cart:4": {
+      "n": 262,
+      "code": "一致",
+      "quote": "重新校验价格与库存",
+      "reason": "失败后重校验与分原因提示符合结算一致性要求，加分无冲突",
+      "fix": "",
+      "call": 3
+    },
+    "m12:ops-region:4": {
+      "n": 178,
+      "code": "一致",
+      "quote": "关键读走主库",
+      "reason": "加分要求复制追平与校验后放量，与切流前处理延迟的考察一致",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-multi:2": {
+      "n": 44,
+      "code": "一致",
+      "quote": "多重比较校正",
+      "reason": "要点指出挑最显著导致误报失控，符合多重检验考察目标",
+      "fix": "",
+      "call": 2
+    },
+    "variant:m12-pm-map": {
+      "n": 312,
+      "code": "一致",
+      "quote": "保守范围",
+      "reason": "加分先保守再按准时率试探与冷启动定服务范围目标一致",
+      "fix": "",
+      "call": 2
+    },
+    "m12:ops-log:5": {
+      "n": 125,
+      "code": "一致",
+      "quote": "磁盘水位和背压",
+      "reason": "要点分级缓冲加背压符合不丢与控成本的取舍考察",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-comm:4": {
+      "n": 118,
+      "code": "一致",
+      "quote": "保留必要的风险与前提",
+      "reason": "要点删中间过程留口径与风险，符合图表叙事题考察目标",
+      "fix": "",
+      "call": 2
+    },
+    "m12:ops-platform:2": {
+      "n": 230,
+      "code": "一致",
+      "quote": "回滚触发条件",
+      "reason": "要点覆盖识别依据与验证恢复，加分演练记录属应奖励行为",
+      "fix": "",
+      "call": 2
+    },
+    "variant:m12-da-units": {
+      "n": 90,
+      "code": "一致",
+      "quote": "不可简单平均",
+      "reason": "要点按批次求和与题干汇总库存一致，错误示例明确错误",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-session:1": {
+      "n": 67,
+      "code": "一致",
+      "quote": "静默阈值",
+      "reason": "要点按间隔与业务定义判断会话，加分辅助判断不冲突",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-smooth:2": {
+      "n": 56,
+      "code": "一致",
+      "quote": "移动平均",
+      "reason": "要点解释窗口平均掩盖波动并建议看原始序列，机制正确",
+      "fix": "",
+      "call": 2
+    },
+    "m12:ops-node:5": {
+      "n": 209,
+      "code": "一致",
+      "quote": "低优先级并允许被驱逐",
+      "reason": "要点优先级分级保在线服务，符合资源压力取舍考察",
+      "fix": "",
+      "call": 2
+    },
+    "m12:ops-batch:1": {
+      "n": 199,
+      "code": "一致",
+      "quote": "是否与接口争抢同一资源",
+      "reason": "要点先查资源争抢再查依赖排队，符合定位原因目标",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-relation:1": {
+      "n": 25,
+      "code": "一致",
+      "quote": "只刻画线性关联",
+      "reason": "要点指出零相关不等于无关系并建议散点图，机制正确",
+      "fix": "",
+      "call": 2
+    },
+    "m12:pm-saas:2": {
+      "n": 290,
+      "code": "一致",
+      "quote": "不会自动补加其未加入的项目",
+      "reason": "要点区分角色与资源关系，错误示例越权说法明确错误",
+      "fix": "",
+      "call": 2
+    },
+    "m12:ops-queue:4": {
+      "n": 166,
+      "code": "一致",
+      "quote": "用幂等键处理",
+      "reason": "要点确认删除加幂等保序路由，正确回答不重复不乱序目标",
+      "fix": "",
+      "call": 2
+    },
+    "m12:da-regression:4": {
+      "n": 34,
+      "code": "一致",
+      "quote": "标准误会被低估",
+      "reason": "要点自相关导致标准误低估及DW检验，符合残差诊断考察",
+      "fix": "",
+      "call": 2
+    },
+    "variant:m12-ops-deploy": {
+      "n": 162,
+      "code": "一致",
+      "quote": "就绪探针通过过早",
+      "reason": "要点抓住就绪探针过早通过的因果链，与题干报错现象对应",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-release:2": {
+      "n": 236,
+      "code": "一致",
+      "quote": "排除规则是否经过评审",
+      "reason": "要点针对排除规则与新增代码覆盖，切中绕过门禁的识别",
+      "fix": "",
+      "call": 6
+    },
+    "m12:da-null:1": {
+      "n": 1,
+      "code": "一致",
+      "quote": "分布差异",
+      "reason": "要点按分布差异与产生过程判断缺失机制，符合MCAR与MNAR区分逻辑",
+      "fix": "",
+      "call": 6
+    },
+    "m12:pm-rank:2": {
+      "n": 278,
+      "code": "一致",
+      "quote": "曝光品类熵",
+      "reason": "要点用熵识别收窄并用探索位打断，正反馈机制对应准确",
+      "fix": "",
+      "call": 6
+    },
+    "m12:da-hist:1": {
+      "n": 61,
+      "code": "一致",
+      "quote": "生效和失效时间",
+      "reason": "要点先核查维度历史再定时点关联，符合SCD时点查询原则",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-post:5": {
+      "n": 227,
+      "code": "一致",
+      "quote": "修复成本排序",
+      "reason": "要点给出量化排序与暂缓记录，符合无责复盘改进跟踪要求",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-time:2": {
+      "n": 140,
+      "code": "一致",
+      "quote": "逻辑版本号",
+      "reason": "要点强调时钟偏移下用因果与逻辑时钟定序，机制正确",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-batch:3": {
+      "n": 201,
+      "code": "一致",
+      "quote": "留出足够余量",
+      "reason": "要点按延迟目标定上限并动态调整，符合在线保护设计",
+      "fix": "",
+      "call": 6
+    },
+    "variant:m12-da-relation": {
+      "n": 30,
+      "code": "一致",
+      "quote": "先看散点形态",
+      "reason": "要点指出线性系数对U形失效并给二次项方案，切中非线性考察点",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-mem:4": {
+      "n": 136,
+      "code": "一致",
+      "quote": "匿名内存回收",
+      "reason": "要点区分缓存与匿名内存回收压力，与OOM延迟升高判断一致",
+      "fix": "",
+      "call": 6
+    },
+    "m12:da-comm:5": {
+      "n": 119,
+      "code": "一致",
+      "quote": "直接影响决策的证据",
+      "reason": "要点按决策组织主证据加附录溯源，与叙事取舍目标一致",
+      "fix": "",
+      "call": 6
+    },
+    "variant:m12-ops-pvc": {
+      "n": 150,
+      "code": "一致",
+      "quote": "卷挂载后的属主",
+      "reason": "要点用属主对照与同用户调试容器区分两侧问题，方法正确",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-batch:5": {
+      "n": 203,
+      "code": "一致",
+      "quote": "批处理进度可在窗口内",
+      "reason": "要点以在线延迟为硬约束给批处理弹性路径，取舍逻辑合理",
+      "fix": "",
+      "call": 6
+    },
+    "m12:ops-drill:2": {
+      "n": 218,
+      "code": "一致",
+      "quote": "可观察的验证信号",
+      "reason": "要点要求失效环节映射与复演验证信号，避免只改文档",
+      "fix": "",
+      "call": 6
+    },
+    "m12:da-size:5": {
+      "n": 41,
+      "code": "一致",
+      "quote": "最小提升",
+      "reason": "要点先定MDE再评估效能并给替代方案，符合样本量规划逻辑",
+      "fix": "",
+      "call": 6
+    },
+    "m12:pm-notice:3": {
+      "n": 285,
+      "code": "一致",
+      "quote": "用户首次查看时再落已读明细",
+      "reason": "加分与要点均围绕异步投递与按需落已读的统计口径",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-da-session": {
+      "n": 72,
+      "code": "一致",
+      "quote": "未登录流量仍按设备与会话标识切分",
+      "reason": "要点覆盖跨设备合并与未登录兜底，机制与考察目标一致",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ops-mem:5": {
+      "n": 137,
+      "code": "一致",
+      "quote": "用压测找出内存与延迟的拐点",
+      "reason": "要点以压测定拐点并留余量，符合取舍类考察目标",
+      "fix": "",
+      "call": 7
+    },
+    "m12:da-hist:3": {
+      "n": 63,
+      "code": "一致",
+      "quote": "确认是切换日还是录入错误",
+      "reason": "要点先查原因再约定取值口径，切合时点关联考点",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-ops-time": {
+      "n": 144,
+      "code": "一致",
+      "quote": "携带逻辑时钟或因果版本",
+      "reason": "逻辑时钟加节点序号定序符合跨机房排序考点",
+      "fix": "",
+      "call": 7
+    },
+    "m12:pm-trial:5": {
+      "n": 269,
+      "code": "一致",
+      "quote": "未完成关键动作才提醒",
+      "reason": "按行为分层触达与护栏指标符合试用期打扰取舍考点",
+      "fix": "",
+      "call": 7
+    },
+    "m12:da-ratio:1": {
+      "n": 7,
+      "code": "一致",
+      "quote": "分子不变而分母增大，比率必然下降",
+      "reason": "比率下降方向与重新计算口径均正确且切题",
+      "fix": "",
+      "call": 7
+    },
+    "m12:da-multi:3": {
+      "n": 45,
+      "code": "一致",
+      "quote": "错误发现率控制被误报结果的比例",
+      "reason": "FWER与FDR适用场景表述准确，切合多重检验考点",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-pm-rank": {
+      "n": 282,
+      "code": "一致",
+      "quote": "用热门或高置信内容兜底",
+      "reason": "冷启动兜底加动态探索比例符合多样性考点",
+      "fix": "",
+      "call": 7
+    },
+    "m12:da-multi:5": {
+      "n": 47,
+      "code": "一致",
+      "quote": "对高代价指标从严",
+      "reason": "按业务代价分层校正符合漏报误报取舍考点",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-ops-cpu": {
+      "n": 132,
+      "code": "一致",
+      "quote": "确认高load来自IO阻塞而非CPU",
+      "reason": "IO等待与D状态定位符合高load低CPU场景",
+      "fix": "",
+      "call": 7
+    },
+    "m12:pm-book:4": {
+      "n": 316,
+      "code": "一致",
+      "quote": "确认时限结束后自动释放",
+      "reason": "超时释放顺延候补符合资源流转考点",
+      "fix": "",
+      "call": 7
+    },
+    "m12:ops-rate:3": {
+      "n": 195,
+      "code": "一致",
+      "quote": "按峰值速率配合高分位耗时估算",
+      "reason": "峰值乘高分位并评估排队符合容量估算口径",
+      "fix": "",
+      "call": 7
+    },
+    "m12:pm-offline:5": {
+      "n": 305,
+      "code": "一致",
+      "quote": "按冲突影响程度分级提示",
+      "reason": "冲突分级与提交前强提示符合取舍考点",
+      "fix": "",
+      "call": 7
+    },
+    "variant:m12-pm-import": {
+      "n": 300,
+      "code": "一致",
+      "quote": "税率这类枚举字段应校验取值范围",
+      "reason": "入库前格式校验与枚举范围符合批量导入考点",
+      "fix": "",
+      "call": 7
+    },
+    "m12:pm-trial:4": {
+      "n": 268,
+      "code": "一致",
+      "quote": "区分价格敏感与未理解价值",
+      "reason": "要点要求区分两类原因，与题干判断目标一致",
+      "fix": "",
+      "call": 5
+    },
+    "m12:da-budget:1": {
+      "n": 73,
+      "code": "一致",
+      "quote": "跨设备身份未打通",
+      "reason": "要点指出误归因与末次点击扭曲，切中归因问题核心",
+      "fix": "",
+      "call": 5
+    },
+    "m12:da-migrate:3": {
+      "n": 105,
+      "code": "一致",
+      "quote": "差异容忍范围、明细一致性",
+      "reason": "验收标准与回退责任覆盖迁移对比关键环节，与题干一致",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-ops-cost": {
+      "n": 216,
+      "code": "一致",
+      "quote": "固化为定期流程",
+      "reason": "要点强调流程化与持续跟踪，符合长期机制考察目标",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-da-multi": {
+      "n": 48,
+      "code": "一致",
+      "quote": "区分，高代价指标从严",
+      "reason": "按代价分层控误报并复核，符合多重检验误报控制目标",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-log:3": {
+      "n": 123,
+      "code": "一致",
+      "quote": "未确认的批次只存在内存里",
+      "reason": "内存丢失与落盘重放机制解释正确，切合题干",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-pod:2": {
+      "n": 152,
+      "code": "一致",
+      "quote": "滚动更新删除旧Pod属自愿驱逐",
+      "reason": "驱逐被PDB阻塞及改maxUnavailable的解法与题干一致",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-pm-trial": {
+      "n": 270,
+      "code": "一致",
+      "quote": "具体冲突目标",
+      "reason": "要点考察决策依据与结果复盘，符合行为面试考察目标",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-release:1": {
+      "n": 235,
+      "code": "一致",
+      "quote": "依赖版本与并发配置",
+      "reason": "先查环境配置再查用例不稳定，与题干判断路径一致",
+      "fix": "",
+      "call": 5
+    },
+    "m12:da-comm:1": {
+      "n": 115,
+      "code": "一致",
+      "quote": "要拿结论做什么决定",
+      "reason": "先确认决策需求再定图表，切合图表叙事考察目标",
+      "fix": "",
+      "call": 5
+    },
+    "m12:pm-notice:2": {
+      "n": 284,
+      "code": "一致",
+      "quote": "以最后一条消息的时间和唯一标识",
+      "reason": "游标分页避免偏移重复漏项，机制解释正确",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-queue:2": {
+      "n": 164,
+      "code": "一致",
+      "quote": "按失败类型区分可重试",
+      "reason": "区分重试与死信并保留上下文，符合题干要求",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-run:3": {
+      "n": 171,
+      "code": "一致",
+      "quote": "基于租约的选主执行",
+      "reason": "选主加幂等键双管齐下，与消除重复执行目标一致",
+      "fix": "",
+      "call": 5
+    },
+    "variant:m12-ops-node": {
+      "n": 210,
+      "code": "一致",
+      "quote": "确认压力来源是容器用量",
+      "reason": "从驱逐事件到requests对比的定位路径切合根因分析",
+      "fix": "",
+      "call": 5
+    },
+    "m12:da-null:3": {
+      "n": 3,
+      "code": "一致",
+      "quote": "缩小了收入方差",
+      "reason": "均值填补压缩方差削弱相关的解释正确，与题干一致",
+      "fix": "",
+      "call": 5
+    },
+    "m12:ops-platform:1": {
+      "n": 229,
+      "code": "一致",
+      "quote": "交付了什么可验证的结果",
+      "reason": "要点要求个人职责与可核对指标，与考察亲历交付一致",
+      "fix": "",
+      "call": 8
+    },
+    "m12:pm-import:3": {
+      "n": 297,
+      "code": "一致",
+      "quote": "按业务原子性决定",
+      "reason": "整体回滚与否取决于订单原子性，要点机制正确",
+      "fix": "",
+      "call": 8
+    },
+    "variant:m12-pm-north": {
+      "n": 246,
+      "code": "一致",
+      "quote": "帖子被浏览互动比例与举报率",
+      "reason": "护栏针对灌水动机设计，与冲量风险对应",
+      "fix": "",
+      "call": 8
+    },
+    "m12:pm-return:5": {
+      "n": 257,
+      "code": "一致",
+      "quote": "按用户信用和退货历史分层",
+      "reason": "分层风控平衡时效与欺诈，与题干取舍目标一致",
+      "fix": "",
+      "call": 8
+    },
+    "m12:pm-book:1": {
+      "n": 313,
+      "code": "一致",
+      "quote": "可选的替代时段或下一步操作入口",
+      "reason": "要点要求解释原因并给出路，符合防困惑目标",
+      "fix": "",
+      "call": 8
+    },
+    "m12:da-spend:4": {
+      "n": 112,
+      "code": "一致",
+      "quote": "说明取舍依据",
+      "reason": "要求解释时效敏感度与成本承受，考察取舍论证",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ops-queue:1": {
+      "n": 163,
+      "code": "一致",
+      "quote": "对比入队速率与出队速率",
+      "reason": "用出入队速率与耗时区分两类根因，机制正确",
+      "fix": "",
+      "call": 8
+    },
+    "m12:da-smooth:1": {
+      "n": 55,
+      "code": "一致",
+      "quote": "滑动窗口把前几天的数据一起平均",
+      "reason": "要点准确解释移动平均滞后与平滑机制",
+      "fix": "",
+      "call": 8
+    },
+    "m12:pm-content:1": {
+      "n": 271,
+      "code": "一致",
+      "quote": "对比曝光量与点击率",
+      "reason": "用曝光点击组合区分分发与内容问题，逻辑成立",
+      "fix": "",
+      "call": 8
+    },
+    "m12:pm-north:5": {
+      "n": 245,
+      "code": "一致",
+      "quote": "护栏要同时约束退款率与履约质量",
+      "reason": "防止单量靠放宽售后虚增，与北极星护栏目标一致",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ops-cpu:2": {
+      "n": 128,
+      "code": "一致",
+      "quote": "load统计包含不可中断睡眠任务",
+      "reason": "解释load高CPU闲的IO等待机制并给出验证手段",
+      "fix": "",
+      "call": 8
+    },
+    "m12:da-session:3": {
+      "n": 69,
+      "code": "一致",
+      "quote": "会话按开始时间归属到所在自然日",
+      "reason": "归属口径明确且防止活跃天数重复计算",
+      "fix": "",
+      "call": 8
+    },
+    "m12:ops-iac:4": {
+      "n": 184,
+      "code": "一致",
+      "quote": "比对锁释放时间窗内的变更记录",
+      "reason": "通过变更记录定位重叠批次，符合影响范围判断",
+      "fix": "",
+      "call": 8
+    },
+    "m12:da-comm:2": {
+      "n": 116,
+      "code": "一致",
+      "quote": "先复述对方理解",
+      "reason": "复述对照定位歧义点，符合排查误读目标",
+      "fix": "",
+      "call": 8
+    },
+    "m12:da-units:1": {
+      "n": 85,
+      "code": "一致",
+      "quote": "缺数日不计入分母",
+      "reason": "缺数处理与覆盖率标注防止周均值误导",
+      "fix": "",
+      "call": 8
+    },
+    "variant:m12-pm-survey": {
+      "n": 324,
+      "code": "一致",
+      "quote": "提交后立即给受理回执",
+      "reason": "回执加状态流转直接回应反馈闭环的题干要求",
+      "fix": "",
+      "call": 9
+    },
+    "m12:pm-growth:5": {
+      "n": 251,
+      "code": "一致",
+      "quote": "把拉新量拆成邀请人数",
+      "reason": "拆解拉新量并设首单质量门槛切中取舍与防作弊目标",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-region:1": {
+      "n": 175,
+      "code": "一致",
+      "quote": "先确认故障范围与数据写入状态",
+      "reason": "先判断写入状态再切换符合数据一致性优先的容灾原则",
+      "fix": "",
+      "call": 9
+    },
+    "m12:da-sample:2": {
+      "n": 20,
+      "code": "一致",
+      "quote": "属于抽样框过覆盖",
+      "reason": "过覆盖与无回答偏差的判断符合抽样框误差定义",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-run:1": {
+      "n": 169,
+      "code": "一致",
+      "quote": "在跑时跳过或排队本次调度",
+      "reason": "跳过或排队并防堆积是错过调度的标准处理",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-iac:3": {
+      "n": 183,
+      "code": "一致",
+      "quote": "把手工变更纳入同一锁与审计通道",
+      "reason": "统一锁与审计通道能识别绕过行为符合题意",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-cost:2": {
+      "n": 212,
+      "code": "一致",
+      "quote": "结合监控指标与业务方确认",
+      "reason": "监控加业务确认再灰度下线符合闲置识别的正确流程",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-iac:5": {
+      "n": 185,
+      "code": "一致",
+      "quote": "批次大小以可回滚单元为上限",
+      "reason": "按影响域定锁粒度并以回滚单元限批次切中考点",
+      "fix": "",
+      "call": 9
+    },
+    "m12:pm-map:5": {
+      "n": 311,
+      "code": "一致",
+      "quote": "按距离分段评估转化与超时率",
+      "reason": "分段评估权衡转化与履约符合题干的取舍要求",
+      "fix": "",
+      "call": 9
+    },
+    "m12:da-null:2": {
+      "n": 2,
+      "code": "一致",
+      "quote": "确认缺失是否与年龄本身相关",
+      "reason": "审查缺失机制与删除影响正是删行前必要确认",
+      "fix": "",
+      "call": 9
+    },
+    "m12:pm-rank:5": {
+      "n": 281,
+      "code": "一致",
+      "quote": "找出损失可控且多样性达标的区间",
+      "reason": "分层实验兼顾多样性与点击率符合权衡目标",
+      "fix": "",
+      "call": 9
+    },
+    "m12:pm-content:4": {
+      "n": 274,
+      "code": "一致",
+      "quote": "针对缺口设置定向激励",
+      "reason": "定向加阶梯激励针对供给不足符合题干要求",
+      "fix": "",
+      "call": 9
+    },
+    "m12:da-did:2": {
+      "n": 50,
+      "code": "一致",
+      "quote": "需加入两者交互项",
+      "reason": "交互项为DID净效应的要点符合计量原理",
+      "fix": "",
+      "call": 9
+    },
+    "m12:ops-region:3": {
+      "n": 177,
+      "code": "一致",
+      "quote": "限制重试与并发",
+      "reason": "熔断与限重试防止抖动放大符合防雪崩目标",
+      "fix": "",
+      "call": 9
+    },
+    "m12:pm-growth:2": {
+      "n": 248,
+      "code": "一致",
+      "quote": "格式校验和业务校验分开处理",
+      "reason": "两类校验分层与错误码区分均切合接口设计考察目标",
+      "fix": "",
+      "call": 12
+    },
+    "m12:da-sample:3": {
+      "n": 21,
+      "code": "一致",
+      "quote": "电话簿漏掉了大量只用手机",
+      "reason": "覆盖偏差方向与补救手段符合抽样框偏差考点",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-time:5": {
+      "n": 143,
+      "code": "一致",
+      "quote": "时间戳与逻辑序号冲突",
+      "reason": "粗筛与精排取舍符合分布式因果排序机制",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-rate:2": {
+      "n": 194,
+      "code": "一致",
+      "quote": "吞吐几乎不变但延迟翻倍",
+      "reason": "饱和点判断与曲线定位压测拐点机制正确",
+      "fix": "",
+      "call": 12
+    },
+    "m12:pm-rank:3": {
+      "n": 279,
+      "code": "一致",
+      "quote": "同类内容又大量出现",
+      "reason": "负反馈链路失效各层排查要点与题干一致",
+      "fix": "",
+      "call": 12
+    },
+    "m12:pm-survey:3": {
+      "n": 321,
+      "code": "一致",
+      "quote": "石沉大海",
+      "reason": "状态回执与结果反馈闭环要点符合考察目标",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-cpu:1": {
+      "n": 127,
+      "code": "一致",
+      "quote": "nr_throttled和throttled_usec",
+      "reason": "cgroup限流指标判断机制与容器延迟抖动一致",
+      "fix": "",
+      "call": 12
+    },
+    "m12:da-null:4": {
+      "n": 4,
+      "code": "一致",
+      "quote": "统一填成零",
+      "reason": "零填补抹掉缺失信号的解释与误报机制吻合",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-post:1": {
+      "n": 223,
+      "code": "一致",
+      "quote": "只谈事实而不追责",
+      "reason": "时间线还原与不记名约定符合无责复盘目标",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-platform:5": {
+      "n": 233,
+      "code": "一致",
+      "quote": "功能开放速度与操作安全",
+      "reason": "取舍说明加灰度限额控险要点符合权衡考点",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-cpu:4": {
+      "n": 130,
+      "code": "一致",
+      "quote": "限流、吞吐和成本之间",
+      "reason": "尾延迟评估与方案权衡切合CPU限流取舍主题",
+      "fix": "",
+      "call": 12
+    },
+    "m12:da-spend:2": {
+      "n": 110,
+      "code": "一致",
+      "quote": "数据量变化带来的假象",
+      "reason": "固定输入与基线对比正是排除假象的核心机制",
+      "fix": "",
+      "call": 12
+    },
+    "variant:m12-ops-image": {
+      "n": 192,
+      "code": "一致",
+      "quote": "镜像标签写成 latest",
+      "reason": "不可变标签与摘要校验符合镜像一致性改造目标",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-drill:4": {
+      "n": 220,
+      "code": "一致",
+      "quote": "继续还是中止演练",
+      "reason": "中止条件与现场复盘要点符合应急演练考察",
+      "fix": "",
+      "call": 12
+    },
+    "m12:ops-cost:1": {
+      "n": 211,
+      "code": "一致",
+      "quote": "按团队或业务线归集",
+      "reason": "标签归集与共用资源处理要点切合成本分摊目标",
+      "fix": "",
+      "call": 12
+    },
+    "m12:da-smooth:4": {
+      "n": 58,
+      "code": "一致",
+      "quote": "7日窗口大致覆盖",
+      "reason": "要点围绕窗口对齐与周内季节性残留，符合移动平均考察目标",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-did:4": {
+      "n": 52,
+      "code": "一致",
+      "quote": "产生负权重问题",
+      "reason": "要点准确刻画交错DID中已处理组作对照导致负权重的机制",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ops-iac:1": {
+      "n": 181,
+      "code": "一致",
+      "quote": "带过期时间的外部锁",
+      "reason": "锁串行化、续期与持有校验构成完整的并发防冲突机制",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-units:5": {
+      "n": 89,
+      "code": "一致",
+      "quote": "标注粒度差异",
+      "reason": "要点围绕日粒度与成本冲突的折中并说明精度损失，切合题意",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-rfm:1": {
+      "n": 79,
+      "code": "一致",
+      "quote": "一次性大额客户误判",
+      "reason": "要点指出单维金额忽视频次近度，符合分群合理性考察",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ops-image:2": {
+      "n": 188,
+      "code": "一致",
+      "quote": "标签只是可变指针",
+      "reason": "要点解释标签重推与节点缓存导致摘要不一致，机制正确",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-budget:5": {
+      "n": 77,
+      "code": "一致",
+      "quote": "单位预算的增量收益",
+      "reason": "要点以增量与单位预算效率为分配依据，符合归因与增量主题",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-budget:3": {
+      "n": 75,
+      "code": "一致",
+      "quote": "期望一致，差异可归因",
+      "reason": "随机对照排除广告的增量识别逻辑表述准确完整",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-regression:3": {
+      "n": 33,
+      "code": "一致",
+      "quote": "Cook距离等影响度量",
+      "reason": "要点区分影响度量与残差大小并要求敏感性分析，方法正确",
+      "fix": "",
+      "call": 10
+    },
+    "variant:m12-da-size": {
+      "n": 42,
+      "code": "一致",
+      "quote": "最小提升幅度",
+      "reason": "要点按样本量估算MDE再对照业务需求，符合功效规划目标",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ops-rate:4": {
+      "n": 196,
+      "code": "一致",
+      "quote": "速率限制与排队",
+      "reason": "要点在调用侧限速并快速失败降级，符合下游限流场景",
+      "fix": "",
+      "call": 10
+    },
+    "m12:pm-rank:4": {
+      "n": 280,
+      "code": "一致",
+      "quote": "排除口径造成的假象",
+      "reason": "要点同时考察实验取舍与指标口径，覆盖题干两问",
+      "fix": "",
+      "call": 10
+    },
+    "m12:ops-release:5": {
+      "n": 239,
+      "code": "一致",
+      "quote": "降级为观察项",
+      "reason": "要点区分硬性门禁与可降级项并要求风险记录，方案可执行",
+      "fix": "",
+      "call": 10
+    },
+    "m12:da-rfm:3": {
+      "n": 81,
+      "code": "一致",
+      "quote": "外部指标检验各档差异",
+      "reason": "要点用外部效标与边界稳定性评判规则可靠性，逻辑正确",
+      "fix": "",
+      "call": 10
+    },
+    "variant:m12-da-smooth": {
+      "n": 60,
+      "code": "一致",
+      "quote": "恢复偏慢的假象",
+      "reason": "要点指出零值窗口效应并建议剔除停业日，符合题意",
+      "fix": "",
+      "call": 10
+    },
+    "variant:m12-pm-content": {
+      "n": 276,
+      "code": "一致",
+      "quote": "低门槛的首次成功体验",
+      "reason": "要点与加分均围绕新手激励介入点和持续创作机制，与题干考察一致",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ops-post:2": {
+      "n": 224,
+      "code": "一致",
+      "quote": "把已确认事实与推测分开标注",
+      "reason": "根因不可复现时区分事实与假设并补证据，符合无责复盘要求",
+      "fix": "",
+      "call": 11
+    },
+    "m12:pm-book:3": {
+      "n": 315,
+      "code": "一致",
+      "quote": "超时未确认则顺延给下一位",
+      "reason": "候补通知的排序与确认时限机制切合释放名额的分配问题",
+      "fix": "",
+      "call": 11
+    },
+    "m12:da-ratio:2": {
+      "n": 8,
+      "code": "一致",
+      "quote": "两天成交总数除以两天访客总数",
+      "reason": "比率聚合需加权，要点与加分均正确且错误示例明确错误",
+      "fix": "",
+      "call": 11
+    },
+    "m12:da-did:3": {
+      "n": 51,
+      "code": "一致",
+      "quote": "不能仅凭不显著就认定平行趋势成立",
+      "reason": "不显著不等于平行趋势成立，要点与安慰剂检验符合DID检验逻辑",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ops-image:1": {
+      "n": 187,
+      "code": "一致",
+      "quote": "imagePullSecrets 是否指向存在且含正确凭据",
+      "reason": "先查凭据与命名空间再查网络证书，排查顺序符合拉取失败定位",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ops-cpu:5": {
+      "n": 131,
+      "code": "一致",
+      "quote": "用压测或灰度验证不同配额",
+      "reason": "在延迟与成本间权衡并验证限流策略，要点与加分方向正确",
+      "fix": "",
+      "call": 11
+    },
+    "variant:m12-ops-post": {
+      "n": 228,
+      "code": "一致",
+      "quote": "及时用新证据重新评估措施",
+      "reason": "措施中途转向需重新评估并同步跟踪，符合复盘改进闭环",
+      "fix": "",
+      "call": 11
+    },
+    "m12:pm-content:3": {
+      "n": 273,
+      "code": "一致",
+      "quote": "有效观看、留存与付费转化",
+      "reason": "以消费侧价值衡量腰部供给贡献，避免按人数均分的误判",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ops-image:4": {
+      "n": 190,
+      "code": "一致",
+      "quote": "固定摘要、预热常用镜像和预留磁盘空间",
+      "reason": "针对镜像驱逐抖动的评估与缓解手段均正确且贴合题干",
+      "fix": "",
+      "call": 11
+    },
+    "m12:ops-post:4": {
+      "n": 226,
+      "code": "一致",
+      "quote": "用故障场景回放或演练验证",
+      "reason": "以回放演练和监控验证措施有效性，切合风险消除确认目标",
+      "fix": "",
+      "call": 11
+    },
+    "m12:da-rfm:5": {
+      "n": 83,
+      "code": "一致",
+      "quote": "用稳定性检验评估不同档数",
+      "reason": "分层粒度服务运营动作并检验稳定性，正确处理精细与稳定矛盾",
+      "fix": "",
+      "call": 11
+    },
+    "m12:da-smooth:3": {
+      "n": 57,
+      "code": "一致",
+      "quote": "拐点位置和幅度被扭曲",
+      "reason": "7日均值平滑掩盖促销峰值与回落，要点准确描述窗口混合问题",
+      "fix": "",
+      "call": 11
+    },
+    "m12:pm-trial:3": {
+      "n": 267,
+      "code": "一致",
+      "quote": "找出流失最集中的环节",
+      "reason": "按路径拆解转化并用访谈定位卡点，符合试用期漏斗诊断",
+      "fix": "",
+      "call": 11
+    },
+    "variant:m12-ops-rate": {
+      "n": 198,
+      "code": "一致",
+      "quote": "约需三百二十个并发处理能力",
+      "reason": "峰值1600乘0.2秒得320并发，计算与上调说明均正确",
+      "fix": "",
+      "call": 11
+    },
+    "m12:da-increment:2": {
+      "n": 14,
+      "code": "一致",
+      "quote": "导致下游统计口径重复计数",
+      "reason": "要点指出多分区重复及去重方案，与增量抽取考点吻合",
+      "fix": "",
+      "call": 15
+    },
+    "m12:ops-drill:5": {
+      "n": 221,
+      "code": "一致",
+      "quote": "覆盖关键判断路径",
+      "reason": "隔离环境注入与授权回滚符合演练风险取舍考察目标",
+      "fix": "",
+      "call": 13
+    },
+    "m12:da-spend:3": {
+      "n": 111,
+      "code": "一致",
+      "quote": "交代上线前的验证方式",
+      "reason": "验证与下游影响评估切合改动风险权衡的核心要点",
+      "fix": "",
+      "call": 13
+    },
+    "variant:m12-pm-saas": {
+      "n": 294,
+      "code": "一致",
+      "quote": "评论和编辑分开控制",
+      "reason": "编辑评审权限分离与加分验证行为均与题干一致",
+      "fix": "",
+      "call": 13
+    },
+    "m12:da-migrate:2": {
+      "n": 104,
+      "code": "一致",
+      "quote": "分别替换数据源和计算逻辑",
+      "reason": "控制变量定位差异来源符合口径对比归因目标",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-offline:3": {
+      "n": 303,
+      "code": "一致",
+      "quote": "区分已保存本地与已同步",
+      "reason": "双状态提示与按序重试切合防误保存的考察点",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-book:2": {
+      "n": 314,
+      "code": "一致",
+      "quote": "资源、目标时段、提交顺序",
+      "reason": "候补记录要素与兑现规则覆盖通知正确性要求",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-trial:2": {
+      "n": 266,
+      "code": "一致",
+      "quote": "对应他上次未完成的关键动作",
+      "reason": "基于原因区分话术与对照验证符合召回考察",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-saas:5": {
+      "n": 293,
+      "code": "一致",
+      "quote": "有期限的授权实现并可追溯",
+      "reason": "临时授权到期回收符合可见性与协作的取舍目标",
+      "fix": "",
+      "call": 13
+    },
+    "m12:da-insight:4": {
+      "n": 100,
+      "code": "一致",
+      "quote": "责任方、触发条件和可执行动作",
+      "reason": "动作拆解与先行指标切合结论落地推动考察",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-saas:4": {
+      "n": 292,
+      "code": "一致",
+      "quote": "权限按项目上下文分别判定",
+      "reason": "按项目隔离计算权限与加分验证均科学一致",
+      "fix": "",
+      "call": 13
+    },
+    "m12:ops-pod:1": {
+      "n": 151,
+      "code": "一致",
+      "quote": "非自愿驱逐不受PDB保护",
+      "reason": "PDB仅约束自愿驱逐的要点与dry-run加分一致",
+      "fix": "",
+      "call": 13
+    },
+    "m12:da-relation:2": {
+      "n": 26,
+      "code": "一致",
+      "quote": "皮尔逊系数会低估",
+      "reason": "非线性识别与二次项建模切合倒U形考察目标",
+      "fix": "",
+      "call": 13
+    },
+    "m12:ops-cpu:3": {
+      "n": 129,
+      "code": "一致",
+      "quote": "限流是否集中在固定周期边界",
+      "reason": "区分流量突发与配额周期符合限流归因考察",
+      "fix": "",
+      "call": 13
+    },
+    "m12:pm-growth:1": {
+      "n": 247,
+      "code": "一致",
+      "quote": "格式与大小写、有效期",
+      "reason": "先查格式与服务端校验逻辑符合排查顺序",
+      "fix": "",
+      "call": 13
+    },
+    "m12:da-insight:5": {
+      "n": 101,
+      "code": "一致",
+      "quote": "可回退的方案来降低取舍风险",
+      "reason": "短长期权衡与对照验证加分相互一致无冲突",
+      "fix": "",
+      "call": 13
+    },
+    "m12:ops-node:2": {
+      "n": 206,
+      "code": "一致",
+      "quote": "节点压力驱逐会在事件中记录原因",
+      "reason": "要点按事件原因与Pod状态区分驱逐和调度失败，符合排查机制",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-insight:1": {
+      "n": 97,
+      "code": "一致",
+      "quote": "说明结论与业务动作之间的因果链路",
+      "reason": "要点要求因果链与推动过程，切合行为面试考察目标",
+      "fix": "",
+      "call": 16
+    },
+    "m12:ops-release:4": {
+      "n": 238,
+      "code": "一致",
+      "quote": "回滚失败要有明确升级路径",
+      "reason": "要点覆盖触发条件与人工兜底两问，与题干要求一致",
+      "fix": "",
+      "call": 16
+    },
+    "m12:ops-iac:2": {
+      "n": 182,
+      "code": "一致",
+      "quote": "后一步启动前校验前置步骤成功状态",
+      "reason": "要点以依赖建模和执行记录保证顺序，符合题意",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-session:5": {
+      "n": 71,
+      "code": "一致",
+      "quote": "用分位数观察多数自然中断的间隔",
+      "reason": "要点用分布分位与多指标权衡阈值，切合权衡目标",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-increment:1": {
+      "n": 13,
+      "code": "一致",
+      "quote": "这些迟到记录已落在上次已抽取区间内",
+      "reason": "要点正确指出时间戳增量会漏迟到记录并给出回看窗口",
+      "fix": "",
+      "call": 16
+    },
+    "m12:pm-empty:4": {
+      "n": 328,
+      "code": "一致",
+      "quote": "明确示例数据的唯一来源",
+      "reason": "要点以唯一来源和状态区分解决一致性问题，符合题意",
+      "fix": "",
+      "call": 16
+    },
+    "m12:ops-pod:5": {
+      "n": 155,
+      "code": "一致",
+      "quote": "与业务协商可接受的中断上限",
+      "reason": "要点按冗余评估加PDB分批推进，回应取舍与零中断要求",
+      "fix": "",
+      "call": 16
+    },
+    "m12:pm-saas:3": {
+      "n": 291,
+      "code": "一致",
+      "quote": "先区分个人私有资源与团队共享资源",
+      "reason": "要点按私有与共享判定移交范围，切合离职交接场景",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-dict:1": {
+      "n": 91,
+      "code": "一致",
+      "quote": "指标字典的维护责任如何转移",
+      "reason": "要点要求责任转移与本人改动，与题干三问对应",
+      "fix": "",
+      "call": 16
+    },
+    "variant:m12-pm-return": {
+      "n": 258,
+      "code": "一致",
+      "quote": "以退货单号和商品行做幂等键",
+      "reason": "要点用幂等键与数量校验防重复入库，符合题意",
+      "fix": "",
+      "call": 16
+    },
+    "variant:m12-pm-offline": {
+      "n": 306,
+      "code": "一致",
+      "quote": "草稿写入本地存储",
+      "reason": "要点以本地存储和恢复校验保证不丢数据，切合设计目标",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-budget:2": {
+      "n": 74,
+      "code": "一致",
+      "quote": "渠道只是搭了便车",
+      "reason": "要点区分自然转化与增量并要求反事实估计，逻辑正确",
+      "fix": "",
+      "call": 16
+    },
+    "m12:da-regression:5": {
+      "n": 35,
+      "code": "一致",
+      "quote": "需先明确业务更看重解释还是预测",
+      "reason": "要点按业务目标权衡可解释性与拟合度，符合题意",
+      "fix": "",
+      "call": 16
+    },
+    "m12:pm-survey:2": {
+      "n": 320,
+      "code": "一致",
+      "quote": "结合用户是否留下可联系信息",
+      "reason": "要点按分档与信息完整度分诊低分反馈，切合跟进判断目标",
+      "fix": "",
+      "call": 16
+    },
+    "variant:m12-pm-growth": {
+      "n": 252,
+      "code": "一致",
+      "quote": "首条内容用户的后续留存",
+      "reason": "要点以留存验证门槛筛客质量，加分分层归因不与要点冲突",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-session:4": {
+      "n": 70,
+      "code": "一致",
+      "quote": "外部来源变化才切分",
+      "reason": "要点按业务口径区分内外来源，加分日志交叉验证方向正确",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-rfm:4": {
+      "n": 82,
+      "code": "一致",
+      "quote": "设缓冲带或连续多期确认",
+      "reason": "区分边界抖动与真实迁移的处理机制与题目目标一致",
+      "fix": "",
+      "call": 14
+    },
+    "variant:m12-da-migrate": {
+      "n": 108,
+      "code": "一致",
+      "quote": "逐条比对，定位差异",
+      "reason": "按环节与原因拆解差异，加分留痕复核均合理",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-sample:4": {
+      "n": 22,
+      "code": "一致",
+      "quote": "可观测特征上的无回答差异",
+      "reason": "要点准确说明加权无法修正不可观测选择性偏差",
+      "fix": "",
+      "call": 14
+    },
+    "m12:pm-cart:3": {
+      "n": 261,
+      "code": "一致",
+      "quote": "展示优惠来源与金额",
+      "reason": "分摊可解释且订单商品两级展示符合透明度要求",
+      "fix": "",
+      "call": 14
+    },
+    "m12:ops-deploy:4": {
+      "n": 160,
+      "code": "一致",
+      "quote": "preStop钩子或优雅退出超时",
+      "reason": "定位卡终态原因再决定收尾方式，顺序正确",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-sample:1": {
+      "n": 19,
+      "code": "一致",
+      "quote": "框覆盖偏差",
+      "reason": "正确识别抽样框与目标总体不匹配的系统性偏差",
+      "fix": "",
+      "call": 14
+    },
+    "m12:ops-rate:1": {
+      "n": 193,
+      "code": "一致",
+      "quote": "约得一百个并发在处理",
+      "reason": "利特尔法则2000乘0.05秒得100并发，要点计算正确",
+      "fix": "",
+      "call": 14
+    },
+    "m12:ops-log:1": {
+      "n": 121,
+      "code": "一致",
+      "quote": "字段漂移导致解析失败",
+      "reason": "固定schema防漂移与类型冲突的解释切中采集机制",
+      "fix": "",
+      "call": 14
+    },
+    "m12:pm-import:5": {
+      "n": 299,
+      "code": "一致",
+      "quote": "分批校验入库，单批失败只回滚该批",
+      "reason": "分批策略兼顾速度与可控，加分作业定位合理",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-dict:2": {
+      "n": 92,
+      "code": "一致",
+      "quote": "定义歧义、取数逻辑差异",
+      "reason": "经历题按发现与根因分类评估，错误示例确为不当归因",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-regression:2": {
+      "n": 32,
+      "code": "一致",
+      "quote": "稳健标准误或对因变量做对数变换",
+      "reason": "异方差影响推断而非无偏性，处理方法与诊断加分均正确",
+      "fix": "",
+      "call": 14
+    },
+    "m12:pm-survey:5": {
+      "n": 323,
+      "code": "一致",
+      "quote": "最小样本与关键问题",
+      "reason": "以最小可信样本加不确定性标注平衡速度与可信，逻辑一致",
+      "fix": "",
+      "call": 14
+    },
+    "m12:da-migrate:1": {
+      "n": 103,
+      "code": "一致",
+      "quote": "先按业务对象与指标定义对齐",
+      "reason": "要点围绕口径对齐与抽样核对，符合迁移对比考察目标",
+      "fix": "",
+      "call": 17
+    },
+    "m12:da-rfm:2": {
+      "n": 80,
+      "code": "一致",
+      "quote": "分档边界或分位点设置不合理",
+      "reason": "要点与加分均指向分层偏斜诊断与重定界，机制一致",
+      "fix": "",
+      "call": 17
+    },
+    "m12:ops-time:3": {
+      "n": 141,
+      "code": "一致",
+      "quote": "排序键用逻辑时钟或单调序号",
+      "reason": "逻辑时钟排序与接收端超时判定切合时钟偏移治理目标",
+      "fix": "",
+      "call": 17
+    },
+    "m12:da-did:5": {
+      "n": 53,
+      "code": "一致",
+      "quote": "宽置信区间意味着检验力不足",
+      "reason": "要点如实报告不确定性，与平行趋势检验考察一致",
+      "fix": "",
+      "call": 17
+    },
+    "m12:ops-run:4": {
+      "n": 172,
+      "code": "一致",
+      "quote": "超限时按策略跳过或仅保留最新",
+      "reason": "并发上限与跳过策略匹配错峰调度考察目标",
+      "fix": "",
+      "call": 17
+    },
+    "m12:da-units:3": {
+      "n": 87,
+      "code": "一致",
+      "quote": "两端快照抵消",
+      "reason": "端点法掩盖月内波动的诊断与半可加指标主题一致",
+      "fix": "",
+      "call": 17
+    },
+    "m12:da-dict:3": {
+      "n": 93,
+      "code": "一致",
+      "quote": "拆成计算口径、维度、过滤条件",
+      "reason": "口头诉求转书面定义流程切合指标治理考察目标",
+      "fix": "",
+      "call": 17
+    },
+    "m12:ops-time:4": {
+      "n": 142,
+      "code": "一致",
+      "quote": "回放顺序由事务编号或逻辑时钟决定",
+      "reason": "因果序由编号保证，符合跨节点回放排序主题",
+      "fix": "",
+      "call": 17
+    },
+    "m12:pm-return:1": {
+      "n": 253,
+      "code": "一致",
+      "quote": "库存以是否实收为界",
+      "reason": "实收后回补库存与退款状态流转切合逆向流程主题",
+      "fix": "",
+      "call": 17
+    },
+    "m12:ops-cost:5": {
+      "n": 215,
+      "code": "一致",
+      "quote": "优先保障核心业务可用性",
+      "reason": "稳定性优先加折中回收的要点与云成本治理目标一致",
+      "fix": "",
+      "call": 17
+    },
+    "variant:m12-ops-region": {
+      "n": 180,
+      "code": "一致",
+      "quote": "确认备区数据一致后再恢复",
+      "reason": "隔离故障区后验证一致性再恢复，切合容灾切换考察",
+      "fix": "",
+      "call": 17
+    },
+    "m12:pm-import:4": {
+      "n": 298,
+      "code": "一致",
+      "quote": "用业务唯一键做幂等判断",
+      "reason": "幂等去重加结果分类展示符合重复导入考察目标",
+      "fix": "",
+      "call": 17
+    },
+    "m12:pm-return:3": {
+      "n": 255,
+      "code": "一致",
+      "quote": "签收与退款操作加互斥校验",
+      "reason": "物流校验加互斥机制与仅退款冲突避免主题一致",
+      "fix": "",
+      "call": 17
+    },
+    "m12:pm-empty:3": {
+      "n": 327,
+      "code": "一致",
+      "quote": "少量可编辑模板",
+      "reason": "贴近场景模板加占位提示切合示例数据改进目标",
+      "fix": "",
+      "call": 17
+    },
+    "variant:m12-da-insight": {
+      "n": 102,
+      "code": "一致",
+      "quote": "争取小范围试点并设定验证指标",
+      "reason": "试点验证加对照回退符合推动业务改变考察目标",
+      "fix": "",
+      "call": 17
+    },
+    "variant:m12-pm-notice": {
+      "n": 288,
+      "code": "一致",
+      "quote": "提醒以工单与处理人为维度去重",
+      "reason": "按人维度去重正确解决多人重复与漏提醒问题",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-da-comm": {
+      "n": 120,
+      "code": "一致",
+      "quote": "标题写成结论句",
+      "reason": "要点聚焦图表自解释，加分验证方法与之相符",
+      "fix": "",
+      "call": 18
+    },
+    "m12:da-increment:3": {
+      "n": 15,
+      "code": "一致",
+      "quote": "比对抽取输出与目标表主键数量",
+      "reason": "通过主键对比定位重复产生环节，机制切题",
+      "fix": "",
+      "call": 18
+    },
+    "m12:ops-mem:2": {
+      "n": 134,
+      "code": "一致",
+      "quote": "非堆占用叠加后可能超出容器上限",
+      "reason": "堆外与元空间叠加解释OOM，科学且不误伤等价答案",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-pm-cart": {
+      "n": 264,
+      "code": "一致",
+      "quote": "讲清当时如何定位差异来源",
+      "reason": "考察亲历项目定位与决策，要点为行为面试合理必答",
+      "fix": "",
+      "call": 18
+    },
+    "m12:ops-drill:1": {
+      "n": 217,
+      "code": "一致",
+      "quote": "不提前公开具体故障点",
+      "reason": "隐藏故障点才能练判断处置，要点与目标一致",
+      "fix": "",
+      "call": 18
+    },
+    "m12:ops-run:5": {
+      "n": 173,
+      "code": "一致",
+      "quote": "补跑需限速或分批执行",
+      "reason": "限速分批平衡完整性与稳定性，机制正确",
+      "fix": "",
+      "call": 18
+    },
+    "m12:ops-region:2": {
+      "n": 176,
+      "code": "一致",
+      "quote": "检查备区实例健康检查",
+      "reason": "先查健康与连接池符合切流后超时排查逻辑",
+      "fix": "",
+      "call": 18
+    },
+    "m12:ops-run:2": {
+      "n": 170,
+      "code": "一致",
+      "quote": "持久化待执行记录并支持补偿触发",
+      "reason": "补偿机制防调度丢失，要点与加分一致",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-ops-platform": {
+      "n": 234,
+      "code": "一致",
+      "quote": "改动前后的对比依据",
+      "reason": "要求对比依据与未覆盖场景，评估维度合理",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-da-spend": {
+      "n": 114,
+      "code": "一致",
+      "quote": "如何验证收益",
+      "reason": "验证命中率和耗时变化切合成本优化考察目标",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-ops-batch": {
+      "n": 204,
+      "code": "一致",
+      "quote": "确认争抢的资源类型",
+      "reason": "先定位争抢资源再隔离验证，排查路径正确",
+      "fix": "",
+      "call": 18
+    },
+    "m12:da-increment:5": {
+      "n": 17,
+      "code": "一致",
+      "quote": "结合迟到分布确定可接受的漏数风险",
+      "reason": "按迟到分布权衡窗口长度，要点科学无遗漏",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-ops-iac": {
+      "n": 186,
+      "code": "一致",
+      "quote": "两者共用同一实例级锁",
+      "reason": "实例锁互斥解决并发操作冲突，加分一致",
+      "fix": "",
+      "call": 18
+    },
+    "variant:m12-da-hist": {
+      "n": 66,
+      "code": "一致",
+      "quote": "负责人生效区间",
+      "reason": "区间维度按审批时间关联正是时点历史设计核心机制",
+      "fix": "",
+      "call": 19
+    },
+    "m12:ops-node:1": {
+      "n": 205,
+      "code": "一致",
+      "quote": "节点可分配资源不足",
+      "reason": "按节点整体压力而非容器超限判断符合kubelet驱逐机制",
+      "fix": "",
+      "call": 19
+    },
+    "m12:pm-north:3": {
+      "n": 243,
+      "code": "一致",
+      "quote": "把试用人数和付费转化分开统计",
+      "reason": "区分试用与真实付费直接对应冲量污染北极星的识别",
+      "fix": "",
+      "call": 19
+    },
+    "m12:da-did:1": {
+      "n": 49,
+      "code": "一致",
+      "quote": "政策前两城市销量走势",
+      "reason": "平行趋势检验是双重差分对照组设计的科学前提",
+      "fix": "",
+      "call": 19
+    },
+    "variant:m12-da-sample": {
+      "n": 24,
+      "code": "一致",
+      "quote": "只覆盖到店购书者",
+      "reason": "覆盖不足与自选择偏差准确刻画抽样框隐患",
+      "fix": "",
+      "call": 19
+    },
+    "m12:da-increment:4": {
+      "n": 16,
+      "code": "一致",
+      "quote": "对比源表按业务时间统计",
+      "reason": "源表与报表总量对比是验证迟到缺口的直接方法",
+      "fix": "",
+      "call": 19
+    },
+    "m12:ops-deploy:2": {
+      "n": 158,
+      "code": "一致",
+      "quote": "两者同时为零",
+      "reason": "maxUnavailable与maxSurge同时为零必然阻塞滚动更新",
+      "fix": "",
+      "call": 19
+    },
+    "variant:m12-ops-mem": {
+      "n": 138,
+      "code": "一致",
+      "quote": "结合退出时的OOM记录",
+      "reason": "内存曲线与OOM证据定位符合泄漏排查机制",
+      "fix": "",
+      "call": 19
+    },
+    "variant:m12-da-null": {
+      "n": 6,
+      "code": "一致",
+      "quote": "是否与门店或时间相关",
+      "reason": "先判缺失机制再匹配补全符合缺失值处理原则",
+      "fix": "",
+      "call": 19
+    },
+    "m12:da-spend:1": {
+      "n": 109,
+      "code": "一致",
+      "quote": "查看执行计划",
+      "reason": "先定位瓶颈环节再谈优化符合成本排查路径",
+      "fix": "",
+      "call": 19
+    },
+    "variant:m12-da-budget": {
+      "n": 78,
+      "code": "一致",
+      "quote": "随机选一部分会员不发券",
+      "reason": "随机对照设计是评估券增量收益的正确机制",
+      "fix": "",
+      "call": 19
+    },
+    "m12:pm-map:1": {
+      "n": 307,
+      "code": "一致",
+      "quote": "实际距离与可配送上限",
+      "reason": "按实际距离与上限比较并确认定位符合判断逻辑",
+      "fix": "",
+      "call": 19
+    },
+    "m12:ops-platform:4": {
+      "n": 232,
+      "code": "一致",
+      "quote": "反馈包含哪些关键信息",
+      "reason": "考察反馈设计与误操作减少证据，与岗位深挖目标一致",
+      "fix": "",
+      "call": 19
+    },
+    "m12:pm-trial:1": {
+      "n": 265,
+      "code": "一致",
+      "quote": "可立刻完成的最小动作",
+      "reason": "核心价值加最小行动是引导页降低门槛的正确做法",
+      "fix": "",
+      "call": 19
+    },
+    "m12:da-multi:1": {
+      "n": 43,
+      "code": "一致",
+      "quote": "至少一次误报的概率",
+      "reason": "多次检验累积族错误率是误报升高的核心机制",
+      "fix": "",
+      "call": 19
+    },
+    "m12:da-size:1": {
+      "n": 37,
+      "code": "一致",
+      "quote": "最小可检测效应取决于显著性水平",
+      "reason": "MDE由α、功效、样本量与方差共同决定，要点与加分均科学",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-ops-log": {
+      "n": 126,
+      "code": "一致",
+      "quote": "先确认队列是否只在内存",
+      "reason": "断电丢数据根因是未落盘，改进方向与验证加分均正确",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-north:4": {
+      "n": 244,
+      "code": "一致",
+      "quote": "护栏应覆盖用户主动行为",
+      "reason": "护栏加对照实验验证长期影响的逻辑符合北极星指标取舍",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-ops-drill": {
+      "n": 222,
+      "code": "一致",
+      "quote": "拆成有负责人和截止时间的任务",
+      "reason": "改进项跟踪与复演验证要点与加分一致且可执行",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-da-rfm": {
+      "n": 84,
+      "code": "一致",
+      "quote": "先按客户生命周期阶段拆分",
+      "reason": "先分层再分群并检查极端值符合聚类稳定性目标",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-north:1": {
+      "n": 241,
+      "code": "一致",
+      "quote": "验证核心动作与留存或付费存在稳定关联",
+      "reason": "北极星指标需验证与长期价值关联并明确口径，评分无偏窄",
+      "fix": "",
+      "call": 20
+    },
+    "m12:da-size:3": {
+      "n": 39,
+      "code": "一致",
+      "quote": "样本量要按比例检验的功效公式",
+      "reason": "比例检验样本量依赖基线比例，要点与错误示例对应正确",
+      "fix": "",
+      "call": 20
+    },
+    "variant:m12-da-ratio": {
+      "n": 12,
+      "code": "一致",
+      "quote": "两城总销售额除以总订单数",
+      "reason": "加权平均口径正确，加分条件与退化情形表述无误",
+      "fix": "",
+      "call": 20
+    },
+    "m12:da-ratio:5": {
+      "n": 11,
+      "code": "一致",
+      "quote": "按人数加权",
+      "reason": "新老占比漂移与标准化留存率加分逻辑正确且一致",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-offline:2": {
+      "n": 302,
+      "code": "一致",
+      "quote": "只有双方改到同一处内容才构成冲突",
+      "reason": "字段级冲突判定与自动合并要点科学，加分不冲突",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-offline:1": {
+      "n": 301,
+      "code": "一致",
+      "quote": "记录本地修改的基准版本号",
+      "reason": "版本比对加变更块合并的冲突处理流程正确",
+      "fix": "",
+      "call": 20
+    },
+    "m12:da-regression:1": {
+      "n": 31,
+      "code": "一致",
+      "quote": "U形说明线性假设不成立",
+      "reason": "残差弯曲指向非线性，诊断与调整方向一致",
+      "fix": "",
+      "call": 20
+    },
+    "m12:ops-node:3": {
+      "n": 207,
+      "code": "一致",
+      "quote": "BestEffort 和超出 requests",
+      "reason": "驱逐顺序按QoS与用量，保护机制加分与要点一致",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-map:3": {
+      "n": 309,
+      "code": "一致",
+      "quote": "重新触发了距离与范围判断",
+      "reason": "排查重算触发与坐标准确性的顺序合理无遗漏",
+      "fix": "",
+      "call": 20
+    },
+    "m12:ops-pod:4": {
+      "n": 154,
+      "code": "一致",
+      "quote": "剩余就绪副本仍不少于minAvailable",
+      "reason": "PDB判定加副本分布检查与维护安全目标一致",
+      "fix": "",
+      "call": 20
+    },
+    "m12:pm-notice:1": {
+      "n": 283,
+      "code": "一致",
+      "quote": "已读状态以服务端为准",
+      "reason": "要点以服务端为准并回滚红点，符合状态一致性考察目标",
+      "fix": "",
+      "call": 24
+    },
+    "variant:m12-ops-queue": {
+      "n": 168,
+      "code": "一致",
+      "quote": "超时采用退避重试",
+      "reason": "退避重试、幂等补偿与错误示例的停等方案区分正确",
+      "fix": "",
+      "call": 26
+    },
+    "m12:ops-rate:5": {
+      "n": 197,
+      "code": "一致",
+      "quote": "压测数据评估扩容收益",
+      "reason": "要点以SLO反推容量并结合压测收益，符合容量规划考察目标",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-batch:4": {
+      "n": 202,
+      "code": "一致",
+      "quote": "先看争抢的是CPU时间",
+      "reason": "区分时间争抢与缓存NUMA再选隔离手段，机制判断正确",
+      "fix": "",
+      "call": 22
+    },
+    "m12:pm-cart:5": {
+      "n": 263,
+      "code": "一致",
+      "quote": "提交前必须做一次权威校验",
+      "reason": "服务端权威校验加展示降级的取舍符合价格一致性目标",
+      "fix": "",
+      "call": 22
+    },
+    "m12:pm-saas:1": {
+      "n": 289,
+      "code": "一致",
+      "quote": "工作区成员角色、项目成员关系",
+      "reason": "角色与资源归属双重校验符合权限模型考察点",
+      "fix": "",
+      "call": 22
+    },
+    "variant:m12-da-did": {
+      "n": 54,
+      "code": "一致",
+      "quote": "先确认两类门店试点前",
+      "reason": "平行趋势检验加固定效应交互项符合DID方法要求",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-time:1": {
+      "n": 139,
+      "code": "一致",
+      "quote": "租约到期必须由持锁方用单调时钟",
+      "reason": "单调时钟与逻辑序号的表述正确回应时钟偏移问题",
+      "fix": "",
+      "call": 22
+    },
+    "m12:pm-content:5": {
+      "n": 275,
+      "code": "一致",
+      "quote": "用边际收益判断",
+      "reason": "边际收益比较与质量优先的取舍逻辑自洽且合理",
+      "fix": "",
+      "call": 22
+    },
+    "m12:da-insight:2": {
+      "n": 98,
+      "code": "一致",
+      "quote": "区分是结论可信度、时机还是利益冲突",
+      "reason": "按搁置原因归因并调整做法符合项目复盘考察",
+      "fix": "",
+      "call": 22
+    },
+    "variant:m12-da-regression": {
+      "n": 36,
+      "code": "一致",
+      "quote": "提示模型遗漏了促销这一影响因素",
+      "reason": "残差系统偏负指向遗漏变量的诊断路径正确",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-pvc:4": {
+      "n": 148,
+      "code": "一致",
+      "quote": "逐项比对容量、访问模式",
+      "reason": "PV与PVC匹配条件及claimRef检查均符合绑定机制",
+      "fix": "",
+      "call": 22
+    },
+    "m12:da-session:2": {
+      "n": 68,
+      "code": "一致",
+      "quote": "去重需限定在同一会话",
+      "reason": "会话内短时去重且跨会话计入的口径科学合理",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-deploy:1": {
+      "n": 157,
+      "code": "一致",
+      "quote": "确认卡在调度、拉镜像还是启动探针",
+      "reason": "按Pod状态事件逐层定位发布卡点的思路正确",
+      "fix": "",
+      "call": 22
+    },
+    "variant:m12-ops-run": {
+      "n": 174,
+      "code": "一致",
+      "quote": "补偿与正常调度共用并发控制",
+      "reason": "补偿顺序与并发控制要点契合错过调度的场景",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-pvc:1": {
+      "n": 145,
+      "code": "一致",
+      "quote": "确认是否已有匹配的 PV",
+      "reason": "先查PVC状态与供给模式的排查顺序符合故障定位",
+      "fix": "",
+      "call": 22
+    },
+    "m12:ops-pvc:5": {
+      "n": 149,
+      "code": "一致",
+      "quote": "用 WaitForFirstConsumer 让调度",
+      "reason": "延迟绑定换拓扑一致的取舍符合延迟调度机制",
+      "fix": "",
+      "call": 22
+    },
+    "m12:pm-notice:4": {
+      "n": 286,
+      "code": "一致",
+      "quote": "同一接口同时返回总数和列表",
+      "reason": "加分与要点均针对红点与未读数口径一致性，逻辑自洽",
+      "fix": "",
+      "call": 25
+    },
+    "m12:ops-drill:3": {
+      "n": 219,
+      "code": "一致",
+      "quote": "把绕行路径与预案对照",
+      "reason": "要点与加分围绕发现隐藏依赖单点，与演练目标一致",
+      "fix": "",
+      "call": 25
+    },
+    "m12:ops-queue:5": {
+      "n": 167,
+      "code": "一致",
+      "quote": "按下游限流配额分配并发",
+      "reason": "要点与加分符合限流成本约束下的积压恢复取舍",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-rank:1": {
+      "n": 277,
+      "code": "一致",
+      "quote": "与随机或热门基线对比",
+      "reason": "要点和加分均是区分多样性不足与偏好集中的合理方法",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-import:1": {
+      "n": 295,
+      "code": "一致",
+      "quote": "只导出错误行修改后重新上传",
+      "reason": "要点与加分均服务快速定位修复错误行，方向一致",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-empty:5": {
+      "n": 329,
+      "code": "一致",
+      "quote": "示例引导按需加载或折叠",
+      "reason": "要点与加分兼顾简洁与加载性能，符合权衡题考察目标",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-map:2": {
+      "n": 308,
+      "code": "一致",
+      "quote": "受道路、河流、限行等影响",
+      "reason": "要点解释不规则配送圈成因，加分用订单时长校验合理",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-offline:4": {
+      "n": 304,
+      "code": "一致",
+      "quote": "把删除视为一种变更参与比对",
+      "reason": "要点与加分正确处理删除与修改冲突，等价解法无不当",
+      "fix": "",
+      "call": 25
+    },
+    "m12:da-multi:4": {
+      "n": 46,
+      "code": "一致",
+      "quote": "多重比较校正后是否仍显著",
+      "reason": "要点与加分均为误报判断的正确验证路径",
+      "fix": "",
+      "call": 25
+    },
+    "m12:da-sample:5": {
+      "n": 23,
+      "code": "一致",
+      "quote": "无法消除框覆盖与自选择带来的系统性偏差",
+      "reason": "要点准确指出方便样本扩大无效，加分预调查合理",
+      "fix": "",
+      "call": 25
+    },
+    "m12:da-null:5": {
+      "n": 5,
+      "code": "一致",
+      "quote": "评估缺失机制与缺失比例",
+      "reason": "要点按用途区分填补策略科学，加分敏感性分析合理",
+      "fix": "",
+      "call": 25
+    },
+    "m12:da-budget:4": {
+      "n": 76,
+      "code": "一致",
+      "quote": "若整体不变则可能只是渠道间转移",
+      "reason": "要点与加分均为渠道增量收益判断的正确方法",
+      "fix": "",
+      "call": 25
+    },
+    "m12:pm-map:4": {
+      "n": 310,
+      "code": "一致",
+      "quote": "对比下单时的路径距离与骑手实际轨迹",
+      "reason": "要点与加分正确区分范围判定错与骑手绕路",
+      "fix": "",
+      "call": 25
+    },
+    "m12:ops-release:3": {
+      "n": 237,
+      "code": "一致",
+      "quote": "按漏洞可利用性和影响范围分级",
+      "reason": "要点与加分构成合理分级放行策略，错误示例明确不当",
+      "fix": "",
+      "call": 25
+    },
+    "m12:da-units:2": {
+      "n": 86,
+      "code": "一致",
+      "quote": "先查重复来源",
+      "reason": "要点先核实来源再去重的流程符合库存快照半可加的核实要求",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-migrate:5": {
+      "n": 107,
+      "code": "一致",
+      "quote": "评估差异是否影响关键决策指标",
+      "reason": "要点按影响评估取舍并留书面依据，符合迁移口径对比的考察目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-hist:5": {
+      "n": 65,
+      "code": "一致",
+      "quote": "评估历史等级对指标的影响范围",
+      "reason": "要点按影响范围决定重建或标注口径，符合维度历史变更的取舍逻辑",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-migrate:4": {
+      "n": 106,
+      "code": "一致",
+      "quote": "覆盖完整业务周期与月末结算",
+      "reason": "并行周期覆盖特殊时点并隔离链路，符合防污染的考察目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:ops-deploy:5": {
+      "n": 161,
+      "code": "一致",
+      "quote": "优先保可用性",
+      "reason": "保可用副本下限优先于发布速度，符合零不可用约束下的取舍",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-hist:4": {
+      "n": 64,
+      "code": "一致",
+      "quote": "取订单日前最近一期快照",
+      "reason": "要点按订单日回溯最近快照，符合月快照与日订单的时点关联规则",
+      "fix": "",
+      "call": 23
+    },
+    "m12:pm-import:2": {
+      "n": 296,
+      "code": "一致",
+      "quote": "给出该字段允许的取值示例",
+      "reason": "就近展示枚举取值减少试错，符合导入纠错体验的考察目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:ops-platform:3": {
+      "n": 231,
+      "code": "一致",
+      "quote": "越权如何被拦截或审计发现",
+      "reason": "要点要求权限粒度与越权拦截机制，符合角色资源范围划分目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:pm-north:2": {
+      "n": 242,
+      "code": "一致",
+      "quote": "拆解上涨来源",
+      "reason": "拆解异常来源并对照投诉，符合判断指标是否被短期带偏的目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:pm-growth:4": {
+      "n": 250,
+      "code": "一致",
+      "quote": "对比同周期自然渠道的基线",
+      "reason": "要点按渠道拆口径并查刷单，符合验证首单率真实性的目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-hist:2": {
+      "n": 62,
+      "code": "一致",
+      "quote": "生效日与失效日区间不得有交集",
+      "reason": "要点按区间交集与开闭约定判重叠，符合区间重叠判断的核心机制",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-relation:3": {
+      "n": 27,
+      "code": "一致",
+      "quote": "线性系数不适合曲线关系",
+      "reason": "要点指出线性系数局限并建议非线性拟合，符合题干曲线趋势情境",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-comm:3": {
+      "n": 117,
+      "code": "一致",
+      "quote": "先给结论和业务含义",
+      "reason": "结论先行再证据与建议，符合图表叙事呈现顺序的考察目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:pm-survey:1": {
+      "n": 319,
+      "code": "评分偏窄",
+      "quote": "避免“非常满意”等带暗示的标签",
+      "reason": "非常满意是常规量表标签，正确采用标准李克特量表的回答可能被判错",
+      "fix": "改为措辞中性、两端标签对称且量表说明清晰",
+      "call": 23
+    },
+    "m12:pm-cart:1": {
+      "n": 259,
+      "code": "一致",
+      "quote": "确认两页是否调用同一价格服务",
+      "reason": "要点核对价格服务与重新校验环节，符合两页价格不一致排查目标",
+      "fix": "",
+      "call": 23
+    },
+    "m12:da-smooth:5": {
+      "n": 59,
+      "code": "一致",
+      "quote": "移动平均窗口怎么取舍",
+      "reason": "要点围绕窗口长短与噪声滞后权衡，符合考察目标",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-insight:3": {
+      "n": 99,
+      "code": "一致",
+      "quote": "业务方质疑你的分析结论",
+      "reason": "要点先分类质疑再举证复现，契合用证据回应的目标",
+      "fix": "",
+      "call": 27
+    },
+    "m12:ops-queue:3": {
+      "n": 165,
+      "code": "一致",
+      "quote": "调整消费并发和批量大小",
+      "reason": "要点先确认下游瓶颈再调并发批量，切合积压恢复目标",
+      "fix": "",
+      "call": 27
+    },
+    "m12:pm-return:4": {
+      "n": 256,
+      "code": "一致",
+      "quote": "库存与订单如何保持一致",
+      "reason": "要点覆盖质检释放额度与库存扣减，符合一致性要求",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-dict:4": {
+      "n": 94,
+      "code": "一致",
+      "quote": "你采取了哪些具体行动",
+      "reason": "要点聚焦判断依据与本人措施，符合项目深挖考察",
+      "fix": "",
+      "call": 27
+    },
+    "m12:ops-mem:1": {
+      "n": 133,
+      "code": "一致",
+      "quote": "你会先看哪个指标判断原因",
+      "reason": "要点指向内存峰值与OOM排查，切合无日志退出场景",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-size:2": {
+      "n": 38,
+      "code": "一致",
+      "quote": "最小可检测效应偏大",
+      "reason": "增加样本量缩小MDE符合统计原理，错误示例主张不当",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-relation:5": {
+      "n": 29,
+      "code": "一致",
+      "quote": "用相关系数筛特征",
+      "reason": "要点指出线性系数漏非线性特征，符合取舍主题",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-relation:4": {
+      "n": 28,
+      "code": "一致",
+      "quote": "直接算皮尔逊系数会低估关联",
+      "reason": "对数变换或斯皮尔曼并验证线性假设，方法科学",
+      "fix": "",
+      "call": 27
+    },
+    "variant:m12-da-dict": {
+      "n": 96,
+      "code": "一致",
+      "quote": "作为非主导方你如何推动",
+      "reason": "要点强调本人职责与协调动作，符合训练变式目标",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-spend:5": {
+      "n": 113,
+      "code": "一致",
+      "quote": "遇到目标冲突",
+      "reason": "要点要求说清冲突与决策依据，切合优先级考察",
+      "fix": "",
+      "call": 27
+    },
+    "m12:pm-survey:4": {
+      "n": 322,
+      "code": "一致",
+      "quote": "高分但大量吐槽",
+      "reason": "要点从量表措辞与样本拆分排查，符合矛盾归因",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-units:4": {
+      "n": 88,
+      "code": "一致",
+      "quote": "跨月时该指标应如何正确汇总",
+      "reason": "要点按分子分母重算拒绝简单平均，符合比率聚合原理",
+      "fix": "",
+      "call": 27
+    },
+    "m12:ops-batch:2": {
+      "n": 200,
+      "code": "一致",
+      "quote": "区分是内存超限还是其他原因",
+      "reason": "要点查cgroup事件与内核日志，方法正确",
+      "fix": "",
+      "call": 27
+    },
+    "m12:da-ratio:4": {
+      "n": 10,
+      "code": "一致",
+      "quote": "用各周退款率平均会出现什么问题",
+      "reason": "要点指出权重问题并给出加权方案，符合考察目标",
+      "fix": "",
+      "call": 27
+    },
+    "m12:ops-node:4": {
+      "n": 208,
+      "code": "一致",
+      "quote": "高 PriorityClass",
+      "reason": "要点与加分均围绕优先级驱逐与资源预留的核心机制展开",
+      "fix": "",
+      "call": 28
+    }
+  },
+  "pairs": {}
+}

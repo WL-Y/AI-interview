@@ -1,0 +1,491 @@
+{
+  "synthetic": true,
+  "model": "deepseek-flash",
+  "runs": [
+    {
+      "role": "前端工程师",
+      "key": "m12:fe-state:1",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 4,
+      "review_estimated": false,
+      "overall": 3.0,
+      "action": "DEEPEN",
+      "probe": "请说明，刚才的方案为什么能起作用？",
+      "requests": 3
+    },
+    {
+      "role": "前端工程师",
+      "key": "m12:fe-state:1",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 3,
+      "review_estimated": false,
+      "overall": 3.0,
+      "action": "DEEPEN",
+      "probe": "你提到「我会给请求加递增序号，只有序号仍是当前最新值时才允许更新搜索结果」，能举一个具体的应用场景吗？",
+      "requests": 3
+    },
+    {
+      "role": "后端工程师",
+      "key": "m12:be-retry:1",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 2,
+      "review_estimated": false,
+      "overall": 2.0,
+      "action": "DEEPEN",
+      "probe": "请结合一次重复通知，用一个实际例子说明刚才的原理：如何确定幂等标识字段，在“以前有没有处理过”的判断中区分处理中和已完成状态，并保证扣款写入与幂等记录保持一致？",
+      "requests": 3
+    },
+    {
+      "role": "后端工程师",
+      "key": "m12:be-retry:1",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 2,
+      "review_estimated": false,
+      "overall": 1.0,
+      "action": "CLARIFY",
+      "probe": "请说明，你刚才的说法具体指什么？",
+      "requests": 3
+    },
+    {
+      "role": "产品经理",
+      "key": "m12:pm-cart:1",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 3,
+      "review_estimated": false,
+      "overall": 3.0,
+      "action": "CLARIFY",
+      "probe": "请说明你在这次价格不一致的排查中，用哪项实测指标验证了这次变化？",
+      "requests": 3
+    },
+    {
+      "role": "产品经理",
+      "key": "m12:pm-cart:1",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 2,
+      "review_estimated": false,
+      "overall": 2.0,
+      "action": "DEEPEN",
+      "probe": "你刚才提到的方案里，活动过期或优惠券门槛不再满足，这些原因为什么会导致购物车和结算页的总价不一致？",
+      "requests": 3
+    },
+    {
+      "role": "算法工程师",
+      "key": "m12:ml-calib:1",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 2,
+      "review_estimated": false,
+      "overall": 2.0,
+      "action": "DEEPEN",
+      "probe": "请具体说明，把预测概率分桶后，为什么“看看准确率就行了”这个方案能起作用？",
+      "requests": 3
+    },
+    {
+      "role": "算法工程师",
+      "key": "m12:ml-calib:1",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 2,
+      "review_estimated": false,
+      "overall": 2.0,
+      "action": "CLARIFY",
+      "probe": "请说明，你刚才的说法具体指什么？",
+      "requests": 3
+    },
+    {
+      "role": "数据分析师",
+      "key": "m12:da-ratio:1",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 4,
+      "review_estimated": false,
+      "overall": 4.0,
+      "action": "DEEPEN",
+      "probe": "请说明，刚才的方案为什么能起作用？",
+      "requests": 3
+    },
+    {
+      "role": "数据分析师",
+      "key": "m12:da-ratio:1",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 3,
+      "review_estimated": false,
+      "overall": 4.0,
+      "action": "DEEPEN",
+      "probe": "你提到「上月是10除以100等于10%，本月是10除以200等于5%，相对减少一半」，能举一个具体的应用场景吗？",
+      "requests": 3
+    },
+    {
+      "role": "DevOps/SRE",
+      "key": "m12:ops-pod:2",
+      "new": true,
+      "scorer": "turn-v3.1",
+      "review": "review-v3.2",
+      "estimated": false,
+      "score": 1,
+      "review_estimated": false,
+      "overall": 1.0,
+      "action": "CHALLENGE",
+      "probe": "你提到「会阻塞，因为 PDB 要求所有副本都必须可用」，在什么条件下这个判断可能不成立？",
+      "requests": 2
+    },
+    {
+      "role": "DevOps/SRE",
+      "key": "m12:ops-pod:2",
+      "new": false,
+      "scorer": "turn-v2",
+      "review": "review-v3",
+      "estimated": false,
+      "score": 1,
+      "review_estimated": false,
+      "overall": 1.0,
+      "action": "CHALLENGE",
+      "probe": "请说明，在什么条件下，刚才的判断可能不成立？",
+      "requests": 3
+    }
+  ],
+  "calls": [
+    {
+      "status": 200,
+      "ms": 1423,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1300,
+      "completion_tokens": 303,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 1603
+    },
+    {
+      "status": 200,
+      "ms": 470,
+      "model": "deepseek-flash",
+      "prompt_tokens": 240,
+      "completion_tokens": 57,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 297
+    },
+    {
+      "status": 200,
+      "ms": 796,
+      "model": "deepseek-flash",
+      "prompt_tokens": 413,
+      "completion_tokens": 147,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 560
+    },
+    {
+      "status": 200,
+      "ms": 1967,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1453,
+      "completion_tokens": 227,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1680
+    },
+    {
+      "status": 200,
+      "ms": 328,
+      "model": "deepseek-flash",
+      "prompt_tokens": 259,
+      "completion_tokens": 22,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 281
+    },
+    {
+      "status": 200,
+      "ms": 599,
+      "model": "deepseek-flash",
+      "prompt_tokens": 414,
+      "completion_tokens": 74,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 488
+    },
+    {
+      "status": 200,
+      "ms": 1833,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1451,
+      "completion_tokens": 237,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1688
+    },
+    {
+      "status": 200,
+      "ms": 767,
+      "model": "deepseek-flash",
+      "prompt_tokens": 284,
+      "completion_tokens": 46,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 330
+    },
+    {
+      "status": 200,
+      "ms": 485,
+      "model": "deepseek-flash",
+      "prompt_tokens": 392,
+      "completion_tokens": 85,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 477
+    },
+    {
+      "status": 200,
+      "ms": 1403,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1293,
+      "completion_tokens": 427,
+      "prompt_cache_hit_tokens": 896,
+      "total_tokens": 1720
+    },
+    {
+      "status": 200,
+      "ms": 400,
+      "model": "deepseek-flash",
+      "prompt_tokens": 254,
+      "completion_tokens": 72,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 326
+    },
+    {
+      "status": 200,
+      "ms": 876,
+      "model": "deepseek-flash",
+      "prompt_tokens": 422,
+      "completion_tokens": 136,
+      "prompt_cache_hit_tokens": 128,
+      "total_tokens": 558
+    },
+    {
+      "status": 200,
+      "ms": 1585,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1279,
+      "completion_tokens": 292,
+      "prompt_cache_hit_tokens": 896,
+      "total_tokens": 1571
+    },
+    {
+      "status": 200,
+      "ms": 330,
+      "model": "deepseek-flash",
+      "prompt_tokens": 226,
+      "completion_tokens": 20,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 246
+    },
+    {
+      "status": 200,
+      "ms": 922,
+      "model": "deepseek-flash",
+      "prompt_tokens": 410,
+      "completion_tokens": 141,
+      "prompt_cache_hit_tokens": 128,
+      "total_tokens": 551
+    },
+    {
+      "status": 200,
+      "ms": 1620,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1434,
+      "completion_tokens": 193,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1627
+    },
+    {
+      "status": 200,
+      "ms": 376,
+      "model": "deepseek-flash",
+      "prompt_tokens": 245,
+      "completion_tokens": 28,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 273
+    },
+    {
+      "status": 200,
+      "ms": 796,
+      "model": "deepseek-flash",
+      "prompt_tokens": 411,
+      "completion_tokens": 78,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 489
+    },
+    {
+      "status": 200,
+      "ms": 1130,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1486,
+      "completion_tokens": 228,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1714
+    },
+    {
+      "status": 200,
+      "ms": 352,
+      "model": "deepseek-flash",
+      "prompt_tokens": 270,
+      "completion_tokens": 23,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 293
+    },
+    {
+      "status": 200,
+      "ms": 567,
+      "model": "deepseek-flash",
+      "prompt_tokens": 399,
+      "completion_tokens": 84,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 483
+    },
+    {
+      "status": 200,
+      "ms": 1073,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1312,
+      "completion_tokens": 259,
+      "prompt_cache_hit_tokens": 896,
+      "total_tokens": 1571
+    },
+    {
+      "status": 200,
+      "ms": 382,
+      "model": "deepseek-flash",
+      "prompt_tokens": 220,
+      "completion_tokens": 34,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 254
+    },
+    {
+      "status": 200,
+      "ms": 875,
+      "model": "deepseek-flash",
+      "prompt_tokens": 427,
+      "completion_tokens": 162,
+      "prompt_cache_hit_tokens": 128,
+      "total_tokens": 589
+    },
+    {
+      "status": 200,
+      "ms": 1386,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1296,
+      "completion_tokens": 331,
+      "prompt_cache_hit_tokens": 896,
+      "total_tokens": 1627
+    },
+    {
+      "status": 200,
+      "ms": 455,
+      "model": "deepseek-flash",
+      "prompt_tokens": 253,
+      "completion_tokens": 42,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 295
+    },
+    {
+      "status": 200,
+      "ms": 1374,
+      "model": "deepseek-flash",
+      "prompt_tokens": 426,
+      "completion_tokens": 122,
+      "prompt_cache_hit_tokens": 128,
+      "total_tokens": 548
+    },
+    {
+      "status": 200,
+      "ms": 1192,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1446,
+      "completion_tokens": 226,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1672
+    },
+    {
+      "status": 200,
+      "ms": 376,
+      "model": "deepseek-flash",
+      "prompt_tokens": 278,
+      "completion_tokens": 24,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 302
+    },
+    {
+      "status": 200,
+      "ms": 539,
+      "model": "deepseek-flash",
+      "prompt_tokens": 406,
+      "completion_tokens": 65,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 471
+    },
+    {
+      "status": 200,
+      "ms": 1295,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1468,
+      "completion_tokens": 279,
+      "prompt_cache_hit_tokens": 512,
+      "total_tokens": 1747
+    },
+    {
+      "status": 200,
+      "ms": 470,
+      "model": "deepseek-flash",
+      "prompt_tokens": 407,
+      "completion_tokens": 67,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 474
+    },
+    {
+      "status": 200,
+      "ms": 1478,
+      "model": "deepseek-flash",
+      "prompt_tokens": 1304,
+      "completion_tokens": 376,
+      "prompt_cache_hit_tokens": 896,
+      "total_tokens": 1680
+    },
+    {
+      "status": 200,
+      "ms": 603,
+      "model": "deepseek-flash",
+      "prompt_tokens": 247,
+      "completion_tokens": 27,
+      "prompt_cache_hit_tokens": 0,
+      "total_tokens": 274
+    },
+    {
+      "status": 200,
+      "ms": 696,
+      "model": "deepseek-flash",
+      "prompt_tokens": 418,
+      "completion_tokens": 114,
+      "prompt_cache_hit_tokens": 128,
+      "total_tokens": 532
+    }
+  ]
+}

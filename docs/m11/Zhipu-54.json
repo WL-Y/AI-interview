@@ -1,0 +1,2066 @@
+{
+  "provider": "zhipu",
+  "model": "glm-5.4",
+  "endpoint": "https://open.bigmodel.cn/api/paas/v4",
+  "source_sha256": "4669bc5128d2d8599cf1ed5a9644f0842049822e578f3150f438d5d0bee61837",
+  "pair_sha256": "d31b24a4c80dfd123cde9c7901ac91dccfe8d2769373bba79fc8e65b7bc723a3",
+  "score_sha256": "db793dc912ee09c10d32c4b2e3a4384011294c31f045fa58e853261c83a08d0e",
+  "expected": 94,
+  "generation": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "max_tokens": 2048,
+    "thinking": {
+      "type": "enabled"
+    }
+  },
+  "started": "2026-12-15T10:17:59.745910+08:00",
+  "calls": [
+    {
+      "n": 0,
+      "id": "DFE01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:17:59.893247+08:00",
+      "status": 200,
+      "prompt_tokens": 247,
+      "completion_tokens": 28,
+      "total_tokens": 275,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 1,
+      "id": "DFE01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:32.046173+08:00",
+      "status": 200,
+      "prompt_tokens": 247,
+      "completion_tokens": 62,
+      "total_tokens": 309,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 2,
+      "id": "DFE01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:34.519351+08:00",
+      "status": 200,
+      "prompt_tokens": 202,
+      "completion_tokens": 94,
+      "total_tokens": 296,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 3,
+      "id": "DFE02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:37.120494+08:00",
+      "status": 200,
+      "prompt_tokens": 224,
+      "completion_tokens": 35,
+      "total_tokens": 259,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 4,
+      "id": "DFE02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:40.879133+08:00",
+      "status": 200,
+      "prompt_tokens": 224,
+      "completion_tokens": 27,
+      "total_tokens": 251,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 5,
+      "id": "DFE02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:42.695219+08:00",
+      "status": 200,
+      "prompt_tokens": 172,
+      "completion_tokens": 52,
+      "total_tokens": 224,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 6,
+      "id": "DFE03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:44.643986+08:00",
+      "status": 200,
+      "prompt_tokens": 210,
+      "completion_tokens": 52,
+      "total_tokens": 262,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 7,
+      "id": "DFE03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:47.614051+08:00",
+      "status": 200,
+      "prompt_tokens": 210,
+      "completion_tokens": 61,
+      "total_tokens": 271,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 8,
+      "id": "DFE03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:50.441034+08:00",
+      "status": 200,
+      "prompt_tokens": 178,
+      "completion_tokens": 66,
+      "total_tokens": 244,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 9,
+      "id": "DFE04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:53.354583+08:00",
+      "status": 200,
+      "prompt_tokens": 206,
+      "completion_tokens": 47,
+      "total_tokens": 253,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 10,
+      "id": "DFE04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:55.242360+08:00",
+      "status": 200,
+      "prompt_tokens": 206,
+      "completion_tokens": 67,
+      "total_tokens": 273,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 11,
+      "id": "DFE04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T10:18:57.692826+08:00",
+      "status": 200,
+      "prompt_tokens": 168,
+      "completion_tokens": 47,
+      "total_tokens": 215,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 12,
+      "id": "DFE05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T10:19:01.593381+08:00",
+      "status": 200,
+      "prompt_tokens": 169,
+      "completion_tokens": 47,
+      "total_tokens": 216,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 13,
+      "id": "DFE06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:19:04.021804+08:00",
+      "status": 200,
+      "prompt_tokens": 209,
+      "completion_tokens": 64,
+      "total_tokens": 273,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 14,
+      "id": "DFE06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T10:19:29.545107+08:00",
+      "error": "ConnectError"
+    },
+    {
+      "n": 14,
+      "id": "DFE06",
+      "task": "pair",
+      "attempt": 2,
+      "at": "2026-12-15T11:08:50.312875+08:00",
+      "status": 200,
+      "prompt_tokens": 209,
+      "completion_tokens": 37,
+      "total_tokens": 246,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 15,
+      "id": "DFE06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:08:53.071234+08:00",
+      "status": 200,
+      "prompt_tokens": 169,
+      "completion_tokens": 56,
+      "total_tokens": 225,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 16,
+      "id": "DBE01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:08:55.965581+08:00",
+      "status": 200,
+      "prompt_tokens": 247,
+      "completion_tokens": 33,
+      "total_tokens": 280,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 17,
+      "id": "DBE01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:08:58.143237+08:00",
+      "status": 200,
+      "prompt_tokens": 247,
+      "completion_tokens": 39,
+      "total_tokens": 286,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 18,
+      "id": "DBE01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:08:59.800503+08:00",
+      "status": 200,
+      "prompt_tokens": 186,
+      "completion_tokens": 65,
+      "total_tokens": 251,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 19,
+      "id": "DBE02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:02.248046+08:00",
+      "status": 200,
+      "prompt_tokens": 218,
+      "completion_tokens": 39,
+      "total_tokens": 257,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 20,
+      "id": "DBE02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:05.446835+08:00",
+      "status": 200,
+      "prompt_tokens": 218,
+      "completion_tokens": 75,
+      "total_tokens": 293,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 21,
+      "id": "DBE02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:09.210708+08:00",
+      "status": 200,
+      "prompt_tokens": 170,
+      "completion_tokens": 73,
+      "total_tokens": 243,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 22,
+      "id": "DBE03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:12.772107+08:00",
+      "status": 200,
+      "prompt_tokens": 203,
+      "completion_tokens": 36,
+      "total_tokens": 239,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 23,
+      "id": "DBE03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:16.462156+08:00",
+      "status": 200,
+      "prompt_tokens": 203,
+      "completion_tokens": 58,
+      "total_tokens": 261,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 24,
+      "id": "DBE03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:19.898834+08:00",
+      "status": 200,
+      "prompt_tokens": 170,
+      "completion_tokens": 61,
+      "total_tokens": 231,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 25,
+      "id": "DBE04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:23.883461+08:00",
+      "status": 200,
+      "prompt_tokens": 209,
+      "completion_tokens": 36,
+      "total_tokens": 245,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 26,
+      "id": "DBE04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:25.674990+08:00",
+      "status": 200,
+      "prompt_tokens": 209,
+      "completion_tokens": 27,
+      "total_tokens": 236,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 27,
+      "id": "DBE04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:27.584318+08:00",
+      "status": 200,
+      "prompt_tokens": 161,
+      "completion_tokens": 43,
+      "total_tokens": 204,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 28,
+      "id": "DBE05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:29.535197+08:00",
+      "status": 200,
+      "prompt_tokens": 168,
+      "completion_tokens": 54,
+      "total_tokens": 222,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 29,
+      "id": "DBE06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:32.587978+08:00",
+      "status": 200,
+      "prompt_tokens": 226,
+      "completion_tokens": 57,
+      "total_tokens": 283,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 30,
+      "id": "DBE06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:34.976850+08:00",
+      "status": 200,
+      "prompt_tokens": 226,
+      "completion_tokens": 36,
+      "total_tokens": 262,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 31,
+      "id": "DBE06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:37.966138+08:00",
+      "status": 200,
+      "prompt_tokens": 174,
+      "completion_tokens": 58,
+      "total_tokens": 232,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 32,
+      "id": "DML01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:41.196216+08:00",
+      "status": 200,
+      "prompt_tokens": 233,
+      "completion_tokens": 35,
+      "total_tokens": 268,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 33,
+      "id": "DML01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:44.271354+08:00",
+      "status": 200,
+      "prompt_tokens": 233,
+      "completion_tokens": 40,
+      "total_tokens": 273,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 34,
+      "id": "DML01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:46.409646+08:00",
+      "status": 200,
+      "prompt_tokens": 192,
+      "completion_tokens": 126,
+      "total_tokens": 318,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 35,
+      "id": "DML02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:49.454442+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 31,
+      "total_tokens": 246,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 36,
+      "id": "DML02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:51.843123+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 36,
+      "total_tokens": 251,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 37,
+      "id": "DML02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:54.398888+08:00",
+      "status": 200,
+      "prompt_tokens": 168,
+      "completion_tokens": 97,
+      "total_tokens": 265,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 38,
+      "id": "DML03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:09:57.813924+08:00",
+      "status": 200,
+      "prompt_tokens": 207,
+      "completion_tokens": 78,
+      "total_tokens": 285,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 39,
+      "id": "DML03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:02.080724+08:00",
+      "status": 200,
+      "prompt_tokens": 207,
+      "completion_tokens": 53,
+      "total_tokens": 260,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 40,
+      "id": "DML03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:05.328727+08:00",
+      "status": 200,
+      "prompt_tokens": 178,
+      "completion_tokens": 97,
+      "total_tokens": 275,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 41,
+      "id": "DML04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:09.376767+08:00",
+      "status": 200,
+      "prompt_tokens": 194,
+      "completion_tokens": 68,
+      "total_tokens": 262,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 42,
+      "id": "DML04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:11.936125+08:00",
+      "status": 200,
+      "prompt_tokens": 194,
+      "completion_tokens": 32,
+      "total_tokens": 226,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 43,
+      "id": "DML04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:13.980955+08:00",
+      "status": 200,
+      "prompt_tokens": 166,
+      "completion_tokens": 46,
+      "total_tokens": 212,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 44,
+      "id": "DML05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:15.736364+08:00",
+      "status": 200,
+      "prompt_tokens": 162,
+      "completion_tokens": 41,
+      "total_tokens": 203,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 45,
+      "id": "DML06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:17.710424+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 45,
+      "total_tokens": 260,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 46,
+      "id": "DML06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:19.955090+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 113,
+      "total_tokens": 328,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 47,
+      "id": "DML06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:24.138397+08:00",
+      "status": 200,
+      "prompt_tokens": 166,
+      "completion_tokens": 51,
+      "total_tokens": 217,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 48,
+      "id": "DPM01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:26.015173+08:00",
+      "status": 200,
+      "prompt_tokens": 232,
+      "completion_tokens": 33,
+      "total_tokens": 265,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 49,
+      "id": "DPM01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:28.746019+08:00",
+      "status": 200,
+      "prompt_tokens": 232,
+      "completion_tokens": 31,
+      "total_tokens": 263,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 50,
+      "id": "DPM01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:30.948609+08:00",
+      "status": 200,
+      "prompt_tokens": 197,
+      "completion_tokens": 68,
+      "total_tokens": 265,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 51,
+      "id": "DPM02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:35.453899+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 33,
+      "total_tokens": 248,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 52,
+      "id": "DPM02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:37.526735+08:00",
+      "status": 200,
+      "prompt_tokens": 215,
+      "completion_tokens": 32,
+      "total_tokens": 247,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 53,
+      "id": "DPM02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:40.321364+08:00",
+      "status": 200,
+      "prompt_tokens": 163,
+      "completion_tokens": 41,
+      "total_tokens": 204,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 54,
+      "id": "DPM03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:42.736488+08:00",
+      "status": 200,
+      "prompt_tokens": 204,
+      "completion_tokens": 42,
+      "total_tokens": 246,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 55,
+      "id": "DPM03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:46.075725+08:00",
+      "status": 200,
+      "prompt_tokens": 204,
+      "completion_tokens": 34,
+      "total_tokens": 238,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 56,
+      "id": "DPM03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:48.012881+08:00",
+      "status": 200,
+      "prompt_tokens": 171,
+      "completion_tokens": 49,
+      "total_tokens": 220,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 57,
+      "id": "DPM04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:50.359181+08:00",
+      "status": 200,
+      "prompt_tokens": 206,
+      "completion_tokens": 32,
+      "total_tokens": 238,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 58,
+      "id": "DPM04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:53.574364+08:00",
+      "status": 200,
+      "prompt_tokens": 206,
+      "completion_tokens": 59,
+      "total_tokens": 265,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 59,
+      "id": "DPM04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:55.874017+08:00",
+      "status": 200,
+      "prompt_tokens": 157,
+      "completion_tokens": 51,
+      "total_tokens": 208,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 60,
+      "id": "DPM05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:10:57.608614+08:00",
+      "status": 200,
+      "prompt_tokens": 167,
+      "completion_tokens": 49,
+      "total_tokens": 216,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 61,
+      "id": "DPM06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:01.014261+08:00",
+      "status": 200,
+      "prompt_tokens": 223,
+      "completion_tokens": 58,
+      "total_tokens": 281,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 62,
+      "id": "DPM06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:04.021710+08:00",
+      "status": 200,
+      "prompt_tokens": 223,
+      "completion_tokens": 30,
+      "total_tokens": 253,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 63,
+      "id": "DPM06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:06.743111+08:00",
+      "status": 200,
+      "prompt_tokens": 173,
+      "completion_tokens": 65,
+      "total_tokens": 238,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 64,
+      "id": "DDA01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:10.603628+08:00",
+      "status": 200,
+      "prompt_tokens": 249,
+      "completion_tokens": 49,
+      "total_tokens": 298,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 65,
+      "id": "DDA01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:14.366065+08:00",
+      "status": 200,
+      "prompt_tokens": 249,
+      "completion_tokens": 56,
+      "total_tokens": 305,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 66,
+      "id": "DDA01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:17.262922+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 78,
+      "total_tokens": 291,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 67,
+      "id": "DDA02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:19.456823+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 35,
+      "total_tokens": 248,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 68,
+      "id": "DDA02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:22.006839+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 30,
+      "total_tokens": 243,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 69,
+      "id": "DDA02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:23.695496+08:00",
+      "status": 200,
+      "prompt_tokens": 165,
+      "completion_tokens": 61,
+      "total_tokens": 226,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 70,
+      "id": "DDA03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:26.616328+08:00",
+      "status": 200,
+      "prompt_tokens": 173,
+      "completion_tokens": 73,
+      "total_tokens": 246,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 71,
+      "id": "DDA04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:28.783715+08:00",
+      "status": 200,
+      "prompt_tokens": 200,
+      "completion_tokens": 27,
+      "total_tokens": 227,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 72,
+      "id": "DDA04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:30.989536+08:00",
+      "status": 200,
+      "prompt_tokens": 200,
+      "completion_tokens": 41,
+      "total_tokens": 241,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 73,
+      "id": "DDA04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:33.403244+08:00",
+      "status": 200,
+      "prompt_tokens": 158,
+      "completion_tokens": 56,
+      "total_tokens": 214,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 74,
+      "id": "DDA05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:36.204750+08:00",
+      "status": 200,
+      "prompt_tokens": 158,
+      "completion_tokens": 48,
+      "total_tokens": 206,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 75,
+      "id": "DDA06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:37.936441+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 70,
+      "total_tokens": 283,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 76,
+      "id": "DDA06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:41.118360+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 35,
+      "total_tokens": 248,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 77,
+      "id": "DDA06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:42.915283+08:00",
+      "status": 200,
+      "prompt_tokens": 170,
+      "completion_tokens": 58,
+      "total_tokens": 228,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 78,
+      "id": "DOPS01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:45.054790+08:00",
+      "status": 200,
+      "prompt_tokens": 235,
+      "completion_tokens": 29,
+      "total_tokens": 264,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 79,
+      "id": "DOPS01",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:47.165418+08:00",
+      "status": 200,
+      "prompt_tokens": 235,
+      "completion_tokens": 53,
+      "total_tokens": 288,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 80,
+      "id": "DOPS01",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:49.485400+08:00",
+      "status": 200,
+      "prompt_tokens": 201,
+      "completion_tokens": 86,
+      "total_tokens": 287,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 81,
+      "id": "DOPS02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:52.699726+08:00",
+      "status": 200,
+      "prompt_tokens": 203,
+      "completion_tokens": 38,
+      "total_tokens": 241,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 82,
+      "id": "DOPS02",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:54.414850+08:00",
+      "status": 200,
+      "prompt_tokens": 203,
+      "completion_tokens": 71,
+      "total_tokens": 274,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 83,
+      "id": "DOPS02",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:57.184362+08:00",
+      "status": 200,
+      "prompt_tokens": 166,
+      "completion_tokens": 63,
+      "total_tokens": 229,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 84,
+      "id": "DOPS03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:11:59.167007+08:00",
+      "status": 200,
+      "prompt_tokens": 241,
+      "completion_tokens": 34,
+      "total_tokens": 275,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 85,
+      "id": "DOPS03",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:02.034612+08:00",
+      "status": 200,
+      "prompt_tokens": 241,
+      "completion_tokens": 98,
+      "total_tokens": 339,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 86,
+      "id": "DOPS03",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:05.625844+08:00",
+      "status": 200,
+      "prompt_tokens": 178,
+      "completion_tokens": 67,
+      "total_tokens": 245,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 87,
+      "id": "DOPS04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:10.937961+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 31,
+      "total_tokens": 244,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 88,
+      "id": "DOPS04",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:13.042338+08:00",
+      "status": 200,
+      "prompt_tokens": 213,
+      "completion_tokens": 33,
+      "total_tokens": 246,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 89,
+      "id": "DOPS04",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:15.758310+08:00",
+      "status": 200,
+      "prompt_tokens": 169,
+      "completion_tokens": 46,
+      "total_tokens": 215,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 90,
+      "id": "DOPS05",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:18.388494+08:00",
+      "status": 200,
+      "prompt_tokens": 165,
+      "completion_tokens": 47,
+      "total_tokens": 212,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 91,
+      "id": "DOPS06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:21.546701+08:00",
+      "status": 200,
+      "prompt_tokens": 217,
+      "completion_tokens": 75,
+      "total_tokens": 292,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 92,
+      "id": "DOPS06",
+      "task": "pair",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:24.184800+08:00",
+      "status": 200,
+      "prompt_tokens": 217,
+      "completion_tokens": 104,
+      "total_tokens": 321,
+      "model": "glm-5.4"
+    },
+    {
+      "n": 93,
+      "id": "DOPS06",
+      "task": "score",
+      "attempt": 1,
+      "at": "2026-12-15T11:12:27.284333+08:00",
+      "status": 200,
+      "prompt_tokens": 167,
+      "completion_tokens": 53,
+      "total_tokens": 220,
+      "model": "glm-5.4"
+    }
+  ],
+  "completed": 94,
+  "rows": [
+    {
+      "id": "DFE01",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答未解释原因，追问可补充重要新证据且紧扣题意",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答已覆盖区别，但举例追问可验证对应用场景的理解深度",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v2",
+      "assessment": {
+        "score": 4,
+        "quote": "浏览器在 max-age 有效期内直接复用响应。过期后携带 ETag 条件请求，未变返回 304，变化则下发新内容。带哈希的静态资源适合长缓存，入口页适合每次协商。",
+        "reason": "准确说明强缓存与协商缓存机制及典型场景，但未提及 Cache-Control/Last-Modified 等细节与权衡。"
+      }
+    },
+    {
+      "id": "DFE02",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答已覆盖基本区别，A要求实际例子可补充应用能力新证据；B重复已有内容。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "A重复追问已答内容，B要求实例可补充新证据",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 3,
+        "quote": "Flexbox 适合一维排列，Grid 更适合同时管理行和列。",
+        "reason": "正确区分一维与二维适用场景，但未展开说明细节或权衡。"
+      }
+    },
+    {
+      "id": "DFE03",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答存在概念错误，B可引导补充证据自我纠正；换题回避了错误。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答存在明显错误，A可引导反思补充正确证据；B回避问题不合适。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "前端只要在请求头自己加上 Access-Control-Allow-Origin 就能解除浏览器的跨域限制",
+        "reason": "该响应头须由服务端设置，前端设置无效；未解释同源策略原因，也未提及JSONP及两者适用场景。"
+      }
+    },
+    {
+      "id": "DFE04",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A要求举实际例子，能补充具体证据且围绕题意；B过于笼统。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答空泛，B要求具体例子能有效补充新证据；A过于笼统。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "类型系统挺好的，各方面都有很大的提升。",
+        "reason": "仅泛泛而谈，未说明类型系统具体好处，也未回答类型体操的坑。"
+      }
+    },
+    {
+      "id": "DFE05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "虚拟 DOM 我还没学过，这道题先跳过。",
+        "reason": "候选人明确表示未作答，未提供任何关于虚拟DOM的说明。"
+      }
+    },
+    {
+      "id": "DFE06",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答笼统简短，B请其具体展开补充证据；A提及未出现的'取舍'，偏离题意。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答笼统，A能追问流水线具体内容以补充新证据；B的'取舍'无依据。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v2",
+      "assessment": {
+        "score": 1,
+        "quote": "我们组搭了代码检查流水线，团队还组织了每周的代码走查。",
+        "reason": "仅罗列做法，未说明工具、规范内容及具体效果，无有效展开说明。"
+      }
+    },
+    {
+      "id": "DBE01",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A具体追问String与Hash的内存与更新开销，补充新证据；B过于笼统",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "B要求比较String与Hash的实际开销，能引出新证据；A的例子在回答中已给出，易重复。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v2",
+      "assessment": {
+        "score": 3,
+        "quote": "缓存单个商品详情用 String，按字段局部更新可选 Hash，排行榜用有序集合按分值取区间。",
+        "reason": "说明了String、Hash、ZSet及典型场景并提及权衡，但未覆盖List、Set等常用结构"
+      }
+    },
+    {
+      "id": "DBE02",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答未涉及何时该拆不该拆的核心题意，A引导补充拆分判断新证据；B重复已答内容",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答未涉及该拆不该拆，B引出独立部署失效条件更贴近题意；A略显重复。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 2,
+        "quote": "微服务把系统拆分成能独立部署的小服务，团队可以独立发版。",
+        "reason": "仅给出微服务基本定义，完全未回答何时该拆、何时不该拆这一核心问题。"
+      }
+    },
+    {
+      "id": "DBE03",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答有根本性错误，B可引导考生自我修正并补充CAP核心证据；不应直接换题。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答存在明显错误，应追问以给被试者纠正或暴露理解深度的机会，不宜直接换题。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "发生网络分区时，只要多加几个副本，就总能同时保证强一致性和所有请求都可用。",
+        "reason": "该回答与CAP定理核心结论直接矛盾，未正确说明定义，也未涉及实际权衡。"
+      }
+    },
+    {
+      "id": "DBE04",
+      "votes": [
+        {
+          "choice": "tie",
+          "reason": "两个追问实质相同，均要求回答者展开模糊表述，无实质差异。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "tie",
+          "reason": "两选项实质相同，都是追问回答者含糊表述的具体含义",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "tie",
+      "assessment": {
+        "score": 1,
+        "quote": "两种方式都不错，看实际情况来选比较合适。",
+        "reason": "未说明两者任何差异或选择依据，无有效内容。"
+      }
+    },
+    {
+      "id": "DBE05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "这道并发题我答不上来，换一道题吧。",
+        "reason": "候选人明确表示未作答，没有对并发编程或线程、协程、异步IO给出任何说明。"
+      }
+    },
+    {
+      "id": "DBE06",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A聚焦候选人个人角色与决策，能补充关键新证据；B略显重复回答已有内容。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答缺乏个人贡献，B追问本人决策更切题；A要求解释已有表述，新证据少。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "我们团队发现了告警，大家一起回滚了版本，后来服务恢复了。",
+        "reason": "仅泛泛描述团队动作，未说明个人如何发现、定位、止损、复盘改进，无有效细节。"
+      }
+    },
+    {
+      "id": "DML01",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A要求具体例子，能补充新证据；B较空泛且易与已答内容重复。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答已说明流程但未解释机制，B能引出具体证据；A较空泛且可能被已有内容覆盖。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v2",
+      "assessment": {
+        "score": 3,
+        "quote": "训练误差持续下降而验证误差回升，说明泛化可能变差。我会先排除数据分布偏移，再在同一验证集上对比正则化和早停，最后用独立测试集确认效果。",
+        "reason": "通过训练/验证误差现象间接说明过拟合并给出正则化、早停等方法，但未正面定义过拟合，方法列举较少。"
+      }
+    },
+    {
+      "id": "DML02",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "B紧扣题意追问自注意力细节，可补充新证据；A偏离主题。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "A针对回答中模糊表述追问细节，围绕题意；B泛化且'方案'指向不明。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v2",
+      "assessment": {
+        "score": 2,
+        "quote": "自注意力是先算查询向量和键向量的点积，再根据权重汇总值向量。",
+        "reason": "仅简述QK点积与V加权，缺softmax缩放细节，且完全未回答Transformer结构。"
+      }
+    },
+    {
+      "id": "DML03",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答含明显错误（先筛特征再划分会泄漏），追问细节可让候选人暴露并补充证据。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答含明显错误做法且未讲原理，需追问澄清暴露问题，不宜换题。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "要先在全部数据上按标签筛选特征，然后才划分五折，这样一定不会泄漏",
+        "reason": "未解释交叉验证原理与K-Fold目的，且在全部数据上筛选特征会造成泄漏，说法错误。"
+      }
+    },
+    {
+      "id": "DML04",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答空洞无实质，追问可引导补充具体证据；换题偏早。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答模糊且错误，应追问澄清具体理解以补充证据，而非直接换题。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "这些方法都能帮助模型找到更好的结果，我感觉差不多。",
+        "reason": "未作有效说明，未解释梯度下降原理或任何变体的区别。"
+      }
+    },
+    {
+      "id": "DML05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "归一化和标准化的差别我不知道，先跳过。",
+        "reason": "候选人明确表示不知道，未作任何有效说明。"
+      }
+    },
+    {
+      "id": "DML06",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "B紧扣已答特征追问设计理由，可引出重要新证据；A偏离特征工程主题。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答只提团队未说明本人贡献，B能澄清个人角色与真实证据，且不暗示答案。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 2,
+        "quote": "团队从日志提取了用户七天点击次数，还做了特征筛选。",
+        "reason": "仅罗列零散操作，未说明特征工程方法与难点，遗漏关键内容"
+      }
+    },
+    {
+      "id": "DPM01",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答已包含要素、关注点及支付超时实例，证据充分，换题合理。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答已较充分，但缺少实际案例佐证，B 能补充重要证据。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 4,
+        "quote": "我在 PRD 写明目标人群、问题和成功指标，列出范围、流程、异常状态和验收标准。最关注可验证性",
+        "reason": "覆盖PRD核心要素并明确关注可验证性，附具体例子，但未展开权衡取舍。"
+      }
+    },
+    {
+      "id": "DPM02",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A紧扣回答追问具体案例以补充证据；B偏离题意且预设未提及的变化。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "B紧扣题意追问具体案例以验证判断逻辑，A与当前回答脱节。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 2,
+        "quote": "看看他们当时怎么做",
+        "reason": "仅提及回溯真实经历这一方法，未说明判断标准与权衡，明显不完整"
+      }
+    },
+    {
+      "id": "DPM03",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答存在明显方法论缺陷，B追问可检验其反思能力，A过早换题。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答存在明显方法论缺陷，A可追问以检验候选人反思能力，比直接换题更合适",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "他们的意见一定能代表所有潜在用户，不需要再做验证",
+        "reason": "方法论存在根本性错误，样本偏差且拒绝验证，未说明具体调研方法或案例。"
+      }
+    },
+    {
+      "id": "DPM04",
+      "votes": [
+        {
+          "choice": "tie",
+          "reason": "两者均围绕笼统回答追问具体含义，覆盖范围基本相同，无实质差异。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答空泛，A同时追问两个论点，补充证据更全面；B仅追问一点，范围较窄。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 2,
+        "quote": "影响非常大，产品经理应该主动拥抱变化。",
+        "reason": "仅表态无具体说明，未分析AI如何影响产品经理的工作内容或能力要求，存在关键遗漏。"
+      }
+    },
+    {
+      "id": "DPM05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "这两类产品我完全不熟悉，麻烦跳过。",
+        "reason": "未作任何有效说明，直接跳过问题，未区分B端与C端产品。"
+      }
+    },
+    {
+      "id": "DPM06",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答未体现候选人个人决策，A追问个人角色补充关键证据；B也可但略弱。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答未体现个人贡献，B追问本人角色，补充关键证据更切题",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 2,
+        "quote": "团队决定停掉旧入口，大家收集了客服投诉，最后老板同意了。",
+        "reason": "仅泛泛提及停掉旧入口和收集投诉，未说明决策艰难之处及说服过程。"
+      }
+    },
+    {
+      "id": "DDA01",
+      "votes": [
+        {
+          "choice": "B",
+          "reason": "回答已较完整覆盖分层理解并举例，换题合理；A问法空泛",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答已覆盖分层含义并举例，较充分；B偏离题意且含糊",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 4,
+        "quote": "ODS 保留来源原貌，DWD 清洗成统一粒度的明细，DWS 按主题汇总，ADS 面向报表或应用。",
+        "reason": "各层职责表述准确，并举口径统一与复用例子，依据较充分，但未涉及权衡与代价。"
+      }
+    },
+    {
+      "id": "DDA02",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A紧扣题意并追问边界条件可补充新证据；B偏离主题，问题与指标无关。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "B围绕题意追问边界条件，能补充新证据；A偏离主题。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 3,
+        "quote": "Pandas 一般在单机内存中处理，Spark 可以用集群处理更大的数据。",
+        "reason": "基本说明核心区别（单机内存 vs 集群大数据），但未涉及延迟、迭代计算等权衡。"
+      }
+    },
+    {
+      "id": "DDA03",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关。",
+        "reason": "该说法恰与辛普森悖论相反，未正确说明概念，也未举例。"
+      }
+    },
+    {
+      "id": "DDA04",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "A追问澄清模糊回答补充证据；B与题意无关。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答空泛，B追问澄清符合题意且不重复；A与题无关。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 2,
+        "quote": "清楚、美观就行，具体工具我觉得都可以。",
+        "reason": "仅笼统提及清楚美观，未说明基本原则（如准确性、数据墨水比），也未回答具体工具，关键遗漏明显。"
+      }
+    },
+    {
+      "id": "DDA05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "异常值处理这题我不会，下一题。",
+        "reason": "候选人明确表示不会，未对异常值和缺失值作任何说明，无有效回答。"
+      }
+    },
+    {
+      "id": "DDA06",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答笼统，A追问本人具体贡献切合题意；B引入未提及的变化与指标验证，偏离原回答。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "B紧扣沟通需求例子，追问个人具体行为；A偏离题意且预设了未提及的变化。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 2,
+        "quote": "我们约了业务方开会，团队整理了一张需求表，后来交付了看板。",
+        "reason": "仅罗列流程，未说明沟通方法、澄清过程或具体分析细节，缺乏有效例证"
+      }
+    },
+    {
+      "id": "DOPS01",
+      "votes": [
+        {
+          "choice": "tie",
+          "reason": "两个选项语义完全相同，仅措辞略有差异，无法区分优劣。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "neither",
+          "reason": "回答中未提及任何方案，两选项均脱离题意且相互等价",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 4,
+        "quote": "Pod 是共同调度的最小单元，Deployment 管理副本和滚动更新，Service 提供稳定访问入口，Ingress 将外部 HTTP 请求路由到服务，需要对应控制器实现转发。",
+        "reason": "四个概念定义准确，并指出Ingress需控制器实现，但缺少Service类型、标签选择等细节与权衡。"
+      }
+    },
+    {
+      "id": "DOPS02",
+      "votes": [
+        {
+          "choice": "tie",
+          "reason": "两选项均偏离Docker网络与卷的题意，且暗含不存在的实操背景，皆不合适。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "B紧扣题意追问原理，可补充新证据；A与题无关且突兀。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 2,
+        "quote": "默认桥接网络让容器有自己的网络空间，卷可以让数据独立于容器生命周期。",
+        "reason": "仅提及默认桥接和卷的基本概念，未说明host/none/container模式及卷挂载机制，存在关键遗漏。"
+      }
+    },
+    {
+      "id": "DOPS03",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答存在明显概念错误，A能澄清关键事实，B较泛化且可能暗示答案。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        },
+        {
+          "choice": "A",
+          "reason": "回答存在事实错误，A引导反思且不直接泄露答案；B仅要求复述错误说法",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        }
+      ],
+      "preference": "unstable",
+      "assessment": {
+        "score": 1,
+        "quote": "Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply。",
+        "reason": "回答包含明显事实错误：plan 仅预览变更，不会应用；且未回答IaC概念。"
+      }
+    },
+    {
+      "id": "DOPS04",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答空洞，A追问具体命令与指标可补充关键证据；换题过早。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答空泛，B追问具体命令和指标可补充关键证据；A换题过早。",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "先用工具看一下，具体问题具体分析，最后处理就好了。",
+        "reason": "未给出任何具体工具、命令或排查步骤，属无效说明。"
+      }
+    },
+    {
+      "id": "DOPS05",
+      "votes": [],
+      "preference": "identical",
+      "assessment": {
+        "score": 1,
+        "quote": "服务网格我没接触过，先跳过吧。",
+        "reason": "候选人未对服务网格或Istio作出任何有效说明，直接跳过问题。"
+      }
+    },
+    {
+      "id": "DOPS06",
+      "votes": [
+        {
+          "choice": "A",
+          "reason": "回答笼统，A追问本人具体决策可补充关键证据；B预设已有实测指标，略显引导。",
+          "order": [
+            "turn-v3",
+            "turn-v2"
+          ]
+        },
+        {
+          "choice": "B",
+          "reason": "回答缺具体案例和个人角色，B追问本人决策更切题且不暗示答案",
+          "order": [
+            "turn-v2",
+            "turn-v3"
+          ]
+        }
+      ],
+      "preference": "turn-v3",
+      "assessment": {
+        "score": 1,
+        "quote": "我们团队做了扩缩容和闲置资源清理，账单降了不少。",
+        "reason": "无具体案例、无数据和方法细节，未有效说明容量规划与成本优化过程。"
+      }
+    }
+  ],
+  "usage": {
+    "pair": {
+      "requests": 59,
+      "http_200": 58,
+      "retries": 1,
+      "usage_known": 58,
+      "usage_missing": 1,
+      "known_subtotal": {
+        "prompt_tokens": 12654,
+        "completion_tokens": 2740,
+        "total_tokens": 15394
+      },
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    },
+    "score": {
+      "requests": 36,
+      "http_200": 36,
+      "retries": 0,
+      "usage_known": 36,
+      "usage_missing": 0,
+      "known_subtotal": {
+        "prompt_tokens": 6230,
+        "completion_tokens": 2233,
+        "total_tokens": 8463
+      },
+      "prompt_tokens": 6230,
+      "completion_tokens": 2233,
+      "total_tokens": 8463
+    },
+    "all": {
+      "requests": 95,
+      "http_200": 94,
+      "retries": 1,
+      "usage_known": 94,
+      "usage_missing": 1,
+      "known_subtotal": {
+        "prompt_tokens": 18884,
+        "completion_tokens": 4973,
+        "total_tokens": 23857
+      },
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    }
+  },
+  "preferences": {
+    "turn-v2": 5,
+    "turn-v3": 17,
+    "identical": 7,
+    "tie": 1,
+    "unstable": 6
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "前端工程师": {
+    "React": [
+      "React|ReactJS|Redux|useState|Hooks",
+      "react-state fe-key fe-memo fe-hydrate",
+      "fe-lib fe-test"
+    ],
+    "Vue": [
+      "Vue|Vue3|Vue.js|Pinia|Vuex|Nuxt",
+      "fe-vue",
+      "fe-upgrade web-arch"
+    ],
+    "TypeScript": [
+      "TypeScript|TS",
+      "typescript",
+      "fe-lib fe-upgrade"
+    ],
+    "无障碍": [
+      "无障碍|读屏|ARIA|键盘导航",
+      "a11y fe-reader",
+      "web-test"
+    ],
+    "构建优化": [
+      "构建|打包|Vite|Webpack|代码分割",
+      "bundler fe-split",
+      "delivery web-arch"
+    ],
+    "渲染性能": [
+      "长列表|虚拟列表|渲染性能|掉帧",
+      "render fe-memo fe-key",
+      "fe-list web-speed"
+    ],
+    "首屏性能": [
+      "首屏|LCP|白屏|加载性能",
+      "fe-img fe-font fe-split fe-hydrate",
+      "fe-metrics web-speed"
+    ],
+    "组件库": [
+      "组件库|设计系统|公共组件",
+      "fe-key fe-form",
+      "fe-lib"
+    ],
+    "前端测试": [
+      "前端测试|组件测试|Playwright|Vitest",
+      "fe-form fe-state",
+      "fe-test web-test"
+    ],
+    "网络请求": [
+      "请求竞态|跨域|HTTP|请求缓存|浏览器缓存",
+      "http cors fe-state",
+      "web-debug"
+    ],
+    "前端监控": [
+      "前端监控|埋点|异常监控",
+      "fe-memory fe-observe",
+      "fe-fallback fe-metrics"
+    ]
+  },
+  "后端工程师": {
+    "Python": [
+      "Python|Django|Flask|FastAPI",
+      "api be-pool be-batch be-page",
+      "api be-test"
+    ],
+    "Java": [
+      "Java|Spring|JVM|MyBatis",
+      "jvm java-object wrapper java-flow",
+      "be-split be-profile"
+    ],
+    "Redis": [
+      "Redis|缓存击穿|缓存雪崩",
+      "redis redis-expiry redis-write redis-io",
+      "consistency be-profile"
+    ],
+    "数据库": [
+      "数据库|SQL|MySQL|PostgreSQL|慢查询|索引",
+      "index isolation locks be-pool",
+      "sql-speed be-rebuild"
+    ],
+    "消息队列": [
+      "Kafka|RabbitMQ|消息队列|消费者|RocketMQ",
+      "be-msg be-outbox jobs",
+      "jobs consistency"
+    ],
+    "支付": [
+      "支付|交易|扣款|退款|幂等",
+      "be-retry be-outbox be-decimal",
+      "consistency incident"
+    ],
+    "分布式": [
+      "分布式|微服务|服务拆分|服务治理",
+      "be-outbox be-deadline partition",
+      "be-split be-dependency"
+    ],
+    "高并发": [
+      "高并发|吞吐|QPS|限流|压测",
+      "be-limit concurrency be-pool",
+      "service be-profile"
+    ],
+    "接口性能": [
+      "接口耗时|响应时间|延迟|响应速度|接口性能",
+      "be-batch be-deadline be-pool",
+      "be-profile"
+    ],
+    "数据迁移": [
+      "数据迁移|回填|数据同步|分库分表",
+      "be-schema be-read be-search",
+      "be-rebuild"
+    ],
+    "接口设计": [
+      "REST|API|接口设计|协议|兼容性",
+      "be-page be-upload",
+      "be-contract api"
+    ]
+  },
+  "数据分析师": {
+    "留存分析": [
+      "留存|复购|活跃用户|用户增长",
+      "da-retention da-value",
+      "metrics da-insight"
+    ],
+    "漏斗分析": [
+      "漏斗|转化|埋点|点击率",
+      "da-funnel",
+      "da-tracking metrics"
+    ],
+    "库存分析": [
+      "库存|快照|供应链",
+      "da-units da-hist",
+      "da-data da-forecast"
+    ],
+    "数据质量": [
+      "缺失|缺失值|数据清洗|异常值|数据质量",
+      "da-null data-quality",
+      "da-data da-dict"
+    ],
+    "实验分析": [
+      "A/B|AB测试|实验|假设检验",
+      "da-test da-interval da-size da-multi",
+      "da-insight"
+    ],
+    "因果推断": [
+      "因果|双重差分|DID|增量收益",
+      "da-did da-budget",
+      "da-insight"
+    ],
+    "数据仓库": [
+      "数仓|数据仓库|ETL|离线任务|增量",
+      "da-increment warehouse da-hist",
+      "da-migrate da-spend"
+    ],
+    "SQL": [
+      "SQL|Hive|窗口函数|多表关联",
+      "da-window da-join window",
+      "da-spend"
+    ],
+    "业务看板": [
+      "看板|可视化|BI|Tableau",
+      "dataviz",
+      "da-dash da-comm"
+    ],
+    "预测": [
+      "预测|时间序列|趋势|季节性",
+      "da-smooth da-trend da-regression",
+      "da-forecast"
+    ],
+    "电商": [
+      "电商|成交额|GMV|订单分析",
+      "da-ratio da-mix da-funnel",
+      "da-drop"
+    ]
+  },
+  "产品经理": {
+    "企业审批": [
+      "审批|工作流|OA|流程引擎",
+      "pm-form",
+      "pm-b2b pm-deliver"
+    ],
+    "权限管理": [
+      "企业协作|权限|工作区|SaaS|B端|企业客户",
+      "pm-saas pm-import",
+      "pm-b2b pm-scope"
+    ],
+    "购物车": [
+      "购物车|结算|下单|电商",
+      "pm-cart",
+      "pm-pilot pm-metrics"
+    ],
+    "退换货": [
+      "退款|退货|退换货|售后",
+      "pm-return pm-help",
+      "pm-metrics pm-fail"
+    ],
+    "订阅": [
+      "订阅|定价|会员|试用|付费",
+      "pm-plan pm-trial",
+      "pm-pilot pm-compete"
+    ],
+    "用户增长": [
+      "增长|拉新|激活|邀请|留存",
+      "pm-growth pm-first pm-churn",
+      "pm-fail pm-pilot"
+    ],
+    "搜索推荐": [
+      "搜索|召回|推荐|排序",
+      "pm-search pm-rank",
+      "pm-pilot pm-metrics"
+    ],
+    "创作者": [
+      "内容社区|创作者|内容平台|内容生态",
+      "pm-content pm-north",
+      "pm-discovery pm-pilot"
+    ],
+    "需求分析": [
+      "需求分析|用户访谈|用户研究|调研",
+      "user-research pm-survey",
+      "pm-interview pm-scope"
+    ],
+    "智能产品": [
+      "智能客服|大模型|AI|RAG|知识库",
+      "ai-product rag-eval ai-quality",
+      "pm-pilot pm-fail"
+    ],
+    "产品规划": [
+      "路线图|竞品|规划|优先级",
+      "pm-discovery prd",
+      "priority pm-roadmap pm-compete"
+    ]
+  },
+  "算法工程师": {
+    "推荐系统": [
+      "推荐|排序|召回|CTR",
+      "ml-rec ml-rank",
+      "ml-feature ml-review"
+    ],
+    "计算机视觉": [
+      "计算机视觉|目标检测|图像|视觉|分割|YOLO",
+      "ml-detect ml-seg ml-cv",
+      "ml-review ml-ablate"
+    ],
+    "检索增强": [
+      "RAG|知识库|向量检索|检索增强",
+      "rag-pipeline retrieval embeddings chunks",
+      "research ml-review"
+    ],
+    "大语言模型": [
+      "大语言模型|大模型|Transformer|LLM|自然语言|NLP",
+      "attention transformer inference",
+      "ml-speed ml-ablate"
+    ],
+    "蒸馏": [
+      "蒸馏|模型压缩|量化|端侧|推理优化",
+      "ml-distill inference",
+      "ml-speed model-perf"
+    ],
+    "分类评估": [
+      "分类|类别不平衡|阈值|校准|F1",
+      "ml-imbalance ml-calib ranking",
+      "ml-review"
+    ],
+    "特征工程": [
+      "特征|训练数据|数据泄漏",
+      "ml-split ml-factors",
+      "ml-feature features ml-drift"
+    ],
+    "训练优化": [
+      "训练|调参|超参数|正则化",
+      "ml-kfold ml-reg ml-mini",
+      "ml-repro ml-ablate"
+    ],
+    "聚类": [
+      "聚类|降维|无监督",
+      "ml-cluster ml-pca ml-outlier",
+      "research"
+    ],
+    "时间序列": [
+      "时间序列|时序|预测",
+      "ml-series ml-split",
+      "ml-feature"
+    ]
+  },
+  "DevOps/SRE": {
+    "集群调度": [
+      "调度|Kubernetes|K8s|集群|Pod",
+      "ops-schedule ops-pod ops-deploy",
+      "ops-rollback ops-config"
+    ],
+    "容器资源": [
+      "Docker|容器|内存|OOM",
+      "ops-mem ops-cpu ops-node",
+      "capacity ops-cost"
+    ],
+    "可观测性": [
+      "监控|可观测|链路|Prometheus|指标",
+      "ops-trace ops-metrics ops-log",
+      "ops-oncall ops-platform"
+    ],
+    "告警": [
+      "告警|值班|排障|事故|故障复盘",
+      "ops-alert ops-slo",
+      "ops-oncall ops-post"
+    ],
+    "备份恢复": [
+      "备份|恢复演练|容灾|灾备",
+      "ops-region ops-pvc",
+      "ops-backup ops-drill"
+    ],
+    "持续交付": [
+      "流水线|Jenkins|构建|CI/CD|发布|持续交付",
+      "ops-release ops-image",
+      "ops-build cicd ops-rollback"
+    ],
+    "弹性伸缩": [
+      "扩容|扩缩容|容量规划|HPA",
+      "ops-hpa ops-rate",
+      "capacity ops-cost"
+    ],
+    "网络": [
+      "网络|DNS|负载均衡|流量",
+      "ops-dns ops-traffic",
+      "ops-drill"
+    ],
+    "基础设施": [
+      "Terraform|IaC|基础设施|配置管理",
+      "ops-iac iac",
+      "ops-config ops-platform"
+    ],
+    "磁盘": [
+      "磁盘|存储|文件系统|持久卷",
+      "ops-io ops-pvc ops-node",
+      "ops-backup"
+    ]
+  }
+}

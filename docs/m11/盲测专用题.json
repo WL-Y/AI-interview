@@ -1,0 +1,83 @@
+{
+  "holdout:entitlements": {
+    "role": "产品经理",
+    "phase": "tech_foundation",
+    "text": "订阅升级与退款时，怎样避免权益状态与实际支付状态不一致？",
+    "points": [
+      "区分支付结果和权益有效期",
+      "给出重复通知、撤销和异常补偿的处理方式"
+    ]
+  },
+  "holdout:localization": {
+    "role": "产品经理",
+    "phase": "tech_foundation",
+    "text": "软件要进入多个国家，你怎样处理价格、时区和不同语言的显示问题？",
+    "points": [
+      "区分存储和本地展示规则",
+      "说明极端场景和验收方法"
+    ]
+  },
+  "holdout:accessibility": {
+    "role": "产品经理",
+    "phase": "tech_foundation",
+    "text": "针对低视力用户，你会如何改进并验证支付确认页的可用性？",
+    "points": [
+      "辨识具体操作障碍",
+      "说明辅助能力及任务测试"
+    ]
+  },
+  "holdout:notification": {
+    "role": "产品经理",
+    "phase": "project_deep_dive",
+    "text": "讲一次你参与的消息打扰治理，如何处理频率限制与重要通知的冲突？",
+    "points": [
+      "说明个人职责和消息分层",
+      "说明频控策略与退订反馈"
+    ]
+  },
+  "holdout:attribution": {
+    "role": "数据分析师",
+    "phase": "project_deep_dive",
+    "text": "讲一次渠道归因实践，你怎样处理跨设备和多触点的重复归因？",
+    "points": [
+      "身份合并与归因窗口",
+      "转化去重与无法匹配时的处理"
+    ]
+  },
+  "holdout:sessionization": {
+    "role": "数据分析师",
+    "phase": "project_deep_dive",
+    "text": "讲一次你为行为日志设计会话切分的经历，怎么处理跨日和迟到事件？",
+    "points": [
+      "会话边界与事件顺序",
+      "补算和校验方式"
+    ]
+  },
+  "holdout:clock": {
+    "role": "DevOps/SRE",
+    "phase": "project_deep_dive",
+    "text": "多机房时钟同步如何落地？请结合实际项目说明时钟漂移的处理过程。",
+    "points": [
+      "解释漂移的影响及定位方式",
+      "说明校时与验证步骤"
+    ]
+  },
+  "holdout:tls-renew": {
+    "role": "DevOps/SRE",
+    "phase": "tech_foundation",
+    "text": "如何安排多个业务域名的证书自动续期并确认新证书已经生效？",
+    "points": [
+      "安排分批续期及失败告警",
+      "检查实际对外服务和回退能力"
+    ]
+  },
+  "holdout:restore": {
+    "role": "DevOps/SRE",
+    "phase": "tech_foundation",
+    "text": "备份成功能否说明可以恢复？你如何制定并验证恢复目标？",
+    "points": [
+      "区分恢复时间和可接受的数据损失",
+      "解释隔离恢复演练与一致性验证"
+    ]
+  }
+}

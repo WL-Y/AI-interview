@@ -1,0 +1,473 @@
+{
+  "started": "2026-12-15T10:01:36.253290+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "on",
+  "max_calls": 12,
+  "kind": "paired_final_review",
+  "input_sha256": "865ab4f3517863403ec8bc8aa2f400838d6d7744b8d1072b455fb18f7897147a",
+  "systems": [
+    "1cbcc8ff6311ffb757b29a09b79302a668358fe75a251b23ebd0ed213e2e2edb",
+    "b36e4f10f9f544c1c0402bd2a3ddb9589629a8a327a1210813b979fc1bae1e88"
+  ],
+  "rows": [
+    {
+      "role": "DevOps/SRE",
+      "roots": 10,
+      "prompt_sha256": "ec7500fc431564235fb650473f220b7e0fac3f71e27ae1ca86975ab3e079539d",
+      "review-v3": {
+        "dimensions": [
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "project_experience",
+          "project_experience",
+          "communication"
+        ],
+        "error": "Duplicate dimension or missing evidence"
+      },
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "validated": [
+          {
+            "span": {
+              "start": 0,
+              "end": 135
+            },
+            "question_id": "753afe97eb57414c9b1acd3fc190597e",
+            "quote": "Pod 是最小调度单元，一个 Pod 里放紧密耦合的容器。Service 提供稳定访问入口，通过标签选择器把请求转到后端 Pod。Deployment 管副本和滚动发布，能自动恢复异常实例。Ingress 负责七层入口，用域名和路径把外部流量转发到不同 Service。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "准确区分四个核心概念，并联系实际应用，结构清晰。可进一步说明探针和声明式更新对滚动发布的支撑，增强深度。"
+          },
+          {
+            "span": {
+              "start": 43,
+              "end": 104
+            },
+            "question_id": "77a62244297646758f1943457dfce1e8",
+            "quote": "我第一时间看监控确认峰值来源，然后临时扩容应用实例、调大连接池并加了限流。事后把限流阈值和自动扩容策略沉淀下来，防止再犯。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "覆盖了处理步骤和后续沉淀，但缺少故障影响范围与关键时间点、根因说明。建议补充分层定位流程和演练验证，体现复盘深度。"
+          },
+          {
+            "span": {
+              "start": 21,
+              "end": 93
+            },
+            "question_id": "ca73b8ee78b64be9af8a670077f0af87",
+            "quote": "自动化是把部署和运维操作脚本化，减少人为失误；可观测是通过监控、日志和告警快速定位问题；韧性则是关注容灾、限流和回滚，保证在线订购服务持续可用。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 3,
+            "comment": "三个关键词定义清晰，有个人理解，但未用具体案例举证改进效果。建议结合一次自动化成果或故障恢复实例，让表达更有说服力。"
+          }
+        ]
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 12672,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1789,
+          "completion_tokens": 1056,
+          "prompt_cache_hit_tokens": 1664,
+          "total_tokens": 2845
+        },
+        {
+          "status": 200,
+          "ms": 5574,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1901,
+          "completion_tokens": 454,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 2355
+        }
+      ]
+    },
+    {
+      "role": "产品经理",
+      "roots": 10,
+      "prompt_sha256": "fa0b9bd7ff76badd40032dacf05d76983fb2139e67996639c40982a887d15ee4",
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "validated": [
+          {
+            "span": {
+              "start": 42,
+              "end": 69
+            },
+            "question_id": "c05812fda44a45f0b3c5df4fb36402e3",
+            "quote": "我访谈了8位高频用户，重点观察他们点餐时的停顿和抱怨点",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "能结合方法论说明调研步骤和结论，但未讨论抽样偏差或局限性，说服力有限。建议补充样本代表性和验证机制。"
+          },
+          {
+            "span": {
+              "start": 38,
+              "end": 69
+            },
+            "question_id": "11e6b68ba7834c07833e07e6c73ac46f",
+            "quote": "我拿出用户行为数据，发现自取使用率不足5%，而外卖转化瓶颈明显",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "能说明决策依据和数据支撑，但对备选方案、风险或后续结果缺乏讨论，深入度不足。建议补充冲突目标和落地效果。"
+          },
+          {
+            "span": {
+              "start": 17,
+              "end": 44
+            },
+            "question_id": "5631ee24bf4d4a66a1975410e0adb531",
+            "quote": "需求来源更多是高层业务目标，还是来自用户反馈和数据分析",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "表达清晰，通过具体问题主动澄清工作方式，体现沟通目标性。建议可进一步追问团队近期挑战以展示思考深度。"
+          }
+        ]
+      },
+      "review-v3": {
+        "dimensions": [
+          "communication",
+          "communication",
+          "project_experience",
+          "project_experience",
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "communication",
+          "communication"
+        ],
+        "error": "Duplicate dimension or missing evidence"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 4431,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1773,
+          "completion_tokens": 345,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 2118
+        },
+        {
+          "status": 200,
+          "ms": 16951,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1661,
+          "completion_tokens": 1550,
+          "prompt_cache_hit_tokens": 1536,
+          "total_tokens": 3211
+        }
+      ]
+    },
+    {
+      "role": "前端工程师",
+      "roots": 10,
+      "prompt_sha256": "e411e1e1326bd8d2523d5b449db44d1769eb20a921b8d52c465175a41a4ed277",
+      "review-v3": {
+        "dimensions": [
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "project_experience",
+          "project_experience",
+          "communication",
+          "communication",
+          "communication",
+          "communication"
+        ],
+        "error": "Duplicate dimension or missing evidence"
+      },
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "error": "Unverified answer excerpt"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 18587,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1805,
+          "completion_tokens": 1660,
+          "prompt_cache_hit_tokens": 1792,
+          "total_tokens": 3465
+        },
+        {
+          "status": 200,
+          "ms": 5376,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1917,
+          "completion_tokens": 427,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 2344
+        }
+      ]
+    },
+    {
+      "role": "后端工程师",
+      "roots": 10,
+      "prompt_sha256": "8b794ea1f743629ba2cff0806279f2892f3a4bb15ec5402a76272587ac6b5a2e",
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "validated": [
+          {
+            "span": {
+              "start": 20,
+              "end": 59
+            },
+            "question_id": "882ab8a9dd8c437b8d0426dcc1f0d7ac",
+            "quote": "本地缓存会导致各节点数据不一致，比如商品库存或价格更新后，不同实例可能读到旧值",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "能结合多实例部署对比本地缓存与Redis的一致性和原子预扣，说明取舍得当。建议补充网络延迟、容量或失效策略，并练习抽象原理而非仅结合项目。"
+          },
+          {
+            "span": {
+              "start": 66,
+              "end": 97
+            },
+            "question_id": "806a6ab8011e4a90875ad77c0a44d369",
+            "quote": "止损是临时加Redis预扣减降级，复盘后改造成异步扣库存加对账",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "提供了完整时间线，但缺少负责人、验证方式及对账细节，影响复盘深度。建议用数据量化和明确改进步骤，说明自己主导的环节和性能结果。"
+          },
+          {
+            "span": {
+              "start": 31,
+              "end": 84
+            },
+            "question_id": "b7b92eb1f3e44bd29e586368eb1432b7",
+            "quote": "通过接口幂等和库存预扣保证订单稳定；用Redis缓存热点商品数据，把查询接口响应从800ms降到200ms",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "结构清晰，用具体例子和量化结果支撑概括，表达有效。建议控制语速，预先准备两三个可深挖的点，注意听清追问再做细节展开。"
+          }
+        ]
+      },
+      "review-v3": {
+        "dimensions": [],
+        "error": "Invalid final review"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 5253,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1824,
+          "completion_tokens": 396,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 2220
+        },
+        {
+          "status": 200,
+          "ms": 24886,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1712,
+          "completion_tokens": 2048,
+          "prompt_cache_hit_tokens": 1664,
+          "total_tokens": 3760
+        }
+      ]
+    },
+    {
+      "role": "数据分析师",
+      "roots": 11,
+      "prompt_sha256": "21ce8c292b0901e142c26fcf991b98883e9c054a1fdc5635c9fd7eb61f8ff251",
+      "review-v3": {
+        "dimensions": [
+          "communication",
+          "communication",
+          "communication",
+          "communication",
+          "communication",
+          "project_experience",
+          "project_experience",
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "tech_depth"
+        ],
+        "error": "Duplicate dimension or missing evidence"
+      },
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "validated": [
+          {
+            "span": {
+              "start": 0,
+              "end": 66
+            },
+            "question_id": "81d9b72f53344f15925a97a1b46185cb",
+            "quote": "漏斗分析我会按关键转化步骤拆解，比如在线订购服务里会看访问、选品、加购、提交支付、支付成功各步转化率，并对比不同渠道或时段找流失点。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "能说明漏斗和留存的基本用法，但未结合转化窗口、同期群等细节展开，深度一般。建议补充窗口定义、同期群对比和留存口径，练习说明边界条件。"
+          },
+          {
+            "span": {
+              "start": 32,
+              "end": 93
+            },
+            "question_id": "c8663363906f46b094ac3038db828217",
+            "quote": "我先按小时拆分订单漏斗，确认集中在傍晚；再对比活动配置和埋点日志，发现新上的优惠券规则没限制叠加，导致部分订单被风控拒绝。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "展示了完整的排查路径，包含拆解、配置核对、风控原因和修复，逻辑较清晰。建议继续补充口径排查细节和验证根因的方法，以体现更完整的复盘。"
+          },
+          {
+            "span": {
+              "start": 9,
+              "end": 68
+            },
+            "question_id": "f4ee78e32d124170bb9bc4f792a2d76d",
+            "quote": "我会先确认需求口径，保证取数准确；分析中常与产品和运营对齐背景，避免数字脱离业务；最后把结论整理成可执行的报表或建议。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "概括清晰，三个关键词都对应了具体做法，能体现沟通和落地的思路。建议进一步用简短案例说明验证方法，突出结论对业务的实际影响。"
+          }
+        ]
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 20451,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1797,
+          "completion_tokens": 1903,
+          "prompt_cache_hit_tokens": 1792,
+          "total_tokens": 3700
+        },
+        {
+          "status": 200,
+          "ms": 5318,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1909,
+          "completion_tokens": 436,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 2345
+        }
+      ]
+    },
+    {
+      "role": "算法工程师",
+      "roots": 10,
+      "prompt_sha256": "4013f48d51ab7f60cb651b92829a82835652a2586d97956fe19b0d4aea9d458c",
+      "review-v3.1": {
+        "dimensions": [
+          "tech_depth",
+          "project_experience",
+          "communication"
+        ],
+        "validated": [
+          {
+            "span": {
+              "start": 0,
+              "end": 99
+            },
+            "question_id": "e0a3df9cec0847148db24a481d862bed",
+            "quote": "SFT 是有监督微调，用人工标注的问答数据让模型学会遵循指令。RLHF 先训练奖励模型，再用强化学习优化策略，能表达偏好但流程复杂。DPO 直接用偏好对优化模型，省去奖励模型和强化学习步骤，更稳定。",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "对SFT、RLHF、DPO的核心机制和差异解释准确，补充了应用边界。建议进一步说明RLHF的奖励模型训练目标以体现闭环理解。"
+          },
+          {
+            "span": {
+              "start": 77,
+              "end": 105
+            },
+            "question_id": "8de671b3f5f44c05898bd3731886d5cc",
+            "quote": "我采用滑动窗口加时间衰减聚合，降低长序列带来的稀疏影响。",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "结合业务背景描述了特征构建方法，并提及具体技术手段。建议补充特征增益量化结果和训练阶段防泄漏措施，以展示完整实践闭环。"
+          },
+          {
+            "span": {
+              "start": 0,
+              "end": 81
+            },
+            "question_id": "4e83ec81a4bf4d3682f5a76afbcde7b0",
+            "quote": "我想确认这个岗位当前最核心的算法目标是提升转化率，还是优先优化用户留存和长期价值？因为这两种方向会影响模型评估指标和特征设计重点，我想提前了解团队近期的业务侧重。",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "问题紧扣岗位核心，逻辑清晰，能引导面试官给出有效信息。建议在反问中增加对团队现有难点或资源的了解，使沟通更有深度。"
+          }
+        ]
+      },
+      "review-v3": {
+        "dimensions": [
+          "tech_depth",
+          "tech_depth",
+          "tech_depth",
+          "project_experience",
+          "project_experience",
+          "communication",
+          "communication",
+          "communication",
+          "communication"
+        ],
+        "error": "Duplicate dimension or missing evidence"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 5210,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1866,
+          "completion_tokens": 432,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 2298
+        },
+        {
+          "status": 200,
+          "ms": 19346,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1754,
+          "completion_tokens": 1614,
+          "prompt_cache_hit_tokens": 1664,
+          "total_tokens": 3368
+        }
+      ]
+    }
+  ]
+}

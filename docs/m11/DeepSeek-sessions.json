@@ -1,0 +1,3867 @@
+{
+  "started": "2026-12-15T09:57:18.662549+08:00",
+  "model": "deepseek-v4-pro",
+  "synthetic": true,
+  "clarification": "on",
+  "max_calls": 162,
+  "kind": "full_simulation",
+  "duration_minutes": 15,
+  "version": "turn-v3",
+  "guarded": true,
+  "simulator_sha256": "b360280ca12d700227e7a8c43fdb4410253770763d2bcbde1d1a6ae61b926fe2",
+  "rows": [
+    {
+      "role": "DevOps/SRE",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "面试官你好，我有两年DevOps/SRE经验。主要工作是保障在线订购服务的稳定性和发布效率，负责CI/CD流程维护、容器化部署、监控告警和故障排查。平时也用Python写自动化脚本，喜欢把重复操作沉淀成工具。",
+          "id": "897e890f257849cc8cc0ab9fc70d149b",
+          "root": "897e890f257849cc8cc0ab9fc70d149b",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年DevOps/SRE经验",
+            "主要工作是保障在线订购服务的稳定性和发布效率，负责CI/CD流程维护、容器化部署、监控告警和故障排查",
+            "平时也用Python写自动化脚本，喜欢把重复操作沉淀成工具"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "897e890f257849cc8cc0ab9fc70d149b",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "用三个关键词描述你在基础设施和稳定性方面的核心能力。",
+          "answer": "我会用“自动化”“可观测”“韧性”来概括。自动化是把部署和运维操作脚本化，减少人为失误；可观测是通过监控、日志和告警快速定位问题；韧性则是关注容灾、限流和回滚，保证在线订购服务持续可用。",
+          "id": "ca73b8ee78b64be9af8a670077f0af87",
+          "root": "ca73b8ee78b64be9af8a670077f0af87",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "自动化是把部署和运维操作脚本化，减少人为失误",
+            "可观测是通过监控、日志和告警快速定位问题",
+            "韧性则是关注容灾、限流和回滚，保证在线订购服务持续可用"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "ca73b8ee78b64be9af8a670077f0af87",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "说一次你印象最深的大规模线上故障处理经历。",
+          "answer": "之前在线订购服务做促销活动，流量突然涨了三倍，数据库连接池被打满，下单接口大面积超时。我第一时间看监控确认峰值来源，然后临时扩容应用实例、调大连接池并加了限流。事后把限流阈值和自动扩容策略沉淀下来，防止再犯。",
+          "id": "77a62244297646758f1943457dfce1e8",
+          "root": "77a62244297646758f1943457dfce1e8",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "流量突然涨了三倍，数据库连接池被打满，下单接口大面积超时",
+            "临时扩容应用实例、调大连接池并加了限流",
+            "事后把限流阈值和自动扩容策略沉淀下来"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "77a62244297646758f1943457dfce1e8",
+            "suggested": "DEEPEN",
+            "action": "CLARIFY",
+            "reason": "gap",
+            "objective": "measurement",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "请说明你用哪项实测指标验证了这次变化？",
+          "answer": "我用的核心指标是下单接口的P99响应时间。处理前P99从平日的280ms涨到3秒以上，扩容和限流生效后10分钟内回落到500ms左右。另外还看了错误率，从12%降回0.5%以下。",
+          "id": "ffd7eb765f91473b8897ef7b855f4a1e",
+          "root": "77a62244297646758f1943457dfce1e8",
+          "parent": "77a62244297646758f1943457dfce1e8",
+          "index": 1,
+          "objective": "measurement",
+          "evidence": [
+            "下单接口的P99响应时间",
+            "处理前P99从平日的280ms涨到3秒以上，扩容和限流生效后10分钟内回落到500ms左右",
+            "错误率，从12%降回0.5%以下"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "ffd7eb765f91473b8897ef7b855f4a1e",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "covered",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你是如何做容量规划和成本优化的？举一个具体案例。",
+          "answer": "我会结合在线订购服务的流量模型做容量规划。平时按日均订单和促销峰值预留资源，至少留30%余量。成本上做过一次优化：把非核心批处理迁到低规格实例，并设置夜间缩容，月成本降了约15%，同时保持核心链路不变。",
+          "id": "af46f4046ac44fa4b210b582e7e9d419",
+          "root": "af46f4046ac44fa4b210b582e7e9d419",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "平时按日均订单和促销峰值预留资源，至少留30%余量",
+            "把非核心批处理迁到低规格实例，并设置夜间缩容，月成本降了约15%"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "af46f4046ac44fa4b210b582e7e9d419",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "mechanism",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你刚才的方案为什么能靠促销峰值和日均订单换算成实例数量来起作用？",
+          "answer": "促销流量和日常订单相关性强，我们会先算出峰值QPS相对日均的放大倍数，再用压测得到的单实例承载量去除。这样能把业务指标换算成所需实例数，比单纯看CPU更贴合在线订购场景。",
+          "id": "f0019d1837b24349983208726f0f8c54",
+          "root": "af46f4046ac44fa4b210b582e7e9d419",
+          "parent": "af46f4046ac44fa4b210b582e7e9d419",
+          "index": 1,
+          "objective": "mechanism",
+          "evidence": [
+            "我们会先算出峰值QPS相对日均的放大倍数，再用压测得到的单实例承载量去除"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f0019d1837b24349983208726f0f8c54",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "说说你对服务网格（Service Mesh）的理解。Istio 解决了什么问题？",
+          "answer": "服务网格我理解是把服务间通信从业务代码里抽出来，统一做流量管理、安全和可观测。Istio主要解决微服务多了以后，调用链复杂、重试熔断和TLS配置分散的问题。我在在线订购服务里还没上生产级Istio，只用过边车做灰度验证。",
+          "id": "ccab04662abf4d0bb14decfa4a1099f0",
+          "root": "ccab04662abf4d0bb14decfa4a1099f0",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "服务网格我理解是把服务间通信从业务代码里抽出来，统一做流量管理、安全和可观测",
+            "Istio主要解决微服务多了以后，调用链复杂、重试熔断和TLS配置分散的问题",
+            "只用过边车做灰度验证"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "ccab04662abf4d0bb14decfa4a1099f0",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "解释一下 CI/CD 流水线的最佳实践。你是如何设计蓝绿部署和灰度发布的？",
+          "answer": "CI/CD 最佳实践我会强调小步提交、自动化测试和可回滚。流水线里先跑单测、构建镜像，再做安全扫描和部署。蓝绿部署我会准备两套相同环境，切流量前做健康检查，异常随时回切。灰度发布则先放 5% 流量给新版本，观察错误率和延迟，再逐步扩大。",
+          "id": "5cc7edb2b4c34869b3cd2d8bd0f68c44",
+          "root": "5cc7edb2b4c34869b3cd2d8bd0f68c44",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "小步提交、自动化测试和可回滚",
+            "准备两套相同环境，切流量前做健康检查，异常随时回切",
+            "灰度发布则先放 5% 流量给新版本，观察错误率和延迟，再逐步扩大"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "5cc7edb2b4c34869b3cd2d8bd0f68c44",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "说说你对 K8s 核心概念（Pod、Service、Deployment、Ingress）的理解。",
+          "answer": "Pod 是最小调度单元，一个 Pod 里放紧密耦合的容器。Service 提供稳定访问入口，通过标签选择器把请求转到后端 Pod。Deployment 管副本和滚动发布，能自动恢复异常实例。Ingress 负责七层入口，用域名和路径把外部流量转发到不同 Service。平时在线订购服务就是靠这套来保证发布和平稳扩缩容。",
+          "id": "753afe97eb57414c9b1acd3fc190597e",
+          "root": "753afe97eb57414c9b1acd3fc190597e",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "Pod 是最小调度单元，一个 Pod 里放紧密耦合的容器",
+            "Service 提供稳定访问入口，通过标签选择器把请求转到后端 Pod",
+            "Deployment 管副本和滚动发布，能自动恢复异常实例"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "753afe97eb57414c9b1acd3fc190597e",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "Docker 的网络模式和存储卷分别是如何工作的？",
+          "answer": "Docker 网络模式我常用的是 bridge 和 host。bridge 会给容器分配独立虚拟网段，通过 NAT 访问外网，容器之间需要发布端口才能互通。存储卷主要用 volume 和 bind mount，volume 由 Docker 管理在 /var/lib/docker/volumes，适合在线订购服务保存配置和数据，容器重建后数据不丢。",
+          "id": "29a360224dfe40f28917a061441853df",
+          "root": "29a360224dfe40f28917a061441853df",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "bridge 会给容器分配独立虚拟网段，通过 NAT 访问外网",
+            "volume 由 Docker 管理在 /var/lib/docker/volumes，适合在线订购服务保存配置和数据，容器重建后数据不丢",
+            "容器之间需要发布端口才能互通"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "29a360224dfe40f28917a061441853df",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认这个团队目前容器化程度和发布频率是怎样的，以及在线订购服务后续是否有引入服务网格或GitOps的计划，因为这会影响我入职后优先投入的方向。",
+          "id": "d3f8bcd7b3b44b42b248caca0fb9ffc0",
+          "root": "d3f8bcd7b3b44b42b248caca0fb9ffc0",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想确认这个团队目前容器化程度和发布频率是怎样的",
+            "在线订购服务后续是否有引入服务网格或GitOps的计划",
+            "因为这会影响我入职后优先投入的方向"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "d3f8bcd7b3b44b42b248caca0fb9ffc0",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "我想了解这个岗位的日常值班和On-Call强度如何，以及SRE和业务研发在故障处理时的协作边界是否清晰，这会影响我后续如何规划自动化和稳定性改进。",
+          "id": "24ea7566e3e84ec3a22c028335778c3b",
+          "root": "24ea7566e3e84ec3a22c028335778c3b",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想了解这个岗位的日常值班和On-Call强度如何，以及SRE和业务研发在故障处理时的协作边界是否清晰，这会影响我后续如何规划自动化和稳定性改进。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "24ea7566e3e84ec3a22c028335778c3b",
+            "suggested": "ADVANCE",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 3.2,
+        "role": "DevOps/SRE",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 35,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "共 2 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，说明止损决策、根因和演练结果。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1595,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 147,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 202
+        },
+        {
+          "status": 200,
+          "ms": 3129,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 935,
+          "completion_tokens": 296,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1231
+        },
+        {
+          "status": 200,
+          "ms": 1952,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 219,
+          "completion_tokens": 58,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 277
+        },
+        {
+          "status": 200,
+          "ms": 3678,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 961,
+          "completion_tokens": 349,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1310
+        },
+        {
+          "status": 200,
+          "ms": 2170,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 293,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 358
+        },
+        {
+          "status": 200,
+          "ms": 2960,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 995,
+          "completion_tokens": 290,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1285
+        },
+        {
+          "status": 200,
+          "ms": 978,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 264,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 276
+        },
+        {
+          "status": 200,
+          "ms": 1370,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 374,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 433
+        },
+        {
+          "status": 200,
+          "ms": 2681,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1104,
+          "completion_tokens": 249,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1353
+        },
+        {
+          "status": 200,
+          "ms": 1978,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 450,
+          "completion_tokens": 64,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 514
+        },
+        {
+          "status": 200,
+          "ms": 4114,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1003,
+          "completion_tokens": 352,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1355
+        },
+        {
+          "status": 200,
+          "ms": 1153,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 279,
+          "completion_tokens": 18,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 297
+        },
+        {
+          "status": 200,
+          "ms": 1866,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 536,
+          "completion_tokens": 50,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 586
+        },
+        {
+          "status": 200,
+          "ms": 3304,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1093,
+          "completion_tokens": 268,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1361
+        },
+        {
+          "status": 200,
+          "ms": 2086,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 606,
+          "completion_tokens": 68,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 674
+        },
+        {
+          "status": 200,
+          "ms": 3712,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1011,
+          "completion_tokens": 359,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1370
+        },
+        {
+          "status": 200,
+          "ms": 2042,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 698,
+          "completion_tokens": 80,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 778
+        },
+        {
+          "status": 200,
+          "ms": 3224,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1037,
+          "completion_tokens": 346,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1383
+        },
+        {
+          "status": 200,
+          "ms": 2348,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 803,
+          "completion_tokens": 85,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 888
+        },
+        {
+          "status": 200,
+          "ms": 4087,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1050,
+          "completion_tokens": 378,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1428
+        },
+        {
+          "status": 200,
+          "ms": 2155,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 903,
+          "completion_tokens": 79,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 982
+        },
+        {
+          "status": 200,
+          "ms": 3889,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1035,
+          "completion_tokens": 400,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1435
+        },
+        {
+          "status": 200,
+          "ms": 1633,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1003,
+          "completion_tokens": 36,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1039
+        },
+        {
+          "status": 200,
+          "ms": 2964,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 977,
+          "completion_tokens": 305,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1282
+        },
+        {
+          "status": 200,
+          "ms": 1697,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1059,
+          "completion_tokens": 40,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1099
+        },
+        {
+          "status": 200,
+          "ms": 2755,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 977,
+          "completion_tokens": 260,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1237
+        },
+        {
+          "status": 200,
+          "ms": 18502,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1789,
+          "completion_tokens": 1768,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 3557
+        }
+      ]
+    },
+    {
+      "role": "产品经理",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "面试官你好，我有两年产品经理经验，主要做在线订购服务方向。曾负责一个线上订餐平台，从需求调研到上线迭代全程参与，熟悉用户流程设计和数据分析，技术理解力较强。",
+          "id": "b75b7636a47f44f79cb1375ba770fe5f",
+          "root": "b75b7636a47f44f79cb1375ba770fe5f",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年产品经理经验，主要做在线订购服务方向",
+            "曾负责一个线上订餐平台，从需求调研到上线迭代全程参与",
+            "熟悉用户流程设计和数据分析，技术理解力较强"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "b75b7636a47f44f79cb1375ba770fe5f",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "用三个关键词描述你作为产品经理的核心优势。",
+          "answer": "我的核心优势是用户洞察、数据驱动和跨团队协作。用户洞察让我准确捕捉点餐用户的核心需求，数据驱动帮我优化订购转化路径，跨团队协作确保研发和运营高效落地项目目标。",
+          "id": "2a385882531b445fbb7e3bdd703f2fd5",
+          "root": "2a385882531b445fbb7e3bdd703f2fd5",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "用户洞察、数据驱动和跨团队协作",
+            "用户洞察让我准确捕捉点餐用户的核心需求",
+            "数据驱动帮我优化订购转化路径"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "2a385882531b445fbb7e3bdd703f2fd5",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "说一个你做过的最艰难的产品决策。你是怎么说服团队和老板的？",
+          "answer": "在做订餐平台时，最难的是决定砍掉“到店自取”功能，集中资源优化外卖订购流程。我拿出用户行为数据，发现自取使用率不足5%，而外卖转化瓶颈明显。用数据说明取舍原因，最终获得团队和老板支持。",
+          "id": "11e6b68ba7834c07833e07e6c73ac46f",
+          "root": "11e6b68ba7834c07833e07e6c73ac46f",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我拿出用户行为数据，发现自取使用率不足5%，而外卖转化瓶颈明显",
+            "最终获得团队和老板支持"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "11e6b68ba7834c07833e07e6c73ac46f",
+            "suggested": "DEEPEN",
+            "action": "VERIFY_EXPERIENCE",
+            "reason": "gap",
+            "objective": "ownership",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "刚才的取舍中，你本人具体做了哪项决定？",
+          "answer": "我具体做的决定是：推动砍掉“到店自取”入口，并把相关开发人力转到优化外卖下单流程。我先拉了近三个月自取订单数据，再对比外卖转化漏斗，确认资源浪费明显，就用这份分析说服了团队。",
+          "id": "4233b420207d4e4489a5ab5b677f1a97",
+          "root": "11e6b68ba7834c07833e07e6c73ac46f",
+          "parent": "11e6b68ba7834c07833e07e6c73ac46f",
+          "index": 1,
+          "objective": "ownership",
+          "evidence": [
+            "我具体做的决定是：推动砍掉“到店自取”入口，并把相关开发人力转到优化外卖下单流程",
+            "我先拉了近三个月自取订单数据，再对比外卖转化漏斗，确认资源浪费明显"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "4233b420207d4e4489a5ab5b677f1a97",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "repeated_target",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你如何衡量一个产品的成功？讲讲你设计过的核心指标。",
+          "answer": "我会从业务目标和用户价值两个角度衡量产品成功。在订餐平台，我设计的核心指标是“下单转化率”和“用户复购率”。通过监测用户从浏览到支付完成的转化漏斗，并结合按月复购分析，判断订购流程是否顺畅、产品是否能持续满足需求。",
+          "id": "f087bf78b7694bff9c6a3dbfb7759026",
+          "root": "f087bf78b7694bff9c6a3dbfb7759026",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会从业务目标和用户价值两个角度衡量产品成功",
+            "我设计的核心指标是“下单转化率”和“用户复购率”",
+            "通过监测用户从浏览到支付完成的转化漏斗，并结合按月复购分析"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f087bf78b7694bff9c6a3dbfb7759026",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "example",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你能用一个实际例子说明你设计的用户复购率在实际中是如何变化的吗？",
+          "answer": "在订餐平台，我设计过复购率看板。上线优化“常点餐一键复购”功能两个月后，月复购率从18%提升到24%。我具体分析了点击复购入口的用户占比和人均复购次数，确认主要增长来自老用户点餐效率提高。",
+          "id": "316a9e74129b47c3ad902c769a93b0d3",
+          "root": "f087bf78b7694bff9c6a3dbfb7759026",
+          "parent": "f087bf78b7694bff9c6a3dbfb7759026",
+          "index": 1,
+          "objective": "example",
+          "evidence": [
+            "在订餐平台，我设计过复购率看板",
+            "上线优化“常点餐一键复购”功能两个月后，月复购率从18%提升到24%",
+            "我具体分析了点击复购入口的用户占比和人均复购次数"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "316a9e74129b47c3ad902c769a93b0d3",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "你如何做用户调研？讲讲你的方法论和一个具体案例。",
+          "answer": "我会先明确调研目标，再用问卷和深度访谈结合的方式收集信息。在订餐平台优化下单流程前，我访谈了8位高频用户，重点观察他们点餐时的停顿和抱怨点，发现很多人纠结优惠券使用，于是推动简化优惠选择。",
+          "id": "c05812fda44a45f0b3c5df4fb36402e3",
+          "root": "c05812fda44a45f0b3c5df4fb36402e3",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会先明确调研目标，再用问卷和深度访谈结合的方式收集信息",
+            "在订餐平台优化下单流程前，我访谈了8位高频用户",
+            "发现很多人纠结优惠券使用，于是推动简化优惠选择"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "c05812fda44a45f0b3c5df4fb36402e3",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "说一个你最近使用的、让你印象深刻的产品。它好在哪里？",
+          "answer": "我最近常用一个生鲜订购小程序，印象很深。它好在把“常买菜清单”和库存提醒结合，我上次买菜时直接一键补货，省了很多重复挑选时间。订购流程短，优惠自动匹配，复购体验很顺畅。",
+          "id": "743ed9f0d00a480499dab6291901620e",
+          "root": "743ed9f0d00a480499dab6291901620e",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "它好在把“常买菜清单”和库存提醒结合，我上次买菜时直接一键补货，省了很多重复挑选时间。",
+            "订购流程短，优惠自动匹配，复购体验很顺畅。"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "743ed9f0d00a480499dab6291901620e",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "你怎么理解产品经理和工程师、设计师之间的协作关系？",
+          "answer": "我认为产品经理是连接业务目标和执行落地的桥梁。在订餐平台项目中，我会先和设计师一起梳理用户订购流程原型，再与工程师确认技术可行性和排期，过程中用需求和数据减少分歧，确保三方目标一致，按时上线可用功能。",
+          "id": "0d8dee68bd0f4007ad2a206dcf4a28c3",
+          "root": "0d8dee68bd0f4007ad2a206dcf4a28c3",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我认为产品经理是连接业务目标和执行落地的桥梁。",
+            "我会先和设计师一起梳理用户订购流程原型，再与工程师确认技术可行性和排期，过程中用需求和数据减少分歧，确保三方目标一致，按时上线可用功能。",
+            "过程中用需求和数据减少分歧，确保三方目标一致，按时上线可用功能。"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "0d8dee68bd0f4007ad2a206dcf4a28c3",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "你如何看待 AI 对产品经理这个角色的影响？",
+          "answer": "我认为 AI 更多是提升产品经理效率的工具，而不是替代。比如在订餐平台，我可以用 AI 辅助分析用户点餐行为和生成初版需求文档，但最终判断用户痛点、权衡业务取舍还是要靠人。我的经验是，把 AI 用在重复分析上，把精力留给决策和沟通。",
+          "id": "2c82615036174467801f3d4c1a3ecfa3",
+          "root": "2c82615036174467801f3d4c1a3ecfa3",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我认为 AI 更多是提升产品经理效率的工具，而不是替代。",
+            "我可以用 AI 辅助分析用户点餐行为和生成初版需求文档，但最终判断用户痛点、权衡业务取舍还是要靠人。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "2c82615036174467801f3d4c1a3ecfa3",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认一下，这个岗位日常工作中，需求来源更多是高层业务目标，还是来自用户反馈和数据分析？因为我更擅长从用户行为出发挖掘需求，想了解团队目前的产品决策风格。",
+          "id": "5631ee24bf4d4a66a1975410e0adb531",
+          "root": "5631ee24bf4d4a66a1975410e0adb531",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "这个岗位日常工作中，需求来源更多是高层业务目标，还是来自用户反馈和数据分析",
+            "因为我更擅长从用户行为出发挖掘需求，想了解团队目前的产品决策风格"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "5631ee24bf4d4a66a1975410e0adb531",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "我想进一步了解该岗位目前主要的协作团队规模，以及产品经理和研发、设计的日常沟通机制是怎样的，比如是否有固定的需求评审或敏捷迭代节奏。",
+          "id": "d0af9c5698d7434eb8ccf6973f7569c9",
+          "root": "d0af9c5698d7434eb8ccf6973f7569c9",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想进一步了解该岗位目前主要的协作团队规模，以及产品经理和研发、设计的日常沟通机制是怎样的",
+            "是否有固定的需求评审或敏捷迭代节奏"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "d0af9c5698d7434eb8ccf6973f7569c9",
+            "suggested": "DEEPEN",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 3.4,
+        "role": "产品经理",
+        "weights": {
+          "tech_depth": 15,
+          "project_experience": 30,
+          "communication": 25,
+          "role_fit": 30
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "共 2 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，解释如何达成共识及结果是否符合预期。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1419,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 145,
+          "completion_tokens": 45,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 190
+        },
+        {
+          "status": 200,
+          "ms": 3140,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 906,
+          "completion_tokens": 286,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1192
+        },
+        {
+          "status": 200,
+          "ms": 1456,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 206,
+          "completion_tokens": 45,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 251
+        },
+        {
+          "status": 200,
+          "ms": 3567,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 927,
+          "completion_tokens": 320,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1247
+        },
+        {
+          "status": 200,
+          "ms": 1833,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 271,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 330
+        },
+        {
+          "status": 200,
+          "ms": 3848,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 974,
+          "completion_tokens": 301,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1275
+        },
+        {
+          "status": 200,
+          "ms": 920,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 282,
+          "completion_tokens": 13,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 295
+        },
+        {
+          "status": 200,
+          "ms": 1814,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 347,
+          "completion_tokens": 54,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 401
+        },
+        {
+          "status": 200,
+          "ms": 3451,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1100,
+          "completion_tokens": 340,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1440
+        },
+        {
+          "status": 200,
+          "ms": 2067,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 419,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 482
+        },
+        {
+          "status": 200,
+          "ms": 3784,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1003,
+          "completion_tokens": 339,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1342
+        },
+        {
+          "status": 200,
+          "ms": 1121,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 284,
+          "completion_tokens": 17,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 301
+        },
+        {
+          "status": 200,
+          "ms": 1807,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 503,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 568
+        },
+        {
+          "status": 200,
+          "ms": 3609,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1112,
+          "completion_tokens": 342,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1454
+        },
+        {
+          "status": 200,
+          "ms": 1948,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 585,
+          "completion_tokens": 57,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 642
+        },
+        {
+          "status": 200,
+          "ms": 3406,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1017,
+          "completion_tokens": 313,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1330
+        },
+        {
+          "status": 200,
+          "ms": 2117,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 660,
+          "completion_tokens": 54,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 714
+        },
+        {
+          "status": 200,
+          "ms": 3001,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1013,
+          "completion_tokens": 301,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1314
+        },
+        {
+          "status": 200,
+          "ms": 2129,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 730,
+          "completion_tokens": 56,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 786
+        },
+        {
+          "status": 200,
+          "ms": 3700,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1014,
+          "completion_tokens": 322,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1336
+        },
+        {
+          "status": 200,
+          "ms": 1960,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 801,
+          "completion_tokens": 68,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 869
+        },
+        {
+          "status": 200,
+          "ms": 3292,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1023,
+          "completion_tokens": 312,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1335
+        },
+        {
+          "status": 200,
+          "ms": 1525,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 890,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 932
+        },
+        {
+          "status": 200,
+          "ms": 2450,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 987,
+          "completion_tokens": 257,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1244
+        },
+        {
+          "status": 200,
+          "ms": 1829,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 952,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 985
+        },
+        {
+          "status": 200,
+          "ms": 3176,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 980,
+          "completion_tokens": 298,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1278
+        },
+        {
+          "status": 200,
+          "ms": 19345,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1661,
+          "completion_tokens": 1735,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 3396
+        }
+      ]
+    },
+    {
+      "role": "前端工程师",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "面试官你好，我有两年前端经验，主要做在线订购类项目。最近一个项目是生鲜订购平台，团队负责下单、支付和订单追踪模块。我用 React 和 TypeScript 开发，配合组件库提升效率，也关注性能和用户体验。",
+          "id": "397863453d864999b1bdee8b11c731af",
+          "root": "397863453d864999b1bdee8b11c731af",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年前端经验，主要做在线订购类项目",
+            "最近一个项目是生鲜订购平台，团队负责下单、支付和订单追踪模块",
+            "用 React 和 TypeScript 开发，配合组件库提升效率，也关注性能和用户体验"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "397863453d864999b1bdee8b11c731af",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "请用三个关键词描述你作为一个前端工程师的核心优势，并举例说明。",
+          "answer": "我的三个关键词是状态管理、性能优化和UI还原度。比如生鲜订购平台里，我负责下单流程状态机设计，减少无效渲染，并用懒加载让首屏快了约30%，同时严格按设计稿还原结算页的交互细节。",
+          "id": "d7ab6ee9535c47b0b94f13e6e9546724",
+          "root": "d7ab6ee9535c47b0b94f13e6e9546724",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "状态管理、性能优化和UI还原度",
+            "下单流程状态机设计，减少无效渲染，并用懒加载让首屏快了约30%",
+            "严格按设计稿还原结算页的交互细节"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "d7ab6ee9535c47b0b94f13e6e9546724",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你使用哪些工具和技术来调试 JavaScript 代码？",
+          "answer": "我会用浏览器开发者工具，比如 Chrome DevTools 的断点调试、Network 面板和 Performance 面板。结合 console.log 快速定位问题，也会用 React DevTools 查看组件状态。比如在生鲜订购平台的支付模块排查回调异常时，就是靠断点定位到异步时序问题。",
+          "id": "c613b8ad512d4184b6837faddb6a0f68",
+          "root": "c613b8ad512d4184b6837faddb6a0f68",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会用浏览器开发者工具，比如 Chrome DevTools 的断点调试、Network 面板和 Performance 面板。",
+            "在生鲜订购平台的支付模块排查回调异常时，就是靠断点定位到异步时序问题。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "c613b8ad512d4184b6837faddb6a0f68",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "在制作一个网页应用或网站的过程中，你是如何考虑其 UI、安全性、高性能、SEO、可维护性以及技术因素的？",
+          "answer": "在生鲜订购平台，我会先拆分目标：UI 按设计稿做还原和可用性测试；安全上做输入校验、防 XSS 和敏感数据脱敏；性能用代码分割、懒加载和缓存策略；SEO 主要服务端渲染；可维护性用 TypeScript 和组件化；技术栈选 React 加成熟库，避免过度设计。",
+          "id": "eb02dd45145b44de944abd102659e271",
+          "root": "eb02dd45145b44de944abd102659e271",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "UI 按设计稿做还原和可用性测试",
+            "性能用代码分割、懒加载和缓存策略",
+            "SEO 主要服务端渲染"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "eb02dd45145b44de944abd102659e271",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "example",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "能用一个实际例子说明你在生鲜订购平台中为了 SEO 做服务端渲染后，如何控制性能或缓存吗？",
+          "answer": "在生鲜订购平台我们为商品详情页做 SSR 提升 SEO。我用 Next.js 的 getServerSideProps 获取数据，并对商品基础信息做页面级缓存。配合 CDN 缓存静态资源，首屏渲染时间保持约 1.2 秒，避免 SSR 拖慢性能。",
+          "id": "df4011f1cf68496083f3574b458a857f",
+          "root": "eb02dd45145b44de944abd102659e271",
+          "parent": "eb02dd45145b44de944abd102659e271",
+          "index": 1,
+          "objective": "example",
+          "evidence": [
+            "我用 Next.js 的 getServerSideProps 获取数据，并对商品基础信息做页面级缓存。",
+            "首屏渲染时间保持约 1.2 秒，避免 SSR 拖慢性能。",
+            "配合 CDN 缓存静态资源"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "df4011f1cf68496083f3574b458a857f",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "mechanism",
+            "remaining": 0,
+            "rejection": "compound_or_invalid",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "刚才的方案为什么能起作用？",
+          "answer": "这套方案是关键点分开处理。SSR 让商品内容在服务端生成，爬虫能直接读到信息，所以 SEO 有提升；缓存和 CDN 把重复请求挡在边缘，减少服务端压力，也让首屏不被实时接口拖慢。",
+          "id": "c50c962042a04604875818d5ac609cd6",
+          "root": "eb02dd45145b44de944abd102659e271",
+          "parent": "df4011f1cf68496083f3574b458a857f",
+          "index": 2,
+          "objective": "mechanism",
+          "evidence": [
+            "SSR 让商品内容在服务端生成，爬虫能直接读到信息，所以 SEO 有提升",
+            "缓存和 CDN 把重复请求挡在边缘，减少服务端压力"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "c50c962042a04604875818d5ac609cd6",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "请解释 JavaScript 的同源策略 (same-origin policy)。",
+          "answer": "同源策略是浏览器安全机制，要求协议、域名和端口都相同，才允许脚本访问另一个源的资源。在生鲜订购平台接支付回调时，我遇到过跨域问题，后来通过后端配置 CORS 或走同源代理解决，避免直接暴露敏感接口。",
+          "id": "a2d8dd0c73f34fb3aedb808423b652c1",
+          "root": "a2d8dd0c73f34fb3aedb808423b652c1",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "同源策略是浏览器安全机制，要求协议、域名和端口都相同，才允许脚本访问另一个源的资源",
+            "在生鲜订购平台接支付回调时，我遇到过跨域问题，后来通过后端配置 CORS 或走同源代理解决，避免直接暴露敏感接口"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "a2d8dd0c73f34fb3aedb808423b652c1",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "解释一下前端跨域问题的产生原因和解决方案。CORS 和 JSONP 分别适用于什么场景？",
+          "answer": "跨域问题是因为浏览器同源策略限制脚本访问不同协议、域名或端口的资源。解决方案有 CORS、JSONP、代理等。CORS 适合现代 API，特别是需要认证和复杂请求的场景；JSONP 只支持 GET，适合老系统或简单数据展示。我们项目里支付接口就用了 CORS。",
+          "id": "0ce9ab7ba36745b79cca95211b8a51be",
+          "root": "0ce9ab7ba36745b79cca95211b8a51be",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "跨域问题是因为浏览器同源策略限制脚本访问不同协议、域名或端口的资源",
+            "CORS 适合现代 API，特别是需要认证和复杂请求的场景；JSONP 只支持 GET，适合老系统或简单数据展示"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "0ce9ab7ba36745b79cca95211b8a51be",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "讲讲浏览器从输入 URL 到页面渲染的完整过程。",
+          "answer": "在生鲜订购平台优化加载时，我梳理过这个流程。输入 URL 后，浏览器先做 DNS 解析拿到 IP，再建立 TCP 连接和 TLS 握手。接着发 HTTP 请求，服务端返回 HTML。浏览器解析 HTML 时遇到 CSS 和 JS 会阻塞渲染，所以我们要做代码分割和异步加载，最后生成渲染树并绘制页面。",
+          "id": "7544ad807af948aa82ab76e8883072b7",
+          "root": "7544ad807af948aa82ab76e8883072b7",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "输入 URL 后，浏览器先做 DNS 解析拿到 IP，再建立 TCP 连接和 TLS 握手。",
+            "接着发 HTTP 请求，服务端返回 HTML。",
+            "浏览器解析 HTML 时遇到 CSS 和 JS 会阻塞渲染，所以我们要做代码分割和异步加载，最后生成渲染树并绘制页面。"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "7544ad807af948aa82ab76e8883072b7",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "谈谈你对 CSS 布局的理解。Flexbox 和 Grid 分别适用什么场景？",
+          "answer": "Flexbox 适合一维布局，比如导航栏、按钮组或表单控件排列，能灵活分配空间和对齐。Grid 适合二维布局，比如商品列表或结算页的多行多列结构，控制行列更直观。在生鲜订购平台我就是用 Grid 做商品网格，用 Flexbox 处理购物车条和筛选栏。",
+          "id": "cddc3f1963e64911ae2233f3a35e231a",
+          "root": "cddc3f1963e64911ae2233f3a35e231a",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "Flexbox 适合一维布局，比如导航栏、按钮组或表单控件排列，能灵活分配空间和对齐。",
+            "Grid 适合二维布局，比如商品列表或结算页的多行多列结构，控制行列更直观。",
+            "在生鲜订购平台我就是用 Grid 做商品网格，用 Flexbox 处理购物车条和筛选栏。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "cddc3f1963e64911ae2233f3a35e231a",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认这个岗位主要负责的产品方向是偏交易链路还是中后台，因为我的在线订购项目经验更集中在支付和下单模块，想知道后续团队更看重哪块的深度打磨。",
+          "id": "847bc86f1af94a0aad9c7949e58efcfe",
+          "root": "847bc86f1af94a0aad9c7949e58efcfe",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想确认这个岗位主要负责的产品方向是偏交易链路还是中后台",
+            "想知道后续团队更看重哪块的深度打磨"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "847bc86f1af94a0aad9c7949e58efcfe",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "我想了解团队目前的前端技术栈和工程化程度，比如是否用 monorepo、有没有统一组件库或自动化测试要求，这样我能判断自己经验匹配度。",
+          "id": "b0cf8392665b4f9ea012df7754d5514e",
+          "root": "b0cf8392665b4f9ea012df7754d5514e",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想了解团队目前的前端技术栈和工程化程度，比如是否用 monorepo、有没有统一组件库或自动化测试要求",
+            "这样我能判断自己经验匹配度"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "b0cf8392665b4f9ea012df7754d5514e",
+            "suggested": "ADVANCE",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 4.0,
+        "role": "前端工程师",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 30,
+          "communication": 20,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "共 2 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 4 题，给出一次约束冲突时的取舍。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1902,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 145,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 200
+        },
+        {
+          "status": 200,
+          "ms": 3994,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 934,
+          "completion_tokens": 343,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1277
+        },
+        {
+          "status": 200,
+          "ms": 1762,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 222,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 277
+        },
+        {
+          "status": 200,
+          "ms": 2735,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 960,
+          "completion_tokens": 292,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1252
+        },
+        {
+          "status": 200,
+          "ms": 1487,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 292,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 357
+        },
+        {
+          "status": 200,
+          "ms": 3648,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1002,
+          "completion_tokens": 387,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1389
+        },
+        {
+          "status": 200,
+          "ms": 1948,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 389,
+          "completion_tokens": 81,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 470
+        },
+        {
+          "status": 200,
+          "ms": 3779,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1059,
+          "completion_tokens": 314,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1373
+        },
+        {
+          "status": 200,
+          "ms": 988,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 333,
+          "completion_tokens": 27,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 360
+        },
+        {
+          "status": 200,
+          "ms": 1482,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 501,
+          "completion_tokens": 66,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 567
+        },
+        {
+          "status": 200,
+          "ms": 3429,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1180,
+          "completion_tokens": 382,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1562
+        },
+        {
+          "status": 200,
+          "ms": 1189,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 309,
+          "completion_tokens": 32,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 341
+        },
+        {
+          "status": 200,
+          "ms": 1824,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 577,
+          "completion_tokens": 57,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 634
+        },
+        {
+          "status": 200,
+          "ms": 4023,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1269,
+          "completion_tokens": 357,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1626
+        },
+        {
+          "status": 200,
+          "ms": 1769,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 651,
+          "completion_tokens": 61,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 712
+        },
+        {
+          "status": 200,
+          "ms": 3126,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1053,
+          "completion_tokens": 339,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1392
+        },
+        {
+          "status": 200,
+          "ms": 2192,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 739,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 810
+        },
+        {
+          "status": 200,
+          "ms": 3474,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1065,
+          "completion_tokens": 348,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1413
+        },
+        {
+          "status": 200,
+          "ms": 2263,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 827,
+          "completion_tokens": 82,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 909
+        },
+        {
+          "status": 200,
+          "ms": 4055,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1060,
+          "completion_tokens": 406,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1466
+        },
+        {
+          "status": 200,
+          "ms": 1615,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 931,
+          "completion_tokens": 74,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 1005
+        },
+        {
+          "status": 200,
+          "ms": 3955,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1065,
+          "completion_tokens": 409,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1474
+        },
+        {
+          "status": 200,
+          "ms": 1618,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1026,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1064
+        },
+        {
+          "status": 200,
+          "ms": 2591,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1032,
+          "completion_tokens": 244,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1276
+        },
+        {
+          "status": 200,
+          "ms": 1364,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1084,
+          "completion_tokens": 37,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1121
+        },
+        {
+          "status": 200,
+          "ms": 2812,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1024,
+          "completion_tokens": 255,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1279
+        },
+        {
+          "status": 200,
+          "ms": 19257,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1805,
+          "completion_tokens": 1708,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 3513
+        }
+      ]
+    },
+    {
+      "role": "后端工程师",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "你好，我有两年后端开发经验，主要用Java和Spring Boot做在线订购服务相关项目。平时负责订单、库存和支付模块的设计与开发，也接触过Redis和消息队列。希望今天能多交流。",
+          "id": "f876ad111db0499495e98cd34a0ce5eb",
+          "root": "f876ad111db0499495e98cd34a0ce5eb",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年后端开发经验，主要用Java和Spring Boot做在线订购服务相关项目",
+            "平时负责订单、库存和支付模块的设计与开发",
+            "也接触过Redis和消息队列"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f876ad111db0499495e98cd34a0ce5eb",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "用三个关键词概括你作为后端工程师的核心能力，并给出具体例子。",
+          "answer": "我的核心能力是稳定性、性能优化和协作。比如在在线订购系统里，我通过接口幂等和库存预扣保证订单稳定；用Redis缓存热点商品数据，把查询接口响应从800ms降到200ms；和前端约定接口文档，减少联调返工。",
+          "id": "b7b92eb1f3e44bd29e586368eb1432b7",
+          "root": "b7b92eb1f3e44bd29e586368eb1432b7",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我的核心能力是稳定性、性能优化和协作",
+            "通过接口幂等和库存预扣保证订单稳定",
+            "用Redis缓存热点商品数据，把查询接口响应从800ms降到200ms"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "b7b92eb1f3e44bd29e586368eb1432b7",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "说说你处理过的一次线上事故。你是怎么发现、定位、止损、复盘和改进的？",
+          "answer": "在在线订购服务里，有次大促时库存扣减接口响应超时，导致下单失败率升高。我先看监控告警发现异常，再用日志和慢SQL定位到数据库锁等待。止损是临时加Redis预扣减降级，复盘后改造成异步扣库存加对账，避免再次发生。",
+          "id": "806a6ab8011e4a90875ad77c0a44d369",
+          "root": "806a6ab8011e4a90875ad77c0a44d369",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我先看监控告警发现异常，再用日志和慢SQL定位到数据库锁等待",
+            "止损是临时加Redis预扣减降级，复盘后改造成异步扣库存加对账"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "806a6ab8011e4a90875ad77c0a44d369",
+            "suggested": "DEEPEN",
+            "action": "CLARIFY",
+            "reason": "gap",
+            "objective": "measurement",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "请说明你用哪项实测指标验证了这次变化？",
+          "answer": "用下单接口的P99响应时间和下单成功率两项指标验证。改造后P99从1200ms降到400ms，成功率恢复并稳定在99.5%以上，监控持续观察了三天。",
+          "id": "2c3ac57fb5eb459fba37dcff6bf23f2f",
+          "root": "806a6ab8011e4a90875ad77c0a44d369",
+          "parent": "806a6ab8011e4a90875ad77c0a44d369",
+          "index": 1,
+          "objective": "measurement",
+          "evidence": [
+            "用下单接口的P99响应时间和下单成功率两项指标验证。改造后P99从1200ms降到400ms，成功率恢复并稳定在99.5%以上，监控持续观察了三天。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "2c3ac57fb5eb459fba37dcff6bf23f2f",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "covered",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "介绍一个你负责的、流量最大或逻辑最复杂的后端系统。架构是怎样的？",
+          "answer": "我负责的是在线订购服务的订单核心系统，日均订单量约8万。架构上采用Spring Boot多实例部署，前置Nginx负载均衡，Redis做库存预扣和热点缓存，下单后通过RocketMQ异步落库，数据库用MySQL主从分离，整体保证高并发下稳定。",
+          "id": "4fdc6de9624a4924958dff109f7e6499",
+          "root": "4fdc6de9624a4924958dff109f7e6499",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我负责的是在线订购服务的订单核心系统，日均订单量约8万",
+            "架构上采用Spring Boot多实例部署，前置Nginx负载均衡，Redis做库存预扣和热点缓存，下单后通过RocketMQ异步落库，数据库用MySQL主从分离"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "4fdc6de9624a4924958dff109f7e6499",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "example",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你能用订单核心链路的一个实际例子说明库存预扣与异步落库的一致性机制吗？",
+          "answer": "在订单核心链路中，我会先通过Redis执行库存预扣，并写入一条待确认的预扣记录。然后发送RocketMQ消息异步落库。若落库失败，会触发定时对账任务，回滚Redis库存，保证最终一致。",
+          "id": "e546e8f2299a4d78afec91e47e6972ec",
+          "root": "4fdc6de9624a4924958dff109f7e6499",
+          "parent": "4fdc6de9624a4924958dff109f7e6499",
+          "index": 1,
+          "objective": "example",
+          "evidence": [
+            "我会先通过Redis执行库存预扣，并写入一条待确认的预扣记录。然后发送RocketMQ消息异步落库。若落库失败，会触发定时对账任务，回滚Redis库存，保证最终一致。"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "e546e8f2299a4d78afec91e47e6972ec",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "在 MySQL 中，SQL 标准定义了哪些事务隔离级别?",
+          "answer": "SQL标准定义了四种隔离级别：读未提交、读已提交、可重复读和串行化。读未提交会有脏读，读已提交避免脏读但可能不可重复读，可重复读是MySQL默认级别，串行化隔离最强但并发性能差。",
+          "id": "315a330d72764ef0b2187e3cfd5b61c5",
+          "root": "315a330d72764ef0b2187e3cfd5b61c5",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "SQL标准定义了四种隔离级别：读未提交、读已提交、可重复读和串行化",
+            "读未提交会有脏读，读已提交避免脏读但可能不可重复读，可重复读是MySQL默认级别，串行化隔离最强但并发性能差"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "315a330d72764ef0b2187e3cfd5b61c5",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "如何基于 Redis 实现延时任务？",
+          "answer": "在在线订购服务里，我用Redis的ZSET做过订单超时未支付自动取消。把订单号作为member，支付截止时间戳作为score，通过定时任务每秒用ZRANGEBYSCORE查出到期的key，再判断状态并取消。",
+          "id": "03f7b7f54c384326b9702cda7a698cef",
+          "root": "03f7b7f54c384326b9702cda7a698cef",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "把订单号作为member，支付截止时间戳作为score",
+            "通过定时任务每秒用ZRANGEBYSCORE查出到期的key，再判断状态并取消"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "03f7b7f54c384326b9702cda7a698cef",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "在 MySQL 中，哪些字段适合创建索引？",
+          "answer": "在在线订购服务里，我会为订单表的用户ID、订单号、创建时间这类高频查询或排序字段建索引。通常选择区分度高、查询条件固定且经常出现在WHERE、JOIN、ORDER BY中的列，避免在频繁更新的库存字段上建过多索引。",
+          "id": "32bfc6a50c0e42cc8ad0a81e349212c0",
+          "root": "32bfc6a50c0e42cc8ad0a81e349212c0",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会为订单表的用户ID、订单号、创建时间这类高频查询或排序字段建索引",
+            "通常选择区分度高、查询条件固定且经常出现在WHERE、JOIN、ORDER BY中的列",
+            "避免在频繁更新的库存字段上建过多索引"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "32bfc6a50c0e42cc8ad0a81e349212c0",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "为什么用 Redis 而不用本地缓存呢？",
+          "answer": "在在线订购服务里，订单服务是多实例部署，本地缓存会导致各节点数据不一致，比如商品库存或价格更新后，不同实例可能读到旧值。用Redis做集中缓存，可以统一更新和失效，还能支持分布式下的原子预扣，更符合高并发场景需要。",
+          "id": "882ab8a9dd8c437b8d0426dcc1f0d7ac",
+          "root": "882ab8a9dd8c437b8d0426dcc1f0d7ac",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "订单服务是多实例部署，本地缓存会导致各节点数据不一致",
+            "用Redis做集中缓存，可以统一更新和失效，还能支持分布式下的原子预扣"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "882ab8a9dd8c437b8d0426dcc1f0d7ac",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认这个岗位主要负责的模块边界，比如是继续偏订单交易链路，还是会涉及更多营销或数据侧系统，这样我能更好判断成长方向。",
+          "id": "2c4489034bb24f69bd5ffdf2ca5121c7",
+          "root": "2c4489034bb24f69bd5ffdf2ca5121c7",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想确认这个岗位主要负责的模块边界，比如是继续偏订单交易链路，还是会涉及更多营销或数据侧系统，这样我能更好判断成长方向。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "2c4489034bb24f69bd5ffdf2ca5121c7",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "如果方便的话，我还想了解团队目前的迭代节奏和上线方式，是偏每周固定发布，还是随时按需求滚动上线。这会影响我对开发节奏和协作方式的判断。",
+          "id": "1ae1596f3a8c48ec83b315eb9f3309f9",
+          "root": "1ae1596f3a8c48ec83b315eb9f3309f9",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我还想了解团队目前的迭代节奏和上线方式，是偏每周固定发布，还是随时按需求滚动上线"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "1ae1596f3a8c48ec83b315eb9f3309f9",
+            "suggested": "DEEPEN",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 3.6,
+        "role": "后端工程师",
+        "weights": {
+          "tech_depth": 40,
+          "project_experience": 30,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 3,
+            "comment": "共 2 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 3 题，说明防复发措施的负责人和验证方式。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1337,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 145,
+          "completion_tokens": 47,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 192
+        },
+        {
+          "status": 200,
+          "ms": 3446,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 908,
+          "completion_tokens": 325,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1233
+        },
+        {
+          "status": 200,
+          "ms": 1865,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 213,
+          "completion_tokens": 61,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 274
+        },
+        {
+          "status": 200,
+          "ms": 2434,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 948,
+          "completion_tokens": 304,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1252
+        },
+        {
+          "status": 200,
+          "ms": 2296,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 297,
+          "completion_tokens": 70,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 367
+        },
+        {
+          "status": 200,
+          "ms": 3240,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 995,
+          "completion_tokens": 348,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1343
+        },
+        {
+          "status": 200,
+          "ms": 935,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 297,
+          "completion_tokens": 12,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 309
+        },
+        {
+          "status": 200,
+          "ms": 1510,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 383,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 426
+        },
+        {
+          "status": 200,
+          "ms": 2526,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1092,
+          "completion_tokens": 263,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1355
+        },
+        {
+          "status": 200,
+          "ms": 1514,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 448,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 513
+        },
+        {
+          "status": 200,
+          "ms": 3146,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1002,
+          "completion_tokens": 339,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1341
+        },
+        {
+          "status": 200,
+          "ms": 1060,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 290,
+          "completion_tokens": 20,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 310
+        },
+        {
+          "status": 200,
+          "ms": 1815,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 537,
+          "completion_tokens": 56,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 593
+        },
+        {
+          "status": 200,
+          "ms": 3695,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1100,
+          "completion_tokens": 294,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1394
+        },
+        {
+          "status": 200,
+          "ms": 1500,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 611,
+          "completion_tokens": 60,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 671
+        },
+        {
+          "status": 200,
+          "ms": 3504,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1014,
+          "completion_tokens": 362,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1376
+        },
+        {
+          "status": 200,
+          "ms": 1814,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 682,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 737
+        },
+        {
+          "status": 200,
+          "ms": 3333,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1001,
+          "completion_tokens": 300,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1301
+        },
+        {
+          "status": 200,
+          "ms": 1770,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 752,
+          "completion_tokens": 59,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 811
+        },
+        {
+          "status": 200,
+          "ms": 3129,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 995,
+          "completion_tokens": 320,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1315
+        },
+        {
+          "status": 200,
+          "ms": 1881,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 825,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 887
+        },
+        {
+          "status": 200,
+          "ms": 3262,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 991,
+          "completion_tokens": 303,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1294
+        },
+        {
+          "status": 200,
+          "ms": 1548,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 908,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 941
+        },
+        {
+          "status": 200,
+          "ms": 2347,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 951,
+          "completion_tokens": 246,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1197
+        },
+        {
+          "status": 200,
+          "ms": 1742,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 961,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 999
+        },
+        {
+          "status": 200,
+          "ms": 3171,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 964,
+          "completion_tokens": 260,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1224
+        },
+        {
+          "status": 200,
+          "ms": 18706,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1712,
+          "completion_tokens": 1730,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 3442
+        }
+      ]
+    },
+    {
+      "role": "数据分析师",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "你好，我有两年数据分析经验，主要做业务数据提取、指标监控和可视化报表。技术方向上熟悉SQL、Excel和Python基础分析，最近一年多在一个在线订购服务项目里负责数据支持。",
+          "id": "471565113c574bd7a54f4c43109ab71b",
+          "root": "471565113c574bd7a54f4c43109ab71b",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年数据分析经验，主要做业务数据提取、指标监控和可视化报表",
+            "熟悉SQL、Excel和Python基础分析",
+            "最近一年多在一个在线订购服务项目里负责数据支持"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "471565113c574bd7a54f4c43109ab71b",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "用三个关键词概括你作为数据分析师的核心能力。",
+          "answer": "细致、沟通、落地。我会先确认需求口径，保证取数准确；分析中常与产品和运营对齐背景，避免数字脱离业务；最后把结论整理成可执行的报表或建议。",
+          "id": "f4ee78e32d124170bb9bc4f792a2d76d",
+          "root": "f4ee78e32d124170bb9bc4f792a2d76d",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "细致、沟通、落地",
+            "我会先确认需求口径，保证取数准确",
+            "分析中常与产品和运营对齐背景，避免数字脱离业务"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f4ee78e32d124170bb9bc4f792a2d76d",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "说说你做过的一次数据异常排查。从发现异常到定位根因，完整过程是怎样的？",
+          "answer": "在一个在线订购服务项目里，我发现某天支付转化率突然下跌约20%。我先按小时拆分订单漏斗，确认集中在傍晚；再对比活动配置和埋点日志，发现新上的优惠券规则没限制叠加，导致部分订单被风控拒绝。定位后我们临时下线券并与产品修复规则，次日指标恢复。",
+          "id": "c8663363906f46b094ac3038db828217",
+          "root": "c8663363906f46b094ac3038db828217",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "某天支付转化率突然下跌约20%",
+            "我先按小时拆分订单漏斗，确认集中在傍晚",
+            "再对比活动配置和埋点日志，发现新上的优惠券规则没限制叠加，导致部分订单被风控拒绝"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "c8663363906f46b094ac3038db828217",
+            "suggested": "DEEPEN",
+            "action": "VERIFY_EXPERIENCE",
+            "reason": "gap",
+            "objective": "ownership",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+          "answer": "我本人决定先按下单漏斗逐步拆分，而不是直接查整日汇总。这样能快速锁定异常集中在傍晚时段，节省排查时间。",
+          "id": "0282cbbb319340cb85ab83cfad38813d",
+          "root": "c8663363906f46b094ac3038db828217",
+          "parent": "c8663363906f46b094ac3038db828217",
+          "index": 1,
+          "objective": "ownership",
+          "evidence": [
+            "我本人决定先按下单漏斗逐步拆分，而不是直接查整日汇总。",
+            "这样能快速锁定异常集中在傍晚时段，节省排查时间。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "0282cbbb319340cb85ab83cfad38813d",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "你是如何跟产品和业务方沟通数据分析需求的？举个具体的例子。",
+          "answer": "我会先复述业务方想解决的问题，确认指标口径、时间范围和对比基准。比如在线订购服务里，运营要评估新客券效果，我先问清新客定义是首单还是注册未购，再按领取后7天内首单转化输出结果，避免口径不一。",
+          "id": "74d72c780ef14d99bd45074a7b293707",
+          "root": "74d72c780ef14d99bd45074a7b293707",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会先复述业务方想解决的问题，确认指标口径、时间范围和对比基准",
+            "先问清新客定义是首单还是注册未购，再按领取后7天内首单转化输出结果"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "74d72c780ef14d99bd45074a7b293707",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "如果重新开始，你最想先改掉哪个环节？",
+          "answer": "我会先改掉确认活动配置的环节。之前花了不少时间在查埋点和规则，如果一开始就找产品要当天变更记录和风控阈值，定位会更直接。",
+          "id": "ce4ff4b9366242e6a9879a7104b9c16b",
+          "root": "ce4ff4b9366242e6a9879a7104b9c16b",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我会先改掉确认活动配置的环节。",
+            "如果一开始就找产品要当天变更记录和风控阈值，定位会更直接。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "ce4ff4b9366242e6a9879a7104b9c16b",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "解释一下漏斗分析和留存分析的常用方法。",
+          "answer": "漏斗分析我会按关键转化步骤拆解，比如在线订购服务里会看访问、选品、加购、提交支付、支付成功各步转化率，并对比不同渠道或时段找流失点。留存分析常用次日、7日、30日留存，结合首次行为或渠道分群，看新用户是否持续回来使用。",
+          "id": "81d9b72f53344f15925a97a1b46185cb",
+          "root": "81d9b72f53344f15925a97a1b46185cb",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "漏斗分析我会按关键转化步骤拆解，比如在线订购服务里会看访问、选品、加购、提交支付、支付成功各步转化率，并对比不同渠道或时段找流失点。",
+            "留存分析常用次日、7日、30日留存，结合首次行为或渠道分群，看新用户是否持续回来使用。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "81d9b72f53344f15925a97a1b46185cb",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "SQL 窗口函数有哪些？列举并说明使用场景。",
+          "answer": "窗口函数常见的有 ROW_NUMBER、RANK、DENSE_RANK、SUM、AVG、LAG、LEAD。我在在线订购服务里常用 ROW_NUMBER 给每个用户按支付时间排序，取首单；用 LAG 看同一用户两次下单间隔；用 SUM 做累计支付金额，辅助看用户价值变化。",
+          "id": "8123244d21a9436895943eee6efe302e",
+          "root": "8123244d21a9436895943eee6efe302e",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "ROW_NUMBER、RANK、DENSE_RANK、SUM、AVG、LAG、LEAD",
+            "用 ROW_NUMBER 给每个用户按支付时间排序，取首单",
+            "用 LAG 看同一用户两次下单间隔"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "8123244d21a9436895943eee6efe302e",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "什么是辛普森悖论？举一个实际数据分析中的例子。",
+          "answer": "辛普森悖论是指分组看趋势与总体相反的现象。比如在在线订购服务中，整体看新客券用户转化率更高，但按渠道拆分后，每个渠道里用券用户转化率反而都更低，原因是用券用户更多集中在转化本来就高的渠道。",
+          "id": "949aa92bcbb54b829efc4625fd1af7fb",
+          "root": "949aa92bcbb54b829efc4625fd1af7fb",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "辛普森悖论是指分组看趋势与总体相反的现象",
+            "整体看新客券用户转化率更高，但按渠道拆分后，每个渠道里用券用户转化率反而都更低",
+            "原因是用券用户更多集中在转化本来就高的渠道"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "949aa92bcbb54b829efc4625fd1af7fb",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "covered",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "Pandas 和 Spark 分别适用什么数据处理场景？",
+          "answer": "Pandas 适合单机中小规模数据，比如在线订购服务的日常明细表，百万行以内快速清洗、透视和画图。Spark 适合大数据量或分布式场景，比如多天全量埋点日志、用户行为序列，需要并行计算时我会用 Spark SQL 或 DataFrame 先聚合，再取小结果到本地分析。",
+          "id": "52156b6ff0694aecb28c0e65d7529e22",
+          "root": "52156b6ff0694aecb28c0e65d7529e22",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "Pandas 适合单机中小规模数据，比如在线订购服务的日常明细表，百万行以内快速清洗、透视和画图。",
+            "Spark 适合大数据量或分布式场景，比如多天全量埋点日志、用户行为序列，需要并行计算时我会用 Spark SQL 或 DataFrame 先聚合，再取小结果到本地分析。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "52156b6ff0694aecb28c0e65d7529e22",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认这个岗位更偏重搭建和维护数据看板，还是更偏专题分析与策略建议，因为两种方向的日常工作节奏和协作方式会不太一样。",
+          "id": "d3732d559c8547429557695cab037ffc",
+          "root": "d3732d559c8547429557695cab037ffc",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想确认这个岗位更偏重搭建和维护数据看板，还是更偏专题分析与策略建议",
+            "两种方向的日常工作节奏和协作方式会不太一样"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "d3732d559c8547429557695cab037ffc",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "我想了解目前团队的数据分析流程是偏自助取数，还是所有需求都要经过分析师统一处理，这会影响我后续是优先做数据产品支持，还是多参与深入专题。",
+          "id": "b093319d689d42809ab0eedd8835bf89",
+          "root": "b093319d689d42809ab0eedd8835bf89",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想了解目前团队的数据分析流程是偏自助取数，还是所有需求都要经过分析师统一处理",
+            "这会影响我后续是优先做数据产品支持，还是多参与深入专题"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "b093319d689d42809ab0eedd8835bf89",
+            "suggested": "DEEPEN",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 4.0,
+        "role": "数据分析师",
+        "weights": {
+          "tech_depth": 35,
+          "project_experience": 25,
+          "communication": 20,
+          "role_fit": 20
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "共 3 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 2 题，分别举例说明验证方法。哪一项成果最能说明你适合这个岗位？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 1557,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 145,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 187
+        },
+        {
+          "status": 200,
+          "ms": 3451,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 903,
+          "completion_tokens": 317,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1220
+        },
+        {
+          "status": 200,
+          "ms": 1575,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 203,
+          "completion_tokens": 42,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 245
+        },
+        {
+          "status": 200,
+          "ms": 3655,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 922,
+          "completion_tokens": 318,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1240
+        },
+        {
+          "status": 200,
+          "ms": 2171,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 269,
+          "completion_tokens": 71,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 340
+        },
+        {
+          "status": 200,
+          "ms": 4211,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 994,
+          "completion_tokens": 397,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1391
+        },
+        {
+          "status": 200,
+          "ms": 979,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 308,
+          "completion_tokens": 14,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 322
+        },
+        {
+          "status": 200,
+          "ms": 1610,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 358,
+          "completion_tokens": 30,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 388
+        },
+        {
+          "status": 200,
+          "ms": 3762,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1098,
+          "completion_tokens": 338,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1436
+        },
+        {
+          "status": 200,
+          "ms": 2095,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 406,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 468
+        },
+        {
+          "status": 200,
+          "ms": 3272,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1006,
+          "completion_tokens": 359,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1365
+        },
+        {
+          "status": 200,
+          "ms": 1622,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 483,
+          "completion_tokens": 38,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 521
+        },
+        {
+          "status": 200,
+          "ms": 3324,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 983,
+          "completion_tokens": 302,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1285
+        },
+        {
+          "status": 200,
+          "ms": 1927,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 534,
+          "completion_tokens": 73,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 607
+        },
+        {
+          "status": 200,
+          "ms": 3955,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1029,
+          "completion_tokens": 375,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1404
+        },
+        {
+          "status": 200,
+          "ms": 1737,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 623,
+          "completion_tokens": 76,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 699
+        },
+        {
+          "status": 200,
+          "ms": 3842,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1047,
+          "completion_tokens": 393,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1440
+        },
+        {
+          "status": 200,
+          "ms": 1970,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 717,
+          "completion_tokens": 60,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 777
+        },
+        {
+          "status": 200,
+          "ms": 2781,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1027,
+          "completion_tokens": 289,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1316
+        },
+        {
+          "status": 200,
+          "ms": 2155,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 793,
+          "completion_tokens": 74,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 867
+        },
+        {
+          "status": 200,
+          "ms": 3399,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1044,
+          "completion_tokens": 390,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1434
+        },
+        {
+          "status": 200,
+          "ms": 1643,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 888,
+          "completion_tokens": 33,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 921
+        },
+        {
+          "status": 200,
+          "ms": 2344,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 996,
+          "completion_tokens": 247,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1243
+        },
+        {
+          "status": 200,
+          "ms": 1930,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 941,
+          "completion_tokens": 39,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 980
+        },
+        {
+          "status": 200,
+          "ms": 3345,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1007,
+          "completion_tokens": 319,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1326
+        },
+        {
+          "status": 200,
+          "ms": 20502,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1797,
+          "completion_tokens": 1928,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 3725
+        }
+      ]
+    },
+    {
+      "role": "算法工程师",
+      "turns": [
+        {
+          "phase": "introduction",
+          "question": "你好！欢迎参加今天的模拟面试。先请你做一下自我介绍，让我了解一下你的背景和技术方向。",
+          "answer": "面试官你好，我有两年算法工程师经验，主要做推荐系统方向。最近参与过在线订购服务的推荐优化项目，团队负责从数据清洗到模型上线的完整链路。我个人侧重特征工程和排序模型调优，也常和工程同事协作。希望今天能多交流实际问题的处理思路。",
+          "id": "587b2abf3d8a433dbc3bc559c9c236e1",
+          "root": "587b2abf3d8a433dbc3bc559c9c236e1",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我有两年算法工程师经验，主要做推荐系统方向",
+            "最近参与过在线订购服务的推荐优化项目，团队负责从数据清洗到模型上线的完整链路",
+            "我个人侧重特征工程和排序模型调优，也常和工程同事协作"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "587b2abf3d8a433dbc3bc559c9c236e1",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "introduction",
+          "question": "用三个关键词概括你在算法/AI 领域的核心能力。",
+          "answer": "我会概括为特征构建、模型调优、效果评估。在在线订购服务项目里，我负责给用户行为序列构造统计特征，再调排序模型，最后用A/B测试评估点击和转化变化，形成闭环。",
+          "id": "9af5be9d722243ebb2489df6cccf7e0d",
+          "root": "9af5be9d722243ebb2489df6cccf7e0d",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "特征构建、模型调优、效果评估",
+            "在在线订购服务项目里，我负责给用户行为序列构造统计特征，再调排序模型，最后用A/B测试评估点击和转化变化"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "9af5be9d722243ebb2489df6cccf7e0d",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 2,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "模型上线后效果不如离线评估，你怎么排查和解决？",
+          "answer": "我会先确认线上和离线特征是否一致，检查日志采集、特征拼接和模型版本有没有偏差。再对比离线测试集与线上流量分布，看看人群或商品结构是否变化。在在线订购服务项目里，我们曾发现实时特征延迟导致排序差异，修复后线上指标回升。",
+          "id": "3e4916dc53984aa2aade6409ef381e58",
+          "root": "3e4916dc53984aa2aade6409ef381e58",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "在在线订购服务项目里，我们曾发现实时特征延迟导致排序差异，修复后线上指标回升"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "3e4916dc53984aa2aade6409ef381e58",
+            "suggested": "DEEPEN",
+            "action": "VERIFY_EXPERIENCE",
+            "reason": "gap",
+            "objective": "ownership",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+          "answer": "我当时坚持优先修复实时特征链路，而不是继续调模型参数。因为我对比了线上请求日志和离线样本，发现最近浏览特征普遍缺失，这比模型微调更影响排序稳定性。后来推动工程侧加了缓存降级方案，指标逐步恢复。",
+          "id": "5e7f38de7b4840ea924c87e7bca803c4",
+          "root": "3e4916dc53984aa2aade6409ef381e58",
+          "parent": "3e4916dc53984aa2aade6409ef381e58",
+          "index": 1,
+          "objective": "ownership",
+          "evidence": [
+            "我当时坚持优先修复实时特征链路，而不是继续调模型参数。",
+            "我对比了线上请求日志和离线样本，发现最近浏览特征普遍缺失",
+            "后来推动工程侧加了缓存降级方案，指标逐步恢复。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "5e7f38de7b4840ea924c87e7bca803c4",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "sufficient_detail",
+            "objective": "",
+            "remaining": 1,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "说说你是如何做特征工程的。有没有遇到过特别难处理的特征？",
+          "answer": "我通常先理解业务场景，再做基础统计、序列和交叉特征，并持续监控覆盖率与稳定性。在在线订购服务项目里，最难处理的是用户实时浏览序列，因为长度差异大且噪声多。我采用滑动窗口加时间衰减聚合，降低长序列带来的稀疏影响。",
+          "id": "8de671b3f5f44c05898bd3731886d5cc",
+          "root": "8de671b3f5f44c05898bd3731886d5cc",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我采用滑动窗口加时间衰减聚合，降低长序列带来的稀疏影响",
+            "先理解业务场景，再做基础统计、序列和交叉特征，并持续监控覆盖率与稳定性",
+            "最难处理的是用户实时浏览序列，因为长度差异大且噪声多"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "8de671b3f5f44c05898bd3731886d5cc",
+            "suggested": "DEEPEN",
+            "action": "DEEPEN",
+            "reason": "gap",
+            "objective": "example",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "project_deep_dive",
+          "question": "能用一个实际例子说明刚才的原理吗？",
+          "answer": "在在线订购服务里，我做过“最近三次浏览商品的价格带变化”特征。先按时间排序取近三次，再用衰减权重对价格区间做加权平均，避免只看最新一次。这样能反映用户价格偏好趋势，线上点击率提升了约2%。",
+          "id": "f0ed11eeb1d94fa08a0e76c09b002348",
+          "root": "8de671b3f5f44c05898bd3731886d5cc",
+          "parent": "8de671b3f5f44c05898bd3731886d5cc",
+          "index": 1,
+          "objective": "example",
+          "evidence": [
+            "先按时间排序取近三次，再用衰减权重对价格区间做加权平均",
+            "线上点击率提升了约2%"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f0ed11eeb1d94fa08a0e76c09b002348",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "解释一下 Transformer 的结构和自注意力机制的原理。",
+          "answer": "Transformer 主要由多头自注意力、前馈网络、残差连接和层归一化堆叠组成。自注意力让每个位置根据 Query 和 Key 计算相似度，再对 Value 加权求和，捕捉序列内长距离依赖。我在推荐项目中用类似思路建模用户行为序列关系。",
+          "id": "cc22c901fb16436ab2200969acf3e678",
+          "root": "cc22c901fb16436ab2200969acf3e678",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "Transformer 主要由多头自注意力、前馈网络、残差连接和层归一化堆叠组成",
+            "自注意力让每个位置根据 Query 和 Key 计算相似度，再对 Value 加权求和",
+            "我在推荐项目中用类似思路建模用户行为序列关系"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "cc22c901fb16436ab2200969acf3e678",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "解释一下 AUC-ROC 和准确率的区别，什么场景选哪个？",
+          "answer": "AUC-ROC 衡量模型排序能力，不受分类阈值影响，适合类别不平衡场景；准确率看整体预测正确的比例，阈值敏感，类别均衡时更直观。推荐系统里点击样本少，我一般用 AUC-ROC 评估排序模型效果。",
+          "id": "f0aeac536f3f420ba060ce8422b4ef7c",
+          "root": "f0aeac536f3f420ba060ce8422b4ef7c",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "AUC-ROC 衡量模型排序能力，不受分类阈值影响，适合类别不平衡场景",
+            "准确率看整体预测正确的比例，阈值敏感，类别均衡时更直观",
+            "推荐系统里点击样本少，我一般用 AUC-ROC 评估排序模型效果"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "f0aeac536f3f420ba060ce8422b4ef7c",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "大模型（LLM）的 SFT、RLHF、DPO 分别是什么，有什么区别？",
+          "answer": "SFT 是有监督微调，用人工标注的问答数据让模型学会遵循指令。RLHF 先训练奖励模型，再用强化学习优化策略，能表达偏好但流程复杂。DPO 直接用偏好对优化模型，省去奖励模型和强化学习步骤，更稳定。我在工作中还没实际训练 LLM，更多是调用接口。",
+          "id": "e0a3df9cec0847148db24a481d862bed",
+          "root": "e0a3df9cec0847148db24a481d862bed",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "SFT 是有监督微调，用人工标注的问答数据让模型学会遵循指令。",
+            "RLHF 先训练奖励模型，再用强化学习优化策略，能表达偏好但流程复杂。",
+            "DPO 直接用偏好对优化模型，省去奖励模型和强化学习步骤，更稳定。"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "e0a3df9cec0847148db24a481d862bed",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "session_limit",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "tech_foundation",
+          "question": "说说你对 RAG（检索增强生成）的理解。RAG 解决了什么问题？",
+          "answer": "RAG 是在生成前先检索外部知识库，把相关文档拼进提示词，让大模型基于检索内容回答。它主要解决模型知识过时和幻觉问题，还能引入私有业务数据。在在线订购服务里，我曾设想用 RAG 做客服问答，结合商品政策文档，但团队还没实际落地。",
+          "id": "445681174bf344258d85661622896dc7",
+          "root": "445681174bf344258d85661622896dc7",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "RAG 是在生成前先检索外部知识库，把相关文档拼进提示词，让大模型基于检索内容回答",
+            "它主要解决模型知识过时和幻觉问题，还能引入私有业务数据",
+            "在在线订购服务里，我曾设想用 RAG 做客服问答，结合商品政策文档，但团队还没实际落地"
+          ],
+          "covered": [],
+          "score": 3,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "445681174bf344258d85661622896dc7",
+            "suggested": "DEEPEN",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "接下来是反问环节。关于目标岗位，你最想向面试官确认什么？",
+          "answer": "我想确认这个岗位当前最核心的算法目标是提升转化率，还是优先优化用户留存和长期价值？因为这两种方向会影响模型评估指标和特征设计重点，我想提前了解团队近期的业务侧重。",
+          "id": "4e83ec81a4bf4d3682f5a76afbcde7b0",
+          "root": "4e83ec81a4bf4d3682f5a76afbcde7b0",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想确认这个岗位当前最核心的算法目标是提升转化率，还是优先优化用户留存和长期价值？",
+            "因为这两种方向会影响模型评估指标和特征设计重点，我想提前了解团队近期的业务侧重。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "adequate",
+          "next": {
+            "question_id": "4e83ec81a4bf4d3682f5a76afbcde7b0",
+            "suggested": "ADVANCE",
+            "action": "ADVANCE",
+            "reason": "phase",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        },
+        {
+          "phase": "q_and_a",
+          "question": "具体团队情况需要由招聘方确认。除此之外，你还希望了解什么？",
+          "answer": "我想了解团队目前模型迭代的周期大概是多久，以及算法和工程协作的分工方式是算法侧独立上线，还是需要经过统一的工程发布流程。这会影响我评估自己能否快速适应团队的节奏。",
+          "id": "2d238734e72b40ee8134032c3a6597b3",
+          "root": "2d238734e72b40ee8134032c3a6597b3",
+          "parent": "",
+          "index": 0,
+          "objective": "",
+          "evidence": [
+            "我想了解团队目前模型迭代的周期大概是多久，以及算法和工程协作的分工方式是算法侧独立上线，还是需要经过统一的工程发布流程。"
+          ],
+          "covered": [],
+          "score": 4,
+          "issue": "incomplete",
+          "next": {
+            "question_id": "2d238734e72b40ee8134032c3a6597b3",
+            "suggested": "CLARIFY",
+            "action": "END",
+            "reason": "finished",
+            "objective": "",
+            "remaining": 0,
+            "rejection": "",
+            "conflict_question_id": "",
+            "version": "followup-v2.1"
+          }
+        }
+      ],
+      "errors": [],
+      "report": {
+        "is_estimate": true,
+        "overall_score": 3.5,
+        "role": "算法工程师",
+        "weights": {
+          "tech_depth": 45,
+          "project_experience": 25,
+          "communication": 15,
+          "role_fit": 15
+        },
+        "missing": [
+          "role_fit"
+        ],
+        "readiness": "练习记录",
+        "readiness_note": "本次为演示估分，未验证技术正确性。请对照逐题要点自行复盘。",
+        "model": "heuristic",
+        "rules_version": "practice-v1-first-turn-v3",
+        "prompt_version": "review-v3",
+        "fallback_reason": "终评格式、维度或引用校验未通过",
+        "dimension_scores": [
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "tech_depth",
+            "score": 3,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "project_experience",
+            "score": 4,
+            "comment": "共 2 次作答，按本维度逐题练习分的平均值估算。"
+          },
+          {
+            "span": null,
+            "question_id": "",
+            "quote": "",
+            "requirement": "",
+            "dimension": "communication",
+            "score": 4,
+            "comment": "共 4 次作答，按本维度逐题练习分的平均值估算。"
+          }
+        ],
+        "strengths": [],
+        "weaknesses": [],
+        "improvement_plan": "重看第 4 题，验证增益并排查训练时的信息泄漏。如果重新做一次，你会怎样验证这个决策的效果？"
+      },
+      "calls": [
+        {
+          "status": 200,
+          "ms": 2210,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 145,
+          "completion_tokens": 65,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 210
+        },
+        {
+          "status": 200,
+          "ms": 3798,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 943,
+          "completion_tokens": 343,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1286
+        },
+        {
+          "status": 200,
+          "ms": 1630,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 228,
+          "completion_tokens": 49,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 277
+        },
+        {
+          "status": 200,
+          "ms": 2732,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 950,
+          "completion_tokens": 269,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1219
+        },
+        {
+          "status": 200,
+          "ms": 2105,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 294,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 128,
+          "total_tokens": 357
+        },
+        {
+          "status": 200,
+          "ms": 4207,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1000,
+          "completion_tokens": 357,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1357
+        },
+        {
+          "status": 200,
+          "ms": 717,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 282,
+          "completion_tokens": 14,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 296
+        },
+        {
+          "status": 200,
+          "ms": 1858,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 375,
+          "completion_tokens": 55,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 430
+        },
+        {
+          "status": 200,
+          "ms": 4227,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1101,
+          "completion_tokens": 374,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1475
+        },
+        {
+          "status": 200,
+          "ms": 1884,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 448,
+          "completion_tokens": 62,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 510
+        },
+        {
+          "status": 200,
+          "ms": 3002,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1002,
+          "completion_tokens": 300,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1302
+        },
+        {
+          "status": 200,
+          "ms": 1067,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 279,
+          "completion_tokens": 9,
+          "prompt_cache_hit_tokens": 0,
+          "total_tokens": 288
+        },
+        {
+          "status": 200,
+          "ms": 1739,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 523,
+          "completion_tokens": 57,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 580
+        },
+        {
+          "status": 200,
+          "ms": 3177,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1111,
+          "completion_tokens": 302,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1413
+        },
+        {
+          "status": 200,
+          "ms": 1856,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 595,
+          "completion_tokens": 63,
+          "prompt_cache_hit_tokens": 384,
+          "total_tokens": 658
+        },
+        {
+          "status": 200,
+          "ms": 3464,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1042,
+          "completion_tokens": 346,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1388
+        },
+        {
+          "status": 200,
+          "ms": 1860,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 678,
+          "completion_tokens": 56,
+          "prompt_cache_hit_tokens": 512,
+          "total_tokens": 734
+        },
+        {
+          "status": 200,
+          "ms": 3353,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1035,
+          "completion_tokens": 309,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1344
+        },
+        {
+          "status": 200,
+          "ms": 1825,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 759,
+          "completion_tokens": 75,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 834
+        },
+        {
+          "status": 200,
+          "ms": 4772,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1057,
+          "completion_tokens": 442,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1499
+        },
+        {
+          "status": 200,
+          "ms": 1928,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 855,
+          "completion_tokens": 72,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 927
+        },
+        {
+          "status": 200,
+          "ms": 4398,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1062,
+          "completion_tokens": 391,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1453
+        },
+        {
+          "status": 200,
+          "ms": 1698,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 948,
+          "completion_tokens": 44,
+          "prompt_cache_hit_tokens": 768,
+          "total_tokens": 992
+        },
+        {
+          "status": 200,
+          "ms": 3159,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1025,
+          "completion_tokens": 273,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1298
+        },
+        {
+          "status": 200,
+          "ms": 1557,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1012,
+          "completion_tokens": 43,
+          "prompt_cache_hit_tokens": 896,
+          "total_tokens": 1055
+        },
+        {
+          "status": 200,
+          "ms": 3487,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1024,
+          "completion_tokens": 314,
+          "prompt_cache_hit_tokens": 640,
+          "total_tokens": 1338
+        },
+        {
+          "status": 200,
+          "ms": 16692,
+          "model": "deepseek-v4-pro",
+          "prompt_tokens": 1754,
+          "completion_tokens": 1549,
+          "prompt_cache_hit_tokens": 256,
+          "total_tokens": 3303
+        }
+      ]
+    }
+  ]
+}

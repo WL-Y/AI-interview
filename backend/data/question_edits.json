@@ -1,0 +1,183 @@
+{
+  "local:164db25fdb0a87e0": {
+    "difficulty": 2
+  },
+  "local:29866b58448eab51": {
+    "difficulty": 2
+  },
+  "evaluation:81": {
+    "text": "在个性化推荐功能里，你会怎样管理用户个人信息的采集、使用和删除？"
+  },
+  "local:3796b6e5e87b3979": {
+    "text": "设计一款 AI 辅助用户调研的产品时，你会怎样划分模型和产品经理各自的职责？"
+  },
+  "local:50048b27e0cc96f2": {
+    "text": "选一款你熟悉的产品，它在哪个具体任务上给用户带来了更好的体验？"
+  },
+  "local:2868f668c0d9bb9a": {
+    "difficulty": 2
+  },
+  "local:fbceb92a3f93a710": {
+    "difficulty": 2
+  },
+  "evaluation:3157": {
+    "text": "客服知识库的 RAG 系统从离线验收到上线监控，你会怎样设计评估流程并跟进失败案例？"
+  },
+  "web:52": {
+    "phase": "tech_foundation",
+    "difficulty": 3,
+    "text": "为网页表单做无障碍适配时，原生语义、ARIA 和屏幕阅读器分别发挥什么作用？"
+  },
+  "web:85": {
+    "phase": "tech_foundation",
+    "difficulty": 3,
+    "text": "页面上的辅助说明需要对视觉用户隐藏，同时保留给屏幕阅读器，如何实现并验证？"
+  },
+  "web:62": {
+    "phase": "tech_foundation"
+  },
+  "web:89": {
+    "phase": "tech_foundation"
+  },
+  "web:124": {
+    "text": "JavaScript 中 Function.prototype.bind 有什么作用？"
+  },
+  "web:94": {
+    "difficulty": 3
+  },
+  "web:37": {
+    "text": "回顾你做过的一次网页交付，你怎样在体验、性能和可维护性之间做取舍并验收？"
+  },
+  "web:126": {
+    "difficulty": 3
+  },
+  "web:180": {
+    "difficulty": 3
+  },
+  "web:136": {
+    "difficulty": 2
+  },
+  "local:2770c2b34ea07482": {
+    "text": "相较于 JavaScript，TypeScript 的静态类型检查能发现哪些问题，又有哪些运行时局限？"
+  },
+  "local:6e7aa7dedf6e7c18": {
+    "text": "微前端主要解决哪些工程问题，同时会引入什么代价？"
+  },
+  "web:148": {
+    "difficulty": 3
+  },
+  "local:67d0e98890b4572a": {
+    "text": "请选一个你亲自参与的前端项目，讲讲你怎样在两种可行方案之间作出取舍并验证结果？"
+  },
+  "web:36": {
+    "difficulty": 3,
+    "text": "最近一次排查前端技术难题时，哪条证据让你找到了根因？"
+  },
+  "web:152": {
+    "phase": "tech_foundation"
+  },
+  "local:9d34fbea862138bc": {
+    "difficulty": 2
+  },
+  "local:cd1c14c0089ecc47": {
+    "difficulty": 2
+  },
+  "web:172": {
+    "phase": "tech_foundation"
+  },
+  "web:173": {
+    "phase": "tech_foundation"
+  },
+  "web:43": {
+    "phase": "tech_foundation",
+    "difficulty": 3
+  },
+  "web:166": {
+    "phase": "tech_foundation",
+    "difficulty": 3,
+    "text": "你会怎样选择前端测试工具来验证函数、组件和关键用户流程？"
+  },
+  "local:8e33bf505493fb19": {
+    "difficulty": 2
+  },
+  "local:ace1e3383b7e8c94": {
+    "difficulty": 2
+  },
+  "mysql:252": {
+    "text": "以 MySQL 8.0 为例，常见存储引擎适用于哪些场景，怎样确认当前实例的默认引擎？"
+  },
+  "local:b3d58a57633a232f": {
+    "phase": "project_deep_dive"
+  },
+  "java:134": {
+    "text": "以你熟悉的一种 Java AOT 实现为例，它有哪些收益和限制，为什么并非所有应用都适合？"
+  },
+  "java:15": {
+    "text": "从类型系统、运行方式和内存管理来看，Java 有哪些特点？"
+  },
+  "java:220": {
+    "difficulty": 3
+  },
+  "mysql:836": {
+    "difficulty": 2
+  },
+  "java:849": {
+    "difficulty": 2
+  },
+  "redis:711": {
+    "difficulty": 3
+  },
+  "redis:723": {
+    "difficulty": 3,
+    "text": "Redis 达到内存上限后有哪些淘汰策略，它们怎样选择要淘汰的键？"
+  },
+  "mysql:16": {
+    "text": "用会员表和订单表举例，关系型数据库如何通过字段与约束表示两表的关系？"
+  },
+  "mysql:539": {
+    "difficulty": 3
+  },
+  "local:7a18d016946cf197": {
+    "difficulty": 2
+  },
+  "local:d5142924d256f7d2": {
+    "difficulty": 2
+  },
+  "local:223678c63e05321c": {
+    "difficulty": 2
+  },
+  "local:714a6596f271828c": {
+    "difficulty": 2
+  },
+  "transformer:985": {
+    "text": "自注意力中，如何从输入表示计算 Q、K、V，并说明投影后的形状？"
+  },
+  "rag:89": {
+    "text": "在 RAG 系统中，如何在独立向量数据库和已有数据库的向量检索能力之间选择？"
+  },
+  "local:cf7f8df14ebe76ac": {
+    "phase": "tech_foundation"
+  },
+  "local:25bbe322a64d6c34": {
+    "text": "选一次你亲自参与的模型优化，最初怎样定位瓶颈，最终怎样验证收益和代价？"
+  },
+  "transformer:1440": {
+    "text": "在 Transformer 中，Pre-Norm、Post-Norm 和 RMSNorm 各自描述什么，它们可以怎样组合？",
+    "difficulty": 3
+  },
+  "transformer:2369": {
+    "text": "Transformer 的残差连接为什么有助于缓解深层网络的梯度消失？"
+  },
+  "local:ab065215c4c18966": {
+    "text": "以 SGD 和 Adam 为例，说明它们怎样更新参数，以及学习率设置上有什么差异？"
+  },
+  "local:d2419cb6e37b7342": {
+    "text": "RAG 系统检索到了过期文档，模型仍据此作答，你会怎样降低这类错误？"
+  },
+  "web:75": {
+    "text": "针对浏览器默认样式的差异，你会怎样在 CSS Reset 和 Normalize 之间做选择？"
+  },
+  "redis:616": {
+    "text": "Redis 怎样判断一个键已经过期，为什么过期后可能仍占用内存？"
+  }
+}

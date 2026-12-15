@@ -1,0 +1,178 @@
+{
+  "development_matches": 34,
+  "states": {
+    "DFE02": "consistent",
+    "DFE06": "corroborated_gap",
+    "DBE02": "needs_review",
+    "DBE06": "consistent",
+    "DML02": "needs_review",
+    "DML06": "consistent",
+    "DPM02": "corroborated_gap",
+    "DPM06": "ownership_unverified",
+    "DDA02": "disagreement",
+    "DDA06": "needs_review",
+    "DOPS01": "consistent",
+    "DOPS02": "needs_review",
+    "DOPS06": "needs_review"
+  },
+  "state_counts": {
+    "consistent": 4,
+    "corroborated_gap": 2,
+    "needs_review": 5,
+    "ownership_unverified": 1,
+    "disagreement": 1
+  },
+  "scoring": {
+    "weighted": {
+      "count": 36,
+      "exact": 18,
+      "mean_absolute_difference": 0.556,
+      "crossings": {
+        "DFE06": [
+          3,
+          1
+        ],
+        "DML02": [
+          3,
+          2
+        ],
+        "DPM02": [
+          3,
+          2
+        ],
+        "DOPS06": [
+          3,
+          1
+        ]
+      }
+    },
+    "v31": {
+      "count": 36,
+      "exact": 17,
+      "mean_absolute_difference": 0.583,
+      "crossings": {
+        "DFE06": [
+          3,
+          1
+        ],
+        "DML02": [
+          3,
+          2
+        ],
+        "DDA02": [
+          2,
+          3
+        ],
+        "DOPS02": [
+          3,
+          2
+        ],
+        "DOPS06": [
+          3,
+          1
+        ]
+      }
+    },
+    "single_review": {
+      "count": 36,
+      "exact": 17,
+      "mean_absolute_difference": 0.556,
+      "crossings": {
+        "DML02": [
+          3,
+          2
+        ],
+        "DPM06": [
+          3,
+          2
+        ],
+        "DOPS02": [
+          3,
+          2
+        ],
+        "DOPS06": [
+          3,
+          1
+        ]
+      }
+    },
+    "conservative": {
+      "count": 36,
+      "exact": 19,
+      "mean_absolute_difference": 0.5,
+      "crossings": {
+        "DML02": [
+          3,
+          2
+        ],
+        "DOPS06": [
+          3,
+          1
+        ]
+      }
+    }
+  },
+  "multiturn": {
+    "probes": {
+      "confirmed": 17,
+      "not_observed": 2,
+      "estimate": 2,
+      "not_cited": 1,
+      "other_goal": 1,
+      "no_probe": 1
+    },
+    "fixed_prefix": {
+      "different": 6,
+      "conflict": 6,
+      "correction": 6,
+      "skip": 6
+    },
+    "failed_or_repeated": [],
+    "details": {
+      "H02": "confirmed",
+      "H03": "confirmed",
+      "H06": "confirmed",
+      "H08": "not_observed",
+      "H09": "confirmed",
+      "H10": "confirmed",
+      "H11": "confirmed",
+      "H12": "confirmed",
+      "H13": "estimate",
+      "H19": "estimate",
+      "H21": "not_cited",
+      "H23": "not_observed",
+      "H25": "confirmed",
+      "H27": "confirmed",
+      "H29": "other_goal",
+      "H30": "no_probe",
+      "H32": "confirmed",
+      "H33": "confirmed",
+      "H37": "confirmed",
+      "H41": "confirmed",
+      "H45": "confirmed",
+      "H46": "confirmed",
+      "H47": "confirmed",
+      "H48": "confirmed"
+    }
+  },
+  "usage": {
+    "baseline": {
+      "requests": 54,
+      "prompt_tokens": 49741,
+      "completion_tokens": 8409,
+      "total_tokens": 58150
+    },
+    "checks": {
+      "requests": 13,
+      "prompt_tokens": 3438,
+      "completion_tokens": 366,
+      "total_tokens": 3804
+    },
+    "multiturn": {
+      "requests": 132,
+      "prompt_tokens": 102483,
+      "completion_tokens": 17276,
+      "total_tokens": 119759
+    }
+  }
+}

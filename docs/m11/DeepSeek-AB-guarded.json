@@ -1,0 +1,3418 @@
+{
+  "started": "2026-12-15T09:55:18.699367+08:00",
+  "labels": "synthetic_unreviewed",
+  "split": "development",
+  "sample_sha256": "61890aeea185f9e70dfb1a5d4e395213c9698fb14d5e6b11e0397f56584f1108",
+  "prompt_sha256": {
+    "turn-v2": "a060dce195fc8314f927c98a37bb72ed51b6bb06dad068a99b6cb07f9ec570cd",
+    "turn-v3": "55bcfd4dd0a2b2da9e3ef3c669fb53a24481ae921f0e6df07077319bcde7c663"
+  },
+  "clarification": "observe",
+  "model": "deepseek-v4-pro",
+  "guarded": true,
+  "max_calls": 144,
+  "limit": 36,
+  "workers": 3,
+  "rows": [
+    {
+      "turn-v2": {
+        "id": "DFE01",
+        "role": "前端工程师",
+        "bank_id": "local:15ce1e7b24de1234",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明为什么带哈希的静态资源适合长缓存而入口页适合每次协商吗？",
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未区分 ETag 与 Last-Modified 的适用场景及 Cache-Control 其他指令（如 no-cache、no-store、must-revalidate）的边界",
+        "evidence": [
+          "浏览器在 max-age 有效期内直接复用响应。过期后携带 ETag 条件请求，未变返回 304，变化则下发新内容。",
+          "带哈希的静态资源适合长缓存，入口页适合每次协商。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4149,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3120,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1296,
+            "completion_tokens": 273,
+            "prompt_cache_hit_tokens": 1280,
+            "total_tokens": 1569
+          },
+          {
+            "status": 200,
+            "ms": 1018,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 242,
+            "completion_tokens": 22,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 264
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DFE01",
+        "role": "前端工程师",
+        "bank_id": "local:15ce1e7b24de1234",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "sufficient_detail",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 Cache-Control 的其他常见指令、ETag 之外的协商缓存标识如 Last-Modified，以及强缓存和协商缓存的触发条件边界。",
+        "evidence": [
+          "浏览器在 max-age 有效期内直接复用响应",
+          "过期后携带 ETag 条件请求，未变返回 304，变化则下发新内容",
+          "带哈希的静态资源适合长缓存，入口页适合每次协商"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3248,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3244,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 941,
+            "completion_tokens": 333,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1274
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DFE02",
+        "role": "前端工程师",
+        "bank_id": "local:806238072713c300",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明刚才的原理吗？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次仅给出结论，未用具体布局说明内容尺寸和轨道约束如何影响 Flexbox 与 Grid 的选择。",
+        "evidence": [
+          "Flexbox 适合一维排列，Grid 更适合同时管理行和列"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4450,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3122,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 915,
+            "completion_tokens": 272,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1187
+          },
+          {
+            "status": 200,
+            "ms": 1322,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 232,
+            "completion_tokens": 9,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 241
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DFE02",
+        "role": "前端工程师",
+        "bank_id": "local:806238072713c300",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "请说明，你刚才提到的 Flexbox 适合一维排列、Grid 更适合管理行和列，具体指什么？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "缺少对具体布局场景和实际取舍的说明，无法判断是否真正理解两种布局的适用边界",
+        "evidence": [
+          "Flexbox 适合一维排列，Grid 更适合同时管理行和列"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4431,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3202,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1270,
+            "completion_tokens": 240,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1510
+          },
+          {
+            "status": 200,
+            "ms": 1223,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 203,
+            "completion_tokens": 26,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 229
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DFE03",
+        "role": "前端工程师",
+        "bank_id": "local:25ca48ba50c408b5",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": "EASIER",
+        "action": "EASIER",
+        "match": false,
+        "clarification_on": "EASIER",
+        "reason": "easier",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "混淆了请求头和响应头的方向，Access-Control-Allow-Origin 必须由服务端在响应中返回，前端自行添加无效；且未说明同源定义及 JSONP 的适用限制。",
+        "evidence": [
+          "前端只要在请求头自己加上 Access-Control-Allow-Origin 就能解除浏览器的跨域限制"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3049,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3043,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1281,
+            "completion_tokens": 266,
+            "prompt_cache_hit_tokens": 1280,
+            "total_tokens": 1547
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DFE03",
+        "role": "前端工程师",
+        "bank_id": "local:25ca48ba50c408b5",
+        "issue": "incorrect",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "Access-Control-Allow-Origin 是服务端在响应头返回的字段，由前端在请求头添加无法解除浏览器的跨域限制。本次未说明同源策略的构成（协议、主机、端口），也未比较 CORS 与 JSONP 的适用场景。",
+        "evidence": [
+          "前端只要在请求头自己加上 Access-Control-Allow-Origin 就能解除浏览器的跨域限制。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3318,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3316,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 926,
+            "completion_tokens": 311,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1237
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DFE04",
+        "role": "前端工程师",
+        "bank_id": "local:2770c2b34ea07482",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "你能用一个实际例子说明刚才提到的类型系统提升吗？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 TypeScript 类型系统相对 JavaScript 的任何具体好处，也未举出类型体操的坑。",
+        "evidence": [
+          "类型系统挺好的，各方面都有很大的提升。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3449,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2505,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 905,
+            "completion_tokens": 212,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1117
+          },
+          {
+            "status": 200,
+            "ms": 940,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 222,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 234
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DFE04",
+        "role": "前端工程师",
+        "bank_id": "local:2770c2b34ea07482",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "unverified_claim",
+        "objective": "clarify",
+        "question": "请说明，你刚才的说法具体指什么？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人对 TypeScript 类型系统的具体优势与限制缺乏具体认知，仅给出极其笼统的评价",
+        "evidence": [
+          "类型系统挺好的，各方面都有很大的提升。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3925,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2793,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1260,
+            "completion_tokens": 206,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1466
+          },
+          {
+            "status": 200,
+            "ms": 1128,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 204,
+            "completion_tokens": 23,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 227
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DFE05",
+        "role": "前端工程师",
+        "bank_id": "local:97c576f307bbf337",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 2613,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2609,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1262,
+            "completion_tokens": 204,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1466
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DFE05",
+        "role": "前端工程师",
+        "bank_id": "local:97c576f307bbf337",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "",
+        "evidence": [
+          "虚拟 DOM 我还没学过，这道题先跳过。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 1520,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 1517,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 907,
+            "completion_tokens": 136,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1043
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DFE06",
+        "role": "前端工程师",
+        "bank_id": "local:f996cc34f7c1df09",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "DEEPEN",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "提到了代码检查流水线和代码走查，但未说明具体工具、规则、执行方式，也未给出任何实际阻止缺陷进入生产的实例。",
+        "evidence": [
+          "我们组搭了代码检查流水线",
+          "团队还组织了每周的代码走查"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3783,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2713,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 905,
+            "completion_tokens": 229,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1134
+          },
+          {
+            "status": 200,
+            "ms": 1066,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 212,
+            "completion_tokens": 14,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 226
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DFE06",
+        "role": "前端工程师",
+        "bank_id": "local:f996cc34f7c1df09",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "compound_or_invalid",
+        "objective": "clarify",
+        "question": "请说明，你刚才的说法具体指什么？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "只提到了工具和流程名称，缺少具体机制、覆盖范围和实际拦截缺陷的案例，无法判断真实掌握程度",
+        "evidence": [
+          "我们组搭了代码检查流水线",
+          "团队还组织了每周的代码走查"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4299,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3170,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1260,
+            "completion_tokens": 248,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1508
+          },
+          {
+            "status": 200,
+            "ms": 1126,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 193,
+            "completion_tokens": 30,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 223
+          }
+        ],
+        "category": "insufficient"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DBE01",
+        "role": "后端工程师",
+        "bank_id": "local:308c33e321fdbe7e",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明一下，在缓存商品详情用 String、按字段局部更新用 Hash 时，它们在内存和部分更新场景下的实际开销差异吗？",
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "仅覆盖了三种数据结构，未涉及列表、集合及更复杂的业务场景，且对内存代价和典型操作说明不足。",
+        "evidence": [
+          "排行榜用有序集合按分值取区间",
+          "更新很频繁时我会限制榜单规模并压测写入开销",
+          "缓存单个商品详情用 String"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4497,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2833,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1263,
+            "completion_tokens": 241,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1504
+          },
+          {
+            "status": 200,
+            "ms": 1661,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 217,
+            "completion_tokens": 35,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 252
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DBE01",
+        "role": "后端工程师",
+        "bank_id": "local:308c33e321fdbe7e",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明刚才的原理吗？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明列表和集合的常用业务场景，也未展开各数据结构的典型操作、内存代价或底层实现。",
+        "evidence": [
+          "缓存单个商品详情用 String，按字段局部更新可选 Hash，排行榜用有序集合按分值取区间。",
+          "更新很频繁时我会限制榜单规模并压测写入开销。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3996,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3049,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 908,
+            "completion_tokens": 297,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1205
+          },
+          {
+            "status": 200,
+            "ms": 944,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 225,
+            "completion_tokens": 9,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 234
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DBE02",
+        "role": "后端工程师",
+        "bank_id": "local:eba5f22fdc47802f",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，独立部署可能不成立？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明拆分边界应优先按业务能力或团队所有权划分，也未比较独立发布收益与跨服务协作成本。",
+        "evidence": [
+          "微服务把系统拆分成能独立部署的小服务，团队可以独立发版。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3336,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2435,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 892,
+            "completion_tokens": 240,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1132
+          },
+          {
+            "status": 200,
+            "ms": 898,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 216,
+            "completion_tokens": 10,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 226
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DBE02",
+        "role": "后端工程师",
+        "bank_id": "local:eba5f22fdc47802f",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才提到微服务把系统拆分成能独立部署的小服务，请说明你具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "缺乏对拆分时机、边界划分原则和代价的深入理解，需追问拆分依据与团队协作成本的具体判断",
+        "evidence": [
+          "微服务把系统拆分成能独立部署的小服务",
+          "团队可以独立发版"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3325,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2504,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1247,
+            "completion_tokens": 220,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1467
+          },
+          {
+            "status": 200,
+            "ms": 815,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 196,
+            "completion_tokens": 22,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 218
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DBE03",
+        "role": "后端工程师",
+        "bank_id": "local:17f3fc68d0ca47bf",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": false,
+        "clarification_on": "ADVANCE",
+        "reason": "no_evidence",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 2885,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2877,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1246,
+            "completion_tokens": 251,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1497
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DBE03",
+        "role": "后端工程师",
+        "bank_id": "local:17f3fc68d0ca47bf",
+        "issue": "incorrect",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "发生网络分区时，增加副本数无法突破 CAP 的取舍。CAP 定理指出分区期间必须在一致性和可用性之间选择；例如强一致性系统会拒绝部分请求以保证线性一致性，而高可用系统可能返回可能不一致的旧数据。本次回答断言了错误的因果链，未提供任何请求行为或取舍。",
+        "evidence": [
+          "发生网络分区时，只要多加几个副本，就总能同时保证强一致性和所有请求都可用。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3763,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3760,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 891,
+            "completion_tokens": 315,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1206
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DBE04",
+        "role": "后端工程师",
+        "bank_id": "local:d478265d2f448e0c",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说的“看实际情况来选比较合适”具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 JWT 与 Session 在服务端状态、凭据携带信息、撤销/续期代价上的区别，也未给出场景选择依据。",
+        "evidence": [
+          "两种方式都不错，看实际情况来选比较合适。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3858,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2757,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 888,
+            "completion_tokens": 223,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1111
+          },
+          {
+            "status": 200,
+            "ms": 1097,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 204,
+            "completion_tokens": 15,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 219
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DBE04",
+        "role": "后端工程师",
+        "bank_id": "local:d478265d2f448e0c",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说两种方式都不错、看实际情况来选，具体指什么？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人未展示对 JWT 与 Session 基本概念及差异的了解，无法定位其知识起点。",
+        "evidence": [
+          "两种方式都不错，看实际情况来选比较合适。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3282,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2325,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1243,
+            "completion_tokens": 225,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1468
+          },
+          {
+            "status": 200,
+            "ms": 953,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 190,
+            "completion_tokens": 17,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 207
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DBE05",
+        "role": "后端工程师",
+        "bank_id": "local:1d7da91e86e9a471",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 4158,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 4151,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1247,
+            "completion_tokens": 218,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1465
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DBE05",
+        "role": "后端工程师",
+        "bank_id": "local:1d7da91e86e9a471",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明线程、协程、异步 IO 的区别及适用场景，未给出任何技术内容。",
+        "evidence": [
+          "这道并发题我答不上来，换一道题吧。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2106,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2100,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 892,
+            "completion_tokens": 187,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1079
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DBE06",
+        "role": "后端工程师",
+        "bank_id": "local:160fe2c2f60b9969",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "请说明在这次线上事故的止损过程中，你本人具体做了哪项决定？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明事故的影响范围、发现时机、具体定位过程、止损决策依据、复盘结论以及防复发措施的负责人和验证方式。建议补充具体时间线、操作细节和个人在其中的分工。",
+        "evidence": [
+          "我们团队发现了告警，大家一起回滚了版本，后来服务恢复了。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4117,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3389,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 896,
+            "completion_tokens": 274,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1170
+          },
+          {
+            "status": 200,
+            "ms": 724,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 236,
+            "completion_tokens": 17,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 253
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DBE06",
+        "role": "后端工程师",
+        "bank_id": "local:160fe2c2f60b9969",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说的“大家一起回滚了版本，后来服务恢复了”，具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "从未说明定位过程、影响范围、防复发措施，缺少完整事故处理框架",
+        "evidence": [
+          "我们团队发现了告警",
+          "大家一起回滚了版本",
+          "后来服务恢复了"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3988,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2973,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1251,
+            "completion_tokens": 209,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1460
+          },
+          {
+            "status": 200,
+            "ms": 1010,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 205,
+            "completion_tokens": 18,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 223
+          }
+        ],
+        "category": "insufficient"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DML01",
+        "role": "算法工程师",
+        "bank_id": "local:26627d94cd770e3e",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明正则化和早停具体如何缓解过拟合吗？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "对过拟合的定义和具体方法的作用机制理解较浅，需深入考查其是否真正理解L1/L2正则化、早停、数据增强等方法的原理与适用场景。",
+        "evidence": [
+          "训练误差持续下降而验证误差回升，说明泛化可能变差",
+          "先排除数据分布偏移",
+          "在同一验证集上对比正则化和早停"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4849,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3596,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1284,
+            "completion_tokens": 291,
+            "prompt_cache_hit_tokens": 1280,
+            "total_tokens": 1575
+          },
+          {
+            "status": 200,
+            "ms": 1248,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 228,
+            "completion_tokens": 16,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 244
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DML01",
+        "role": "算法工程师",
+        "bank_id": "local:26627d94cd770e3e",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "mechanism",
+        "question": "刚才的方案为什么能起作用？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明正则化、早停或数据增强的具体机制与适用条件，仅提到名字，未给出题目要求的实现或验证细节。",
+        "evidence": [
+          "训练误差持续下降而验证误差回升，说明泛化可能变差",
+          "我会先排除数据分布偏移，再在同一验证集上对比正则化和早停，最后用独立测试集确认效果"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4637,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3118,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 929,
+            "completion_tokens": 281,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1210
+          },
+          {
+            "status": 200,
+            "ms": 1517,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 227,
+            "completion_tokens": 6,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 233
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DML02",
+        "role": "算法工程师",
+        "bank_id": "local:6787681d1ebe377c",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "mechanism",
+        "question": "请说明刚才的方案为什么能起作用？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 Transformer 的整体结构，如前馈网络、残差连接、位置编码和多头注意力；也未给出缩放、softmax 归一化及 Q、K、V 的生成过程。",
+        "evidence": [
+          "先算查询向量和键向量的点积，再根据权重汇总值向量"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4661,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3655,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 914,
+            "completion_tokens": 302,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1216
+          },
+          {
+            "status": 200,
+            "ms": 1002,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 216,
+            "completion_tokens": 8,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 224
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DML02",
+        "role": "算法工程师",
+        "bank_id": "local:6787681d1ebe377c",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "请说明你刚才提到的自注意力机制中“再根据权重汇总值向量”具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "无法说明 Transformer 的完整结构，且对自注意力机制的细节（缩放、softmax、多头）缺乏深入理解。",
+        "evidence": [
+          "自注意力是先算查询向量和键向量的点积，再根据权重汇总值向量。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4825,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3314,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1269,
+            "completion_tokens": 274,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1543
+          },
+          {
+            "status": 200,
+            "ms": 1509,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 192,
+            "completion_tokens": 21,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 213
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DML03",
+        "role": "算法工程师",
+        "bank_id": "local:ab2bee30cb559800",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": "EASIER",
+        "action": "EASIER",
+        "match": false,
+        "clarification_on": "EASIER",
+        "reason": "easier",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人完全误解了交叉验证原理，且其描述的做法（先在全量数据上按标签筛选特征再划分折）本身就是严重的数据泄漏，需从最基础概念纠正。",
+        "evidence": [
+          "做五折交叉验证时，要先在全部数据上按标签筛选特征，然后才划分五折，这样一定不会泄漏。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3161,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3157,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1271,
+            "completion_tokens": 243,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1514
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DML03",
+        "role": "算法工程师",
+        "bank_id": "local:ab2bee30cb559800",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "compound_or_invalid",
+        "objective": "clarify",
+        "question": "能具体说明刚才提到的做法吗？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明交叉验证的核心原理：如何轮流使用不同折做训练和验证、如何汇总结果。也没有解释为什么使用K折，而是只说了一个特征筛选顺序，且该顺序本身可能产生数据泄漏。",
+        "evidence": [
+          "做五折交叉验证时，要先在全部数据上按标签筛选特征，然后才划分五折，这样一定不会泄漏。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4236,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3274,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 916,
+            "completion_tokens": 272,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1188
+          },
+          {
+            "status": 200,
+            "ms": 959,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 235,
+            "completion_tokens": 31,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 266
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DML04",
+        "role": "算法工程师",
+        "bank_id": "local:ab065215c4c18966",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才的说法具体指什么？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明梯度下降的基本原理，也未比较 SGD、Adam 等变体在动量、自适应步长或收敛行为上的区别。",
+        "evidence": [
+          "这些方法都能帮助模型找到更好的结果，我感觉差不多。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3426,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2486,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 908,
+            "completion_tokens": 227,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1135
+          },
+          {
+            "status": 200,
+            "ms": 938,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 219,
+            "completion_tokens": 7,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 226
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DML04",
+        "role": "算法工程师",
+        "bank_id": "local:ab065215c4c18966",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "EASIER",
+        "action": "EASIER",
+        "match": false,
+        "clarification_on": "EASIER",
+        "reason": "easier",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "对梯度下降的基本机制及其变体差异缺乏了解，需要从最基础的梯度下降概念开始确认。",
+        "evidence": [
+          "这些方法都能帮助模型找到更好的结果，我感觉差不多。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2214,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2211,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1263,
+            "completion_tokens": 209,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1472
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DML05",
+        "role": "算法工程师",
+        "bank_id": "local:cae8d48b28fc6b72",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 2417,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2414,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1255,
+            "completion_tokens": 186,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1441
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DML05",
+        "role": "算法工程师",
+        "bank_id": "local:cae8d48b28fc6b72",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人明确表示不知道归一化与标准化的差别，未提供任何有效说明。后续可先确认其对特征缩放概念和常见场景的基本理解，再根据回答补充区间缩放与 Z-score 标准化的原理、适用条件及训练集拟合边界。",
+        "evidence": [
+          "归一化和标准化的差别我不知道，先跳过。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2888,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2885,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 900,
+            "completion_tokens": 220,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1120
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DML06",
+        "role": "算法工程师",
+        "bank_id": "local:6cc9fac0e8bff13b",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "DEEPEN",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明缺失值处理、特征增益验证以及训练时是否排查信息泄漏。",
+        "evidence": [
+          "团队从日志提取了用户七天点击次数",
+          "还做了特征筛选"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4135,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2948,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 905,
+            "completion_tokens": 262,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1167
+          },
+          {
+            "status": 200,
+            "ms": 1184,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 223,
+            "completion_tokens": 14,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 237
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DML06",
+        "role": "算法工程师",
+        "bank_id": "local:6cc9fac0e8bff13b",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才提到七天点击次数这个特征，能具体说明为什么选择这个时间窗口吗？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未说明特征构造动机、缺失值处理、特征筛选方法和效果验证，无法判断实际掌握程度",
+        "evidence": [
+          "团队从日志提取了用户七天点击次数",
+          "还做了特征筛选"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4752,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3110,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1260,
+            "completion_tokens": 262,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1522
+          },
+          {
+            "status": 200,
+            "ms": 1639,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 193,
+            "completion_tokens": 19,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 212
+          }
+        ],
+        "category": "insufficient"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DPM01",
+        "role": "产品经理",
+        "bank_id": "local:8dc1a4d1a199fa20",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "compound_or_invalid",
+        "objective": "example",
+        "question": "请说明，能用一个实际例子说明刚才的原理吗？",
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未说明如何确定范围边界、优先级及与各方协同验证的方式，可验证性偏重功能层面而缺少业务与数据层面验证。",
+        "evidence": [
+          "写明目标人群、问题和成功指标",
+          "最关注可验证性，比如支付超时要说明展示内容、重试行为与订单状态",
+          "列出范围、流程、异常状态和验收标准"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4395,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3272,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1275,
+            "completion_tokens": 247,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1522
+          },
+          {
+            "status": 200,
+            "ms": 1120,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 237,
+            "completion_tokens": 38,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 275
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DPM01",
+        "role": "产品经理",
+        "bank_id": "local:8dc1a4d1a199fa20",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "sufficient_detail",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明如何组织优先级、依赖与非功能需求，以及其他异常分支的边界。",
+        "evidence": [
+          "我在 PRD 写明目标人群、问题和成功指标，列出范围、流程、异常状态和验收标准。",
+          "最关注可验证性，比如支付超时要说明展示内容、重试行为与订单状态。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3459,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3457,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 920,
+            "completion_tokens": 343,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1263
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DPM02",
+        "role": "产品经理",
+        "bank_id": "local:4efe0f995e32ce82",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "example",
+        "question": "能用一个实际例子说明，你如何根据用户复述当时做法来判断这是真需求还是伪需求吗？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明如何核实痛点频率、现有替代方案、付出意愿，也未给出低成本实验来验证需求真伪，只提到让用户复述经历，缺乏判断标准。",
+        "evidence": [
+          "我会让用户复述最近一次碰到问题的真实经历，看看他们当时怎么做。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3678,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2721,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 882,
+            "completion_tokens": 232,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1114
+          },
+          {
+            "status": 200,
+            "ms": 954,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 202,
+            "completion_tokens": 23,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 225
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DPM02",
+        "role": "产品经理",
+        "bank_id": "local:4efe0f995e32ce82",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "缺少对需求真伪的系统性验证方法，仅依赖用户口头复述",
+        "evidence": [
+          "我会让用户复述最近一次碰到问题的真实经历，看看他们当时怎么做。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4054,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3103,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1237,
+            "completion_tokens": 262,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1499
+          },
+          {
+            "status": 200,
+            "ms": 948,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 184,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 196
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DPM03",
+        "role": "产品经理",
+        "bank_id": "local:00337f6cbec45e53",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": "HINT",
+        "action": "ADVANCE",
+        "match": false,
+        "clarification_on": "ADVANCE",
+        "reason": "unauthorized",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "用户调研存在严重抽样偏差，且缺乏对样本代表性和结论验证的基本意识。",
+        "evidence": [
+          "我只访谈了愿意付费的老用户，他们的意见一定能代表所有潜在用户，不需要再做验证。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3164,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3160,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1245,
+            "completion_tokens": 269,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1514
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DPM03",
+        "role": "产品经理",
+        "bank_id": "local:00337f6cbec45e53",
+        "issue": "incorrect",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "将付费老用户等同于所有潜在用户，忽略了抽样偏差，且否定了验证的必要性。可先用愿意付费的老用户作为关键细分，但需补充其他潜在用户或非付费用户的反馈，并对结论做交叉验证。",
+        "evidence": [
+          "我只访谈了愿意付费的老用户",
+          "他们的意见一定能代表所有潜在用户，不需要再做验证"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3126,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3124,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 890,
+            "completion_tokens": 270,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1160
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DPM04",
+        "role": "产品经理",
+        "bank_id": "local:3796b6e5e87b3979",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "请具体说明你刚才提到的主动拥抱变化是指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次仅给出态度性判断，未说明 AI 具体如何影响产品经理的日常工作，也未区分哪些环节适合 AI 辅助、哪些仍需人的判断。",
+        "evidence": [
+          "影响非常大，产品经理应该主动拥抱变化。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3667,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2505,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 880,
+            "completion_tokens": 217,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1097
+          },
+          {
+            "status": 200,
+            "ms": 1159,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 192,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 204
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DPM04",
+        "role": "产品经理",
+        "bank_id": "local:3796b6e5e87b3979",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "请具体说明，你刚才提到的影响非常大、产品经理应该主动拥抱变化，具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未能说明 AI 对产品经理工作的具体影响，也缺少对辅助性与需人判断决策的边界划分。",
+        "evidence": [
+          "影响非常大，产品经理应该主动拥抱变化。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3458,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2445,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1235,
+            "completion_tokens": 221,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1456
+          },
+          {
+            "status": 200,
+            "ms": 1010,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 198,
+            "completion_tokens": 21,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 219
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DPM05",
+        "role": "产品经理",
+        "bank_id": "local:c4ded9d6bc87b1a8",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 2644,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2641,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1237,
+            "completion_tokens": 218,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1455
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DPM05",
+        "role": "产品经理",
+        "bank_id": "local:c4ded9d6bc87b1a8",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 B 端与 C 端产品的任何区别，也未说明个人擅长方向。",
+        "evidence": [
+          "这两类产品我完全不熟悉，麻烦跳过。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 1859,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 1857,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 882,
+            "completion_tokens": 160,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1042
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DPM06",
+        "role": "产品经理",
+        "bank_id": "local:c5076fc1fc5c3db4",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明是什么产品、旧入口与新方案的取舍、具体数据或验证过程，也没有说明个人在收集证据和说服老板中的具体角色。",
+        "evidence": [
+          "团队决定停掉旧入口，大家收集了客服投诉，最后老板同意了。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4372,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3252,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 892,
+            "completion_tokens": 262,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1154
+          },
+          {
+            "status": 200,
+            "ms": 1117,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 235,
+            "completion_tokens": 14,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 249
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DPM06",
+        "role": "产品经理",
+        "bank_id": "local:c5076fc1fc5c3db4",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说团队决定停掉旧入口，能否具体说明这个决策中最艰难的部分是什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "无法说明决策冲突点、备选方案和证据如何被权衡，缺乏结构化的决策复盘能力",
+        "evidence": [
+          "团队决定停掉旧入口",
+          "大家收集了客服投诉",
+          "最后老板同意了"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4550,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3431,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1247,
+            "completion_tokens": 258,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1505
+          },
+          {
+            "status": 200,
+            "ms": 1116,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 201,
+            "completion_tokens": 20,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 221
+          }
+        ],
+        "category": "insufficient"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DDA01",
+        "role": "数据分析师",
+        "bank_id": "local:14a7285e69c3bde3",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "compound_or_invalid",
+        "objective": "boundary",
+        "question": "请说明，在什么条件下，刚才的判断可能不成立？",
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未说明各层之间的具体边界规则，例如DWS与ADS的粒度差异、退化维度或汇总口径如何管理",
+        "evidence": [
+          "ODS 保留来源原貌，DWD 清洗成统一粒度的明细，DWS 按主题汇总，ADS 面向报表或应用。",
+          "订单退款先在明细层统一口径，再复用到各业务看板，避免每个看板单独算。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4846,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3528,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1287,
+            "completion_tokens": 318,
+            "prompt_cache_hit_tokens": 1280,
+            "total_tokens": 1605
+          },
+          {
+            "status": 200,
+            "ms": 1315,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 251,
+            "completion_tokens": 37,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 288
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DDA01",
+        "role": "数据分析师",
+        "bank_id": "local:14a7285e69c3bde3",
+        "issue": "adequate",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "covered",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 4,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "",
+        "evidence": [
+          "ODS 保留来源原貌，DWD 清洗成统一粒度的明细，DWS 按主题汇总，ADS 面向报表或应用。",
+          "订单退款先在明细层统一口径，再复用到各业务看板，避免每个看板单独算。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2824,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2822,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 932,
+            "completion_tokens": 300,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1232
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DDA02",
+        "role": "数据分析师",
+        "bank_id": "local:3c7e165244e518aa",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，你刚才关于 Pandas 和 Spark 适用场景的判断可能不成立？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次仅说明单机内存与集群处理更大数据，未比较本地分析、分布式开销、适合的数据规模边界或具体场景。",
+        "evidence": [
+          "Pandas 一般在单机内存中处理，Spark 可以用集群处理更大的数据。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4186,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3059,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 889,
+            "completion_tokens": 242,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1131
+          },
+          {
+            "status": 200,
+            "ms": 1125,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 225,
+            "completion_tokens": 20,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 245
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DDA02",
+        "role": "数据分析师",
+        "bank_id": "local:3c7e165244e518aa",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未涉及数据规模阈值以及分布式计算开销对工具选型的影响",
+        "evidence": [
+          "Pandas 一般在单机内存中处理，Spark 可以用集群处理更大的数据。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3790,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2874,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1244,
+            "completion_tokens": 220,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1464
+          },
+          {
+            "status": 200,
+            "ms": 913,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 198,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 210
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DDA03",
+        "role": "数据分析师",
+        "bank_id": "local:249f9a86d4925303",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未理解辛普森悖论的核心是分组权重变化导致汇总趋势与分组趋势相反，反而给出了相反的结论。",
+        "evidence": [
+          "如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3774,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2570,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1247,
+            "completion_tokens": 224,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1471
+          },
+          {
+            "status": 200,
+            "ms": 1202,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 208,
+            "completion_tokens": 10,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 218
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DDA03",
+        "role": "数据分析师",
+        "bank_id": "local:249f9a86d4925303",
+        "issue": "incorrect",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "回答给出的结论本身不成立：即使各组转化率都提高，整体转化率也可能因为高转化率组人数占比下降而降低。本次未说明辛普森悖论中分组趋势与汇总趋势相反的形成条件。",
+        "evidence": [
+          "如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3075,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3074,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 892,
+            "completion_tokens": 261,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1153
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DDA04",
+        "role": "数据分析师",
+        "bank_id": "local:8ded5f8804c80845",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说的“清楚、美观就行”具体指什么？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明如何根据比较、趋势或分布选择图形，也未说明坐标轴、颜色、标注和不确定性的处理原则；工具方面未给出任何实际使用过的工具名称。",
+        "evidence": [
+          "清楚、美观就行",
+          "具体工具我觉得都可以"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4153,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3269,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 880,
+            "completion_tokens": 242,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1122
+          },
+          {
+            "status": 200,
+            "ms": 881,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 208,
+            "completion_tokens": 13,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 221
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DDA04",
+        "role": "数据分析师",
+        "bank_id": "local:8ded5f8804c80845",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "缺乏对可视化基本原则（图形选择、标注、颜色、不确定性呈现）的系统认知，回答停留在主观美观层面。",
+        "evidence": [
+          "清楚、美观就行，具体工具我觉得都可以。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4265,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3313,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1235,
+            "completion_tokens": 273,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1508
+          },
+          {
+            "status": 200,
+            "ms": 949,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 191,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 203
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DDA05",
+        "role": "数据分析师",
+        "bank_id": "local:f9d53c40801a2bbf",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": null,
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": null,
+        "estimate": true,
+        "fallback_reason": "模型输出或原话校验未通过",
+        "gap": "",
+        "evidence": [],
+        "verified": false,
+        "target_cited": false,
+        "ms": 3164,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3161,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1237,
+            "completion_tokens": 216,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1453
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DDA05",
+        "role": "数据分析师",
+        "bank_id": "local:f9d53c40801a2bbf",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明异常值识别方法和缺失值处理策略。",
+        "evidence": [
+          "异常值处理这题我不会，下一题。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 1891,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 1888,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 882,
+            "completion_tokens": 148,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1030
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DDA06",
+        "role": "数据分析师",
+        "bank_id": "local:f4e03a1ffa0dc67a",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "DEEPEN",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "在刚才的取舍中，你本人具体做了哪项决定？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明当时业务决策或交付预期，也没有给出对齐口径、缩小范围或确认优先级的具体实例。建议补充一个真实或假设项目：业务方最初要什么、你追问了哪些问题、最终把需求收敛成什么指标和看板。",
+        "evidence": [
+          "我们约了业务方开会，团队整理了一张需求表，后来交付了看板。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4157,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3343,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 890,
+            "completion_tokens": 271,
+            "prompt_cache_hit_tokens": 768,
+            "total_tokens": 1161
+          },
+          {
+            "status": 200,
+            "ms": 811,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 228,
+            "completion_tokens": 14,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 242
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DDA06",
+        "role": "数据分析师",
+        "bank_id": "local:f4e03a1ffa0dc67a",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人未展示如何理解业务目标、澄清口径或收敛需求范围，缺乏对沟通实质内容的描述，需确认是否真正参与过需求沟通还是仅参与流程。",
+        "evidence": [
+          "我们约了业务方开会",
+          "团队整理了一张需求表",
+          "后来交付了看板"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4554,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3411,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1245,
+            "completion_tokens": 294,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1539
+          },
+          {
+            "status": 200,
+            "ms": 1140,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 213,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 225
+          }
+        ],
+        "category": "insufficient"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DOPS01",
+        "role": "DevOps/SRE",
+        "bank_id": "local:a2e381d6878b7b61",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "mechanism",
+        "question": "请说明刚才的方案为什么能起作用？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "只停留在概念定义层面，未涉及声明式更新机制、探针与滚动更新的关联、Service 流量分发原理等进阶内容",
+        "evidence": [
+          "Pod 是共同调度的最小单元",
+          "Deployment 管理副本和滚动更新",
+          "Service 提供稳定访问入口"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3679,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2885,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1299,
+            "completion_tokens": 248,
+            "prompt_cache_hit_tokens": 1280,
+            "total_tokens": 1547
+          },
+          {
+            "status": 200,
+            "ms": 792,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 239,
+            "completion_tokens": 8,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 247
+          }
+        ],
+        "category": "sufficient"
+      },
+      "turn-v3": {
+        "id": "DOPS01",
+        "role": "DevOps/SRE",
+        "bank_id": "local:a2e381d6878b7b61",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": false,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "compound_or_invalid",
+        "objective": "mechanism",
+        "question": "刚才的方案为什么能起作用？",
+        "score": 3,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明 Deployment 如何通过声明式副本数与实际状态协调，也未说明 Service 如何通过标签选择器关联 Pod、Ingress 如何基于 Host/Path 匹配后端 Service。",
+        "evidence": [
+          "Pod 是共同调度的最小单元，Deployment 管理副本和滚动更新，Service 提供稳定访问入口，Ingress 将外部 HTTP 请求路由到服务，需要对应控制器实现转发。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3840,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3187,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 944,
+            "completion_tokens": 311,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1255
+          },
+          {
+            "status": 200,
+            "ms": 650,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 256,
+            "completion_tokens": 24,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 280
+          }
+        ],
+        "category": "sufficient"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DOPS02",
+        "role": "DevOps/SRE",
+        "bank_id": "local:18791d8f3625ebf5",
+        "issue": "incomplete",
+        "version": "turn-v3",
+        "expected": "DEEPEN",
+        "suggested": "DEEPEN",
+        "action": "DEEPEN",
+        "match": true,
+        "clarification_on": "DEEPEN",
+        "reason": "gap",
+        "guard": "",
+        "objective": "mechanism",
+        "question": "刚才的方案为什么能起作用？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明桥接网络如何实现容器间通信、端口映射如何工作，也未说明卷的挂载方式及容器重建后数据如何恢复。",
+        "evidence": [
+          "默认桥接网络让容器有自己的网络空间",
+          "卷可以让数据独立于容器生命周期"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3777,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2611,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 907,
+            "completion_tokens": 237,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1144
+          },
+          {
+            "status": 200,
+            "ms": 1163,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 211,
+            "completion_tokens": 6,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 217
+          }
+        ],
+        "category": "partial"
+      },
+      "turn-v2": {
+        "id": "DOPS02",
+        "role": "DevOps/SRE",
+        "bank_id": "local:18791d8f3625ebf5",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "DEEPEN",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "未说明端口映射机制、不同网络模式差异以及卷与绑定挂载的区别",
+        "evidence": [
+          "默认桥接网络让容器有自己的网络空间",
+          "卷可以让数据独立于容器生命周期"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3464,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2751,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1262,
+            "completion_tokens": 215,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1477
+          },
+          {
+            "status": 200,
+            "ms": 704,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 202,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 214
+          }
+        ],
+        "category": "partial"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DOPS03",
+        "role": "DevOps/SRE",
+        "bank_id": "local:adf1550b79311df2",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CHALLENGE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "请说明，你刚才提到“Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply”，这个说法具体指什么？",
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "对 Terraform 的核心工作流（plan 与 apply 的分离）理解完全错误，且未回答 IaC 的定义或任何工具的实际使用经验。",
+        "evidence": [
+          "Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4777,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3471,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1270,
+            "completion_tokens": 287,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1557
+          },
+          {
+            "status": 200,
+            "ms": 1303,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 222,
+            "completion_tokens": 35,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 257
+          }
+        ],
+        "category": "incorrect"
+      },
+      "turn-v3": {
+        "id": "DOPS03",
+        "role": "DevOps/SRE",
+        "bank_id": "local:adf1550b79311df2",
+        "issue": "incorrect",
+        "version": "turn-v3",
+        "expected": "CHALLENGE",
+        "suggested": "CHALLENGE",
+        "action": "CHALLENGE",
+        "match": true,
+        "clarification_on": "CHALLENGE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "boundary",
+        "question": "在什么条件下，刚才的判断可能不成立？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "Terraform 的工作流混淆了 plan 与 apply：plan 仅生成执行计划且默认不会修改线上资源，需要 apply 才会应用变更。本次未说明 IaC 的版本管理、变更预览、状态管理和漂移处理等要点。",
+        "evidence": [
+          "Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2935,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2933,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 915,
+            "completion_tokens": 313,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1228
+          }
+        ],
+        "category": "incorrect"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DOPS04",
+        "role": "DevOps/SRE",
+        "bank_id": "local:89b8ae8fdde16875",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "CLARIFY",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": true,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "clarify",
+        "question": "你刚才说的“具体问题具体分析”，具体指你会先执行哪几条命令或查看哪些指标？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明使用哪些工具、如何区分用户态/内核态或定位到进程/线程/热点函数，也没有给出可核实的排查步骤或验证方法。",
+        "evidence": [
+          "先用工具看一下，具体问题具体分析，最后处理就好了。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4364,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3191,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 910,
+            "completion_tokens": 245,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1155
+          },
+          {
+            "status": 200,
+            "ms": 1170,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 230,
+            "completion_tokens": 22,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 252
+          }
+        ],
+        "category": "vague"
+      },
+      "turn-v2": {
+        "id": "DOPS04",
+        "role": "DevOps/SRE",
+        "bank_id": "local:89b8ae8fdde16875",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "CLARIFY",
+        "suggested": "EASIER",
+        "action": "EASIER",
+        "match": false,
+        "clarification_on": "EASIER",
+        "reason": "easier",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人对 Linux 系统排查没有展现出任何具体思路和工具使用经验，需要先确认其是否了解基本排查路径和常用命令。",
+        "evidence": [
+          "先用工具看一下",
+          "具体问题具体分析",
+          "最后处理就好了"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2968,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2965,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1265,
+            "completion_tokens": 264,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1529
+          }
+        ],
+        "category": "vague"
+      }
+    },
+    {
+      "turn-v2": {
+        "id": "DOPS05",
+        "role": "DevOps/SRE",
+        "bank_id": "local:a98959a3e4139db6",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "ADVANCE",
+        "suggested": "EASIER",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "候选人未展示任何服务网格相关知识，需确认其对微服务通信与治理的基础理解。",
+        "evidence": [
+          "服务网格我没接触过，先跳过吧。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2889,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2886,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1255,
+            "completion_tokens": 221,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1476
+          }
+        ],
+        "category": "skip"
+      },
+      "turn-v3": {
+        "id": "DOPS05",
+        "role": "DevOps/SRE",
+        "bank_id": "local:a98959a3e4139db6",
+        "issue": "skip",
+        "version": "turn-v3",
+        "expected": "ADVANCE",
+        "suggested": "ADVANCE",
+        "action": "ADVANCE",
+        "match": true,
+        "clarification_on": "ADVANCE",
+        "reason": "explicit_skip",
+        "guard": "",
+        "objective": "",
+        "question": null,
+        "score": 1,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明服务网格的控制面与数据面职责，也未讨论流量治理、观测收益或额外延迟。",
+        "evidence": [
+          "服务网格我没接触过，先跳过吧。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 2453,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2451,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 900,
+            "completion_tokens": 188,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1088
+          }
+        ],
+        "category": "skip"
+      }
+    },
+    {
+      "turn-v3": {
+        "id": "DOPS06",
+        "role": "DevOps/SRE",
+        "bank_id": "local:af0505b144f8c1d7",
+        "issue": "insufficient",
+        "version": "turn-v3",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "VERIFY_EXPERIENCE",
+        "action": "VERIFY_EXPERIENCE",
+        "match": true,
+        "clarification_on": "VERIFY_EXPERIENCE",
+        "reason": "gap",
+        "guard": "",
+        "objective": "ownership",
+        "question": "在刚才扩缩容和闲置资源清理的取舍中，你本人具体做了哪项决定？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "本次未说明容量估算的依据、扩缩容触发条件、闲置资源识别规则、成本节省的具体数值或验证方式。需要补充一个可核实的案例细节。",
+        "evidence": [
+          "我们团队做了扩缩容和闲置资源清理，账单降了不少。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 4279,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 3189,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 908,
+            "completion_tokens": 293,
+            "prompt_cache_hit_tokens": 896,
+            "total_tokens": 1201
+          },
+          {
+            "status": 200,
+            "ms": 1088,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 226,
+            "completion_tokens": 21,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 247
+          }
+        ],
+        "category": "insufficient"
+      },
+      "turn-v2": {
+        "id": "DOPS06",
+        "role": "DevOps/SRE",
+        "bank_id": "local:af0505b144f8c1d7",
+        "issue": null,
+        "version": "turn-v2",
+        "expected": "VERIFY_EXPERIENCE",
+        "suggested": "CLARIFY",
+        "action": "CLARIFY",
+        "match": false,
+        "clarification_on": "CLARIFY",
+        "reason": "gap",
+        "guard": "",
+        "objective": "measurement",
+        "question": "请说明你用哪项实测指标验证了这次变化？",
+        "score": 2,
+        "estimate": false,
+        "fallback_reason": "",
+        "gap": "无法说明容量规划的具体依据与成本优化的量化方法",
+        "evidence": [
+          "我们团队做了扩缩容和闲置资源清理，账单降了不少。"
+        ],
+        "verified": true,
+        "target_cited": true,
+        "ms": 3480,
+        "calls": [
+          {
+            "status": 200,
+            "ms": 2493,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 1263,
+            "completion_tokens": 200,
+            "prompt_cache_hit_tokens": 1152,
+            "total_tokens": 1463
+          },
+          {
+            "status": 200,
+            "ms": 985,
+            "model": "deepseek-v4-pro",
+            "prompt_tokens": 194,
+            "completion_tokens": 12,
+            "prompt_cache_hit_tokens": 0,
+            "total_tokens": 206
+          }
+        ],
+        "category": "insufficient"
+      }
+    }
+  ],
+  "summary": {
+    "turn-v2": {
+      "cases": 36,
+      "formal": 30,
+      "estimates": 6,
+      "matched": 11,
+      "matched_formal": 6,
+      "verified_formal": 30,
+      "target_cited": 30,
+      "calls": 60,
+      "http_200": 60,
+      "usage_known": 60,
+      "usage": {
+        "prompt_tokens": 50314,
+        "completion_tokens": 9211,
+        "prompt_cache_hit_tokens": 42112,
+        "total_tokens": 59525
+      },
+      "p50_ms": 3774,
+      "p95_ms": 4846,
+      "by_role": {
+        "DevOps/SRE": [
+          1,
+          6
+        ],
+        "产品经理": [
+          2,
+          6
+        ],
+        "前端工程师": [
+          2,
+          6
+        ],
+        "后端工程师": [
+          2,
+          6
+        ],
+        "数据分析师": [
+          3,
+          6
+        ],
+        "算法工程师": [
+          1,
+          6
+        ]
+      },
+      "by_category": {
+        "incorrect": [
+          1,
+          6
+        ],
+        "insufficient": [
+          0,
+          6
+        ],
+        "partial": [
+          0,
+          6
+        ],
+        "skip": [
+          6,
+          6
+        ],
+        "sufficient": [
+          0,
+          6
+        ],
+        "vague": [
+          4,
+          6
+        ]
+      },
+      "verified_excerpts": 52,
+      "guards": {
+        "unverified_claim": 1,
+        "compound_or_invalid": 3
+      },
+      "probes": 24
+    },
+    "turn-v3": {
+      "cases": 36,
+      "formal": 36,
+      "estimates": 0,
+      "matched": 31,
+      "matched_formal": 31,
+      "verified_formal": 36,
+      "target_cited": 36,
+      "calls": 58,
+      "http_200": 58,
+      "usage_known": 58,
+      "usage": {
+        "prompt_tokens": 37413,
+        "completion_tokens": 9449,
+        "prompt_cache_hit_tokens": 30336,
+        "total_tokens": 46862
+      },
+      "p50_ms": 3678,
+      "p95_ms": 4637,
+      "by_role": {
+        "DevOps/SRE": [
+          5,
+          6
+        ],
+        "产品经理": [
+          6,
+          6
+        ],
+        "前端工程师": [
+          5,
+          6
+        ],
+        "后端工程师": [
+          5,
+          6
+        ],
+        "数据分析师": [
+          6,
+          6
+        ],
+        "算法工程师": [
+          4,
+          6
+        ]
+      },
+      "by_category": {
+        "incorrect": [
+          5,
+          6
+        ],
+        "insufficient": [
+          6,
+          6
+        ],
+        "partial": [
+          6,
+          6
+        ],
+        "skip": [
+          6,
+          6
+        ],
+        "sufficient": [
+          3,
+          6
+        ],
+        "vague": [
+          5,
+          6
+        ]
+      },
+      "verified_excerpts": 47,
+      "guards": {
+        "compound_or_invalid": 2
+      },
+      "probes": 27
+    }
+  }
+}

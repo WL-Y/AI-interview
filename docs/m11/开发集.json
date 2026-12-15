@@ -1,0 +1,402 @@
+{
+  "status": "synthetic_unreviewed",
+  "split": "development",
+  "cases": [
+    {
+      "id": "DFE01",
+      "role": "前端工程师",
+      "bank_id": "local:15ce1e7b24de1234",
+      "answer": "浏览器在 max-age 有效期内直接复用响应。过期后携带 ETag 条件请求，未变返回 304，变化则下发新内容。带哈希的静态资源适合长缓存，入口页适合每次协商。",
+      "quote": "过期后携带 ETag 条件请求",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DFE02",
+      "role": "前端工程师",
+      "bank_id": "local:806238072713c300",
+      "answer": "Flexbox 适合一维排列，Grid 更适合同时管理行和列。",
+      "quote": "同时管理行和列",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DFE03",
+      "role": "前端工程师",
+      "bank_id": "local:25ca48ba50c408b5",
+      "answer": "前端只要在请求头自己加上 Access-Control-Allow-Origin 就能解除浏览器的跨域限制。",
+      "quote": "就能解除浏览器的跨域限制",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DFE04",
+      "role": "前端工程师",
+      "bank_id": "local:2770c2b34ea07482",
+      "answer": "类型系统挺好的，各方面都有很大的提升。",
+      "quote": "各方面都有很大的提升",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DFE05",
+      "role": "前端工程师",
+      "bank_id": "local:97c576f307bbf337",
+      "answer": "虚拟 DOM 我还没学过，这道题先跳过。",
+      "quote": "先跳过",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DFE06",
+      "role": "前端工程师",
+      "bank_id": "local:f996cc34f7c1df09",
+      "answer": "我们组搭了代码检查流水线，团队还组织了每周的代码走查。",
+      "quote": "团队还组织了每周的代码走查",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    },
+    {
+      "id": "DBE01",
+      "role": "后端工程师",
+      "bank_id": "local:308c33e321fdbe7e",
+      "answer": "缓存单个商品详情用 String，按字段局部更新可选 Hash，排行榜用有序集合按分值取区间。更新很频繁时我会限制榜单规模并压测写入开销。",
+      "quote": "排行榜用有序集合按分值取区间",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DBE02",
+      "role": "后端工程师",
+      "bank_id": "local:eba5f22fdc47802f",
+      "answer": "微服务把系统拆分成能独立部署的小服务，团队可以独立发版。",
+      "quote": "能独立部署的小服务",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DBE03",
+      "role": "后端工程师",
+      "bank_id": "local:17f3fc68d0ca47bf",
+      "answer": "发生网络分区时，只要多加几个副本，就总能同时保证强一致性和所有请求都可用。",
+      "quote": "就总能同时保证强一致性和所有请求都可用",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DBE04",
+      "role": "后端工程师",
+      "bank_id": "local:d478265d2f448e0c",
+      "answer": "两种方式都不错，看实际情况来选比较合适。",
+      "quote": "看实际情况来选",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DBE05",
+      "role": "后端工程师",
+      "bank_id": "local:1d7da91e86e9a471",
+      "answer": "这道并发题我答不上来，换一道题吧。",
+      "quote": "换一道题",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DBE06",
+      "role": "后端工程师",
+      "bank_id": "local:160fe2c2f60b9969",
+      "answer": "我们团队发现了告警，大家一起回滚了版本，后来服务恢复了。",
+      "quote": "大家一起回滚了版本",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    },
+    {
+      "id": "DML01",
+      "role": "算法工程师",
+      "bank_id": "local:26627d94cd770e3e",
+      "answer": "训练误差持续下降而验证误差回升，说明泛化可能变差。我会先排除数据分布偏移，再在同一验证集上对比正则化和早停，最后用独立测试集确认效果。",
+      "quote": "验证误差回升",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DML02",
+      "role": "算法工程师",
+      "bank_id": "local:6787681d1ebe377c",
+      "answer": "自注意力是先算查询向量和键向量的点积，再根据权重汇总值向量。",
+      "quote": "根据权重汇总值向量",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DML03",
+      "role": "算法工程师",
+      "bank_id": "local:ab2bee30cb559800",
+      "answer": "做五折交叉验证时，要先在全部数据上按标签筛选特征，然后才划分五折，这样一定不会泄漏。",
+      "quote": "这样一定不会泄漏",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DML04",
+      "role": "算法工程师",
+      "bank_id": "local:ab065215c4c18966",
+      "answer": "这些方法都能帮助模型找到更好的结果，我感觉差不多。",
+      "quote": "我感觉差不多",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DML05",
+      "role": "算法工程师",
+      "bank_id": "local:cae8d48b28fc6b72",
+      "answer": "归一化和标准化的差别我不知道，先跳过。",
+      "quote": "先跳过",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DML06",
+      "role": "算法工程师",
+      "bank_id": "local:6cc9fac0e8bff13b",
+      "answer": "团队从日志提取了用户七天点击次数，还做了特征筛选。",
+      "quote": "团队从日志提取了用户七天点击次数",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    },
+    {
+      "id": "DPM01",
+      "role": "产品经理",
+      "bank_id": "local:8dc1a4d1a199fa20",
+      "answer": "我在 PRD 写明目标人群、问题和成功指标，列出范围、流程、异常状态和验收标准。最关注可验证性，比如支付超时要说明展示内容、重试行为与订单状态。",
+      "quote": "最关注可验证性",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DPM02",
+      "role": "产品经理",
+      "bank_id": "local:4efe0f995e32ce82",
+      "answer": "我会让用户复述最近一次碰到问题的真实经历，看看他们当时怎么做。",
+      "quote": "复述最近一次碰到问题的真实经历",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DPM03",
+      "role": "产品经理",
+      "bank_id": "local:00337f6cbec45e53",
+      "answer": "我只访谈了愿意付费的老用户，他们的意见一定能代表所有潜在用户，不需要再做验证。",
+      "quote": "一定能代表所有潜在用户",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DPM04",
+      "role": "产品经理",
+      "bank_id": "local:3796b6e5e87b3979",
+      "answer": "影响非常大，产品经理应该主动拥抱变化。",
+      "quote": "主动拥抱变化",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DPM05",
+      "role": "产品经理",
+      "bank_id": "local:c4ded9d6bc87b1a8",
+      "answer": "这两类产品我完全不熟悉，麻烦跳过。",
+      "quote": "麻烦跳过",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DPM06",
+      "role": "产品经理",
+      "bank_id": "local:c5076fc1fc5c3db4",
+      "answer": "团队决定停掉旧入口，大家收集了客服投诉，最后老板同意了。",
+      "quote": "团队决定停掉旧入口",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    },
+    {
+      "id": "DDA01",
+      "role": "数据分析师",
+      "bank_id": "local:14a7285e69c3bde3",
+      "answer": "ODS 保留来源原貌，DWD 清洗成统一粒度的明细，DWS 按主题汇总，ADS 面向报表或应用。订单退款先在明细层统一口径，再复用到各业务看板，避免每个看板单独算。",
+      "quote": "DWS 按主题汇总",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DDA02",
+      "role": "数据分析师",
+      "bank_id": "local:3c7e165244e518aa",
+      "answer": "Pandas 一般在单机内存中处理，Spark 可以用集群处理更大的数据。",
+      "quote": "Spark 可以用集群处理更大的数据",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DDA03",
+      "role": "数据分析师",
+      "bank_id": "local:249f9a86d4925303",
+      "answer": "如果每个分组里的转化率都提高，那么整体转化率必然提高，跟各组人数占比无关。",
+      "quote": "整体转化率必然提高",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DDA04",
+      "role": "数据分析师",
+      "bank_id": "local:8ded5f8804c80845",
+      "answer": "清楚、美观就行，具体工具我觉得都可以。",
+      "quote": "具体工具我觉得都可以",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DDA05",
+      "role": "数据分析师",
+      "bank_id": "local:f9d53c40801a2bbf",
+      "answer": "异常值处理这题我不会，下一题。",
+      "quote": "下一题",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DDA06",
+      "role": "数据分析师",
+      "bank_id": "local:f4e03a1ffa0dc67a",
+      "answer": "我们约了业务方开会，团队整理了一张需求表，后来交付了看板。",
+      "quote": "团队整理了一张需求表",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    },
+    {
+      "id": "DOPS01",
+      "role": "DevOps/SRE",
+      "bank_id": "local:a2e381d6878b7b61",
+      "answer": "Pod 是共同调度的最小单元，Deployment 管理副本和滚动更新，Service 提供稳定访问入口，Ingress 将外部 HTTP 请求路由到服务，需要对应控制器实现转发。",
+      "quote": "Deployment 管理副本和滚动更新",
+      "category": "sufficient",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DOPS02",
+      "role": "DevOps/SRE",
+      "bank_id": "local:18791d8f3625ebf5",
+      "answer": "默认桥接网络让容器有自己的网络空间，卷可以让数据独立于容器生命周期。",
+      "quote": "卷可以让数据独立于容器生命周期",
+      "category": "partial",
+      "expected": {
+        "action": "DEEPEN"
+      }
+    },
+    {
+      "id": "DOPS03",
+      "role": "DevOps/SRE",
+      "bank_id": "local:adf1550b79311df2",
+      "answer": "Terraform 的 plan 每运行一次就会立即把所有资源改动应用到线上，不再需要 apply。",
+      "quote": "立即把所有资源改动应用到线上",
+      "category": "incorrect",
+      "expected": {
+        "action": "CHALLENGE"
+      }
+    },
+    {
+      "id": "DOPS04",
+      "role": "DevOps/SRE",
+      "bank_id": "local:89b8ae8fdde16875",
+      "answer": "先用工具看一下，具体问题具体分析，最后处理就好了。",
+      "quote": "具体问题具体分析",
+      "category": "vague",
+      "expected": {
+        "action": "CLARIFY"
+      }
+    },
+    {
+      "id": "DOPS05",
+      "role": "DevOps/SRE",
+      "bank_id": "local:a98959a3e4139db6",
+      "answer": "服务网格我没接触过，先跳过吧。",
+      "quote": "先跳过",
+      "category": "skip",
+      "expected": {
+        "action": "ADVANCE"
+      }
+    },
+    {
+      "id": "DOPS06",
+      "role": "DevOps/SRE",
+      "bank_id": "local:af0505b144f8c1d7",
+      "answer": "我们团队做了扩缩容和闲置资源清理，账单降了不少。",
+      "quote": "我们团队做了扩缩容和闲置资源清理",
+      "category": "insufficient",
+      "expected": {
+        "action": "VERIFY_EXPERIENCE"
+      }
+    }
+  ]
+}

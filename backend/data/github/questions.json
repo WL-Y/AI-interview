@@ -1,0 +1,1357 @@
+{
+  "sources": {
+    "web": "https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/df6ff7e66a42a3e645f3511e643f42e6288b634b/src/translations/chinese/README.md",
+    "java": "https://github.com/Snailclimb/JavaGuide/blob/2396368b87f709950cac95fe9eea75afa9230515/docs/java/basis/java-basic-questions-01.md",
+    "mysql": "https://github.com/Snailclimb/JavaGuide/blob/2396368b87f709950cac95fe9eea75afa9230515/docs/database/mysql/mysql-questions-01.md",
+    "redis": "https://github.com/Snailclimb/JavaGuide/blob/2396368b87f709950cac95fe9eea75afa9230515/docs/database/redis/redis-questions-01.md",
+    "rag": "https://github.com/guocong-bincai/ai-interview-guide/blob/6812acd82fd4a3644f2a1aeacff2f7a5a8da53d1/docs/03-rag-system/README.md",
+    "transformer": "https://github.com/guocong-bincai/ai-interview-guide/blob/6812acd82fd4a3644f2a1aeacff2f7a5a8da53d1/docs/04-transformer-architecture/README.md",
+    "evaluation": "https://github.com/guocong-bincai/ai-interview-guide/blob/6812acd82fd4a3644f2a1aeacff2f7a5a8da53d1/docs/09-ai-safety-evaluation/README.md"
+  },
+  "questions": [
+    {
+      "id": "web:36",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 2,
+      "text": "你最近遇到过什么技术挑战？你是如何解决的？"
+    },
+    {
+      "id": "web:40",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 2,
+      "text": "你能描述当你制作一个网页的工作流程吗？"
+    },
+    {
+      "id": "web:43",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 2,
+      "text": "你如何对网站的文件和资源进行优化？"
+    },
+    {
+      "id": "web:166",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 2,
+      "text": "你会用什么工具测试你的代码功能？"
+    },
+    {
+      "id": "web:37",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 3,
+      "text": "在制作一个网页应用或网站的过程中，你是如何考虑其 UI、安全性、高性能、SEO、可维护性以及技术因素的？"
+    },
+    {
+      "id": "web:62",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 3,
+      "text": "如果网页内容需要支持多语言，你会怎么做？"
+    },
+    {
+      "id": "web:89",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 3,
+      "text": "如何优化网页的打印样式？"
+    },
+    {
+      "id": "web:152",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 3,
+      "text": "你使用哪些工具和技术来调试 JavaScript 代码？"
+    },
+    {
+      "id": "web:172",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 3,
+      "text": "你会用什么工具来查找代码中的性能问题？"
+    },
+    {
+      "id": "web:52",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 4,
+      "text": "请解释什么是 ARIA 和屏幕阅读器 (screenreaders)，以及如何使网站实现无障碍访问 (accessible)。"
+    },
+    {
+      "id": "web:85",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 4,
+      "text": "有哪些的隐藏内容的方法 (如果同时还要保证屏幕阅读器可用呢)？"
+    },
+    {
+      "id": "web:173",
+      "role": "前端工程师",
+      "skill": "project_experience",
+      "difficulty": 4,
+      "text": "你会用什么方式来增强网站的页面滚动效能？"
+    },
+    {
+      "id": "web:58",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "doctype(文档类型) 的作用是什么？"
+    },
+    {
+      "id": "web:64",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "使用 data- 属性的好处是什么？"
+    },
+    {
+      "id": "web:74",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "CSS 中类 (classes) 和 ID 的区别。"
+    },
+    {
+      "id": "web:95",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请描述伪元素 (pseudo-elements) 及其用途。"
+    },
+    {
+      "id": "web:99",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请解释 inline 和 inline-block 的区别？"
+    },
+    {
+      "id": "web:110",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请解释事件代理 (event delegation)。"
+    },
+    {
+      "id": "web:119",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请举出一个匿名函数的典型用例？"
+    },
+    {
+      "id": "web:133",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请描述事件冒泡机制 (event bubbling)。"
+    },
+    {
+      "id": "web:137",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "== 和 === 有什么不同？"
+    },
+    {
+      "id": "web:158",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "请解释同步 (synchronous) 和异步 (asynchronous) 函数的区别。"
+    },
+    {
+      "id": "web:168",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 2,
+      "text": "代码风格 linting 工具的作用是什么？"
+    },
+    {
+      "id": "web:42",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "你能描述渐进增强 (progressive enhancement) 和优雅降级 (graceful degradation) 之间的不同吗?"
+    },
+    {
+      "id": "web:51",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "什么是 FOUC (无样式内容闪烁)？你如何来避免 FOUC？"
+    },
+    {
+      "id": "web:53",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释 CSS 动画和 JavaScript 动画的优缺点。"
+    },
+    {
+      "id": "web:66",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请描述 cookies、sessionStorage 和 localStorage 的区别。"
+    },
+    {
+      "id": "web:67",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释 <script>、<script async> 和 <script defer> 的区别。"
+    },
+    {
+      "id": "web:69",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "什么是渐进式渲染 (progressive rendering)？"
+    },
+    {
+      "id": "web:75",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请问 \"resetting\" 和 \"normalizing\" CSS 之间的区别？你会如何选择，为什么？"
+    },
+    {
+      "id": "web:77",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "描述z-index和叠加上下文是如何形成的。"
+    },
+    {
+      "id": "web:91",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "使用 CSS 预处理器的优缺点有哪些？"
+    },
+    {
+      "id": "web:96",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释你对盒模型的理解，以及如何在 CSS 中告诉浏览器使用不同的盒模型来渲染你的布局。"
+    },
+    {
+      "id": "web:104",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "为什么响应式设计 (responsive design) 和自适应设计 (adaptive design) 不同？"
+    },
+    {
+      "id": "web:111",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释 JavaScript 中 this 是如何工作的。"
+    },
+    {
+      "id": "web:116",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "描述以下变量的区别：null，undefined 或 undeclared？"
+    },
+    {
+      "id": "web:123",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": ".call 和 .apply 的区别是什么？"
+    },
+    {
+      "id": "web:124",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释 Function.prototype.bind？"
+    },
+    {
+      "id": "web:132",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释变量声明提升 (hoisting)。"
+    },
+    {
+      "id": "web:154",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "请解释可变 (mutable) 和不变 (immutable) 对象的区别。"
+    },
+    {
+      "id": "web:167",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 3,
+      "text": "单元测试与功能/集成测试的区别是什么？"
+    },
+    {
+      "id": "web:78",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请描述 BFC(Block Formatting Context) 及其如何工作。"
+    },
+    {
+      "id": "web:94",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请解释浏览器是如何判断元素是否匹配某个 CSS 选择器？"
+    },
+    {
+      "id": "web:112",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请解释原型继承 (prototypal inheritance) 的原理。"
+    },
+    {
+      "id": "web:126",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请指出浏览器特性检测，特性推断和浏览器 UA 字符串嗅探的区别？"
+    },
+    {
+      "id": "web:136",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请指出 document load 和 document DOMContentLoaded 两个事件的区别。"
+    },
+    {
+      "id": "web:148",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "请解释什么是单页应用 (single page app), 以及如何使其对搜索引擎友好 (SEO-friendly)。"
+    },
+    {
+      "id": "web:150",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "使用 Promises 而非回调 (callbacks) 优缺点是什么？"
+    },
+    {
+      "id": "web:159",
+      "role": "前端工程师",
+      "skill": "javascript",
+      "difficulty": 4,
+      "text": "什么是事件循环 (event loop)？"
+    },
+    {
+      "id": "web:189",
+      "role": "前端工程师",
+      "skill": "networking",
+      "difficulty": 2,
+      "text": "请解释 HTTP status 301 与 302 的区别？"
+    },
+    {
+      "id": "web:54",
+      "role": "前端工程师",
+      "skill": "networking",
+      "difficulty": 3,
+      "text": "什么是跨域资源共享 (CORS)？它用于解决什么问题？"
+    },
+    {
+      "id": "web:138",
+      "role": "前端工程师",
+      "skill": "networking",
+      "difficulty": 3,
+      "text": "请解释 JavaScript 的同源策略 (same-origin policy)。"
+    },
+    {
+      "id": "web:180",
+      "role": "前端工程师",
+      "skill": "networking",
+      "difficulty": 4,
+      "text": "Long-Polling、Websockets 和 Server-Sent Event 之间有什么区别？"
+    },
+    {
+      "id": "java:15",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "Java 语言有哪些特点？"
+    },
+    {
+      "id": "java:220",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "Java 和 C++ 的区别？"
+    },
+    {
+      "id": "java:473",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "在 Java 中，continue、break 和 return 的区别是什么？"
+    },
+    {
+      "id": "java:567",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "Java 中的几种基本数据类型了解么？"
+    },
+    {
+      "id": "java:635",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "在 Java 中，基本类型和包装类型的区别？"
+    },
+    {
+      "id": "java:920",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "在 Java 中，成员变量与局部变量的区别？"
+    },
+    {
+      "id": "java:986",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 2,
+      "text": "在 Java 中，静态变量有什么作用？"
+    },
+    {
+      "id": "java:86",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，什么是字节码？采用字节码的好处是什么？"
+    },
+    {
+      "id": "java:113",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "为什么说 Java 语言“编译与解释并存”？"
+    },
+    {
+      "id": "java:663",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，包装类型的缓存机制了解么？"
+    },
+    {
+      "id": "java:754",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，自动装箱与拆箱了解吗？原理是什么？"
+    },
+    {
+      "id": "java:902",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，超过 long 整型的数据应该如何表示？"
+    },
+    {
+      "id": "java:1090",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，静态方法为什么不能调用非静态成员？"
+    },
+    {
+      "id": "java:1112",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，静态方法和实例方法有何不同？"
+    },
+    {
+      "id": "java:1145",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，重载和重写有什么区别？"
+    },
+    {
+      "id": "java:1227",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 3,
+      "text": "在 Java 中，什么是可变长参数？"
+    },
+    {
+      "id": "java:134",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 4,
+      "text": "在 Java 中，AOT 有什么优点？为什么不全部使用 AOT 呢？"
+    },
+    {
+      "id": "java:849",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 4,
+      "text": "在 Java 中，为什么浮点数运算的时候会有精度丢失的风险？"
+    },
+    {
+      "id": "java:880",
+      "role": "后端工程师",
+      "skill": "java",
+      "difficulty": 4,
+      "text": "在 Java 中，如何解决浮点数运算的精度丢失问题？"
+    },
+    {
+      "id": "mysql:16",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，什么是关系型数据库？"
+    },
+    {
+      "id": "mysql:103",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，CHAR 和 VARCHAR 的区别是什么？"
+    },
+    {
+      "id": "mysql:113",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，VARCHAR(100)和 VARCHAR(10)的区别是什么？"
+    },
+    {
+      "id": "mysql:121",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，DECIMAL 和 FLOAT/DOUBLE 的区别是什么？"
+    },
+    {
+      "id": "mysql:176",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，NULL 和 '' 的区别是什么？"
+    },
+    {
+      "id": "mysql:200",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，手机号存储用 INT 还是 VARCHAR？"
+    },
+    {
+      "id": "mysql:252",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "MySQL 支持哪些存储引擎？默认使用哪个？"
+    },
+    {
+      "id": "mysql:406",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，索引是什么？"
+    },
+    {
+      "id": "mysql:628",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "在 MySQL 中，什么是数据库事务？"
+    },
+    {
+      "id": "mysql:756",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "MySQL 的默认隔离级别是什么?"
+    },
+    {
+      "id": "mysql:161",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，DATETIME 和 TIMESTAMP 的区别是什么？如何选择？"
+    },
+    {
+      "id": "mysql:310",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，MyISAM 和 InnoDB 有什么区别？"
+    },
+    {
+      "id": "mysql:434",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，索引为什么快？"
+    },
+    {
+      "id": "mysql:445",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "MySQL 索引底层数据结构是什么？"
+    },
+    {
+      "id": "mysql:476",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，什么是覆盖索引？"
+    },
+    {
+      "id": "mysql:543",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，哪些字段适合创建索引？"
+    },
+    {
+      "id": "mysql:551",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，索引失效的原因有哪些？"
+    },
+    {
+      "id": "mysql:675",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，并发事务带来了哪些问题?"
+    },
+    {
+      "id": "mysql:711",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，不可重复读和幻读有什么区别？"
+    },
+    {
+      "id": "mysql:720",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，并发事务的控制方式有哪些？"
+    },
+    {
+      "id": "mysql:740",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，SQL 标准定义了哪些事务隔离级别?"
+    },
+    {
+      "id": "mysql:784",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，表级锁和行级锁了解吗？有什么区别？"
+    },
+    {
+      "id": "mysql:811",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，共享锁和排他锁呢？"
+    },
+    {
+      "id": "mysql:966",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，有哪些常见的 SQL 优化手段？"
+    },
+    {
+      "id": "mysql:974",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 MySQL 中，如何分析 SQL 的性能？"
+    },
+    {
+      "id": "mysql:449",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，为什么 InnoDB 没有使用哈希作为索引的数据结构？"
+    },
+    {
+      "id": "mysql:466",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，为什么 InnoDB 没有使用 B 树作为索引的数据结构？"
+    },
+    {
+      "id": "mysql:539",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，SELECT * 会导致索引失效吗？"
+    },
+    {
+      "id": "mysql:774",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "MySQL 的隔离级别是基于锁实现的吗？"
+    },
+    {
+      "id": "mysql:795",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，行级锁的使用有什么注意事项？"
+    },
+    {
+      "id": "mysql:801",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，InnoDB 有哪几类行锁？"
+    },
+    {
+      "id": "mysql:836",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，意向锁有什么作用？"
+    },
+    {
+      "id": "mysql:865",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，当前读和快照读有什么区别？"
+    },
+    {
+      "id": "mysql:1015",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，读写分离和分库分表了解吗？"
+    },
+    {
+      "id": "mysql:1019",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，深度分页如何优化？"
+    },
+    {
+      "id": "mysql:1023",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 MySQL 中，数据冷热分离如何做？"
+    },
+    {
+      "id": "redis:15",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "什么是 Redis？"
+    },
+    {
+      "id": "redis:31",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "Redis 为什么这么快？"
+    },
+    {
+      "id": "redis:95",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "为什么要用 Redis？"
+    },
+    {
+      "id": "redis:150",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "Redis 除了做缓存，还能做什么？"
+    },
+    {
+      "id": "redis:201",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "Redis 常用的数据类型有哪些？"
+    },
+    {
+      "id": "redis:591",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 2,
+      "text": "Redis 给缓存数据设置过期时间有什么用？"
+    },
+    {
+      "id": "redis:113",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "为什么用 Redis 而不用本地缓存呢？"
+    },
+    {
+      "id": "redis:125",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 Redis 中，常见的缓存读写策略有哪些？"
+    },
+    {
+      "id": "redis:164",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "Redis 可以做消息队列么？怎么实现？"
+    },
+    {
+      "id": "redis:173",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "如何基于 Redis 实现延时任务？"
+    },
+    {
+      "id": "redis:314",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 Redis 中，购物车信息用 String 还是 Hash 存储更好呢?"
+    },
+    {
+      "id": "redis:333",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "使用 Redis 实现一个排行榜怎么做？"
+    },
+    {
+      "id": "redis:373",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 Redis 中，使用 Bitmap 统计活跃用户怎么做？"
+    },
+    {
+      "id": "redis:412",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 Redis 中，HyperLogLog 适合什么场景？"
+    },
+    {
+      "id": "redis:433",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "在 Redis 中，使用 HyperLogLog 统计页面 UV 怎么做？"
+    },
+    {
+      "id": "redis:474",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "Redis 单线程模型了解吗？"
+    },
+    {
+      "id": "redis:616",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "Redis 是如何判断数据是否过期的呢？"
+    },
+    {
+      "id": "redis:636",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 3,
+      "text": "Redis 过期 key 删除策略了解么？"
+    },
+    {
+      "id": "redis:160",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "如何基于 Redis 实现分布式锁？"
+    },
+    {
+      "id": "redis:345",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "Redis 的有序集合底层为什么要用跳表，而不用平衡树、红黑树或者 B+ 树？"
+    },
+    {
+      "id": "redis:526",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "Redis6.0 之后为何引入了多线程？"
+    },
+    {
+      "id": "redis:711",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "在 Redis 中，大量 key 集中过期怎么办？"
+    },
+    {
+      "id": "redis:723",
+      "role": "后端工程师",
+      "skill": "database",
+      "difficulty": 4,
+      "text": "Redis 内存淘汰策略了解么？"
+    },
+    {
+      "id": "rag:17",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 2,
+      "text": "什么是 RAG？为什么需要 RAG？"
+    },
+    {
+      "id": "rag:43",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 2,
+      "text": "RAG 的完整流程是什么？"
+    },
+    {
+      "id": "rag:89",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 2,
+      "text": "为什么 RAG 要用向量数据库？其他数据库不行吗？"
+    },
+    {
+      "id": "rag:123",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 2,
+      "text": "在 RAG 中，Embedding 是什么？1536 维什么意思？"
+    },
+    {
+      "id": "rag:204",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，如何选择 Chunk 大小？有什么影响？"
+    },
+    {
+      "id": "rag:235",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，如何解决检索结果不相关（Recall 质量差）？"
+    },
+    {
+      "id": "rag:296",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "RAG 系统的语义缓存（Semantic Cache）如何实现？有哪些关键问题？"
+    },
+    {
+      "id": "rag:431",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，什么是Query改写?如何提升检索效果?"
+    },
+    {
+      "id": "rag:554",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，什么是上下文压缩?如何减少无效Token?"
+    },
+    {
+      "id": "rag:669",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，如何选择 Embedding 模型？有哪些关键维度？"
+    },
+    {
+      "id": "rag:1345",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "RAG 效果不好如何排查和提升？"
+    },
+    {
+      "id": "rag:1868",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "在 RAG 中，Parent-Document Retrieval 和 Sentence Window Retrieval 是什么？"
+    },
+    {
+      "id": "rag:1967",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "如何做 RAG 知识库的动态知识更新？有哪些策略？"
+    },
+    {
+      "id": "rag:2396",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 3,
+      "text": "RAG 和微调怎么选？什么场景下该用哪个？"
+    },
+    {
+      "id": "rag:909",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "GraphRAG 是什么？与普通向量 RAG 的核心区别？何时选择？"
+    },
+    {
+      "id": "rag:1124",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "Agentic RAG 是什么？与普通 RAG 的区别？如何实现多跳推理？"
+    },
+    {
+      "id": "rag:1575",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "如何建立 RAG 系统的生产级可观测性体系？有哪些关键监控指标和告警策略？"
+    },
+    {
+      "id": "rag:1711",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "什么是多模态 RAG？如何实现图文混合检索？"
+    },
+    {
+      "id": "rag:2528",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "在 RAG 中，Rerank 模型怎么选？Cross-Encoder 和 ColBERT 的差异是什么？"
+    },
+    {
+      "id": "rag:2701",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "RAG 多路召回（Multi-Path Retrieval）如何实现？RRF 融合的原理是什么？"
+    },
+    {
+      "id": "rag:2861",
+      "role": "算法工程师",
+      "skill": "rag",
+      "difficulty": 4,
+      "text": "企业级 RAG 的多租户隔离和数据权限怎么设计？"
+    },
+    {
+      "id": "transformer:20",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "什么是Transformer？为什么要引入Transformer？"
+    },
+    {
+      "id": "transformer:97",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "Transformer的Encoder和Decoder有什么区别？"
+    },
+    {
+      "id": "transformer:321",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "在 Transformer 中，Multi-Head Attention（多头注意力）是什么？为什么要用多头？"
+    },
+    {
+      "id": "transformer:459",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "在 Transformer 中，位置编码（Positional Encoding）是什么？为什么需要它？"
+    },
+    {
+      "id": "transformer:596",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "在 Transformer 中，BERT 和 GPT 有什么区别？"
+    },
+    {
+      "id": "transformer:2104",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 2,
+      "text": "在 Transformer 中，Tokenization 方法有哪些？BPE、WordPiece、SentencePiece 有什么区别？"
+    },
+    {
+      "id": "transformer:198",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，Self-Attention（自注意力）是如何计算的？"
+    },
+    {
+      "id": "transformer:762",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "Transformer 训练时有哪些优化技巧？"
+    },
+    {
+      "id": "transformer:985",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，Q K V矩阵的详细计算过程是什么?"
+    },
+    {
+      "id": "transformer:1131",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，位置编码的详细原理是什么?为什么用sin/cos?"
+    },
+    {
+      "id": "transformer:1426",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "Transformer 的 FFN 做什么？SwiGLU 为什么常见？"
+    },
+    {
+      "id": "transformer:1694",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，KV Cache 显存管理难题？PagedAttention 如何解决？"
+    },
+    {
+      "id": "transformer:2190",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，Sliding Window Attention（滑动窗口注意力）是什么？它解决了什么问题？"
+    },
+    {
+      "id": "transformer:2266",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，LayerNorm 和 RMSNorm 有什么区别？为什么现代 LLM 普遍改用 RMSNorm？"
+    },
+    {
+      "id": "transformer:2369",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，Residual Connection（残差连接）为什么能解决深层网络梯度消失？数学本质是什么？"
+    },
+    {
+      "id": "transformer:2470",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 3,
+      "text": "在 Transformer 中，Cross-Attention（交叉注意力）的工程实现细节是什么？为什么它连接 Encoder 和 Decoder？"
+    },
+    {
+      "id": "transformer:1303",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "什么是 SSM（状态空间模型）？它与 Transformer 混合时解决什么问题？"
+    },
+    {
+      "id": "transformer:1410",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，MHA、MQA 和 GQA 有什么区别？为什么推理系统常用 GQA？"
+    },
+    {
+      "id": "transformer:1440",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，Pre-Norm、Post-Norm 和 RMSNorm 有什么关系？"
+    },
+    {
+      "id": "transformer:1454",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，RoPE 长度外推为什么会退化？常见扩展方法如何验证？"
+    },
+    {
+      "id": "transformer:1471",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，FlashAttention 为什么能加速 Attention 计算？核心优化策略是什么？"
+    },
+    {
+      "id": "transformer:1576",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，MoE（Mixture of Experts）的原理、收益和工程代价是什么？"
+    },
+    {
+      "id": "transformer:1918",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，MLA（Multi-Latent Attention）是什么？为什么 DeepSeek v3 用它替代 GQA？"
+    },
+    {
+      "id": "transformer:2068",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，Scaling Laws 是什么？Chinchilla 的 \"compute-optimal\" 意味着什么？"
+    },
+    {
+      "id": "transformer:2309",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "Transformer 的训练过程中 Loss Curve 会出现哪些典型阶段？如何诊断？"
+    },
+    {
+      "id": "transformer:2722",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，Speculative Decoding（投机解码）是什么？如何实现 2-3x 推理加速？"
+    },
+    {
+      "id": "transformer:3016",
+      "role": "算法工程师",
+      "skill": "machine_learning",
+      "difficulty": 4,
+      "text": "在 Transformer 中，Linear Attention（线性注意力）是什么？它与标准 Self-Attention 的本质区别？"
+    },
+    {
+      "id": "evaluation:20",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 2,
+      "text": "如何防止 AI 应用生成有害内容？（内容安全）"
+    },
+    {
+      "id": "evaluation:200",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 2,
+      "text": "如何评估 AI 应用的质量？（评估体系）"
+    },
+    {
+      "id": "evaluation:81",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "如何处理用户隐私数据？（PII 保护）"
+    },
+    {
+      "id": "evaluation:243",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "如何做 AI 应用的回归测试？"
+    },
+    {
+      "id": "evaluation:1919",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "如何建立 RAG 评估 Pipeline？评估结果如何驱动 RAG 迭代优化？"
+    },
+    {
+      "id": "evaluation:3898",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "什么是过度拒绝（Overrefusal）？如何用 XSTest 等基准平衡安全性与可用性？"
+    },
+    {
+      "id": "evaluation:383",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 4,
+      "text": "LLM-as-a-Judge 用于安全评估时如何校准？"
+    },
+    {
+      "id": "evaluation:3157",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 4,
+      "text": "RAG 评估的完整生命周期是什么？如何从离线指标走向生产监控？"
+    },
+    {
+      "id": "evaluation:3966",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 4,
+      "text": "什么是训练数据记忆与提取攻击（Memorization & Extraction Attack）？如何评估与防御？"
+    },
+    {
+      "id": "rag:1466",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 2,
+      "text": "RAG 出现幻觉怎么办？"
+    },
+    {
+      "id": "rag:265",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "如何降低 RAG 系统的成本？"
+    },
+    {
+      "id": "rag:2172",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 3,
+      "text": "RAG 系统效果评估怎么做？主流框架对比（RAGAS / TruLens / DeepEval）"
+    },
+    {
+      "id": "rag:166",
+      "role": "产品经理",
+      "skill": "ai_product",
+      "difficulty": 4,
+      "text": "在 RAG 中，设计一个企业级知识库问答系统，你会怎么架构？"
+    }
+  ]
+}
